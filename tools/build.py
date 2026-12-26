@@ -11,7 +11,8 @@ import website
 
 
 def run():
-    env=dict(os.environ,PYTHONUTF8='1',SOURCE_DATE_EPOCH='1798243200',TZ='UTC')
+    os.environ.update(PYTHONUTF8="1", SOURCE_DATE_EPOCH="1798243200", TZ="UTC")
+    env=os.environ.copy()
     book=Book()
     subprocess.run([sys.executable,str(ROOT/'guide'/'make.py')],check=True,cwd=ROOT,env=env)
     subprocess.run([sys.executable,str(ROOT/'guide'/'print.py')],check=True,cwd=ROOT,env=env)

@@ -32,6 +32,8 @@ MARKS = (
     "Existing oases", "Towns & industry", "Air & fog", "Coastal farms",
     "Water networks", "Field inventions", "Megaprojects", "Climate",
     "Drought", "Monitoring", "Project finance", "Governance",
+    "Negev", "Water reuse", "Morocco", "Egypt", "Niger", "Pastoralism",
+    "Green Sahara", "Dust", "Foggaras", "Fossil water", "Namibia", "Solar power",
 )
 
 

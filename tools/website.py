@@ -7,6 +7,8 @@ from html import escape as esc
 
 from pypdf import PdfReader
 
+import figures
+
 from manuscript import BOLD, CITE, DOCS, PDF, TEMPLATES, YEAR, Book, groups, ideas
 
 
@@ -99,6 +101,7 @@ def chapter_html(ch, following, book):
 <h2>{esc(ch.title)}</h2>
 <p class="lead">{inline(ch.blocks[0].text, book)}</p>
 {extra}
+{figures.markup(ch.num, lambda v: inline(v, book))}
 <details class="sectionnav"><summary>In this chapter</summary><ul>{''.join(links)}</ul></details>"""]
     previous = ""
     heading = ch.title

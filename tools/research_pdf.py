@@ -2,12 +2,11 @@
 from __future__ import annotations
 
 import io
-import re
+from math import ceil
 import sys
 from html import escape
 from pathlib import Path
 from statistics import median
-from urllib.parse import urlparse
 
 from reportlab.lib import colors
 from reportlab.lib.pagesizes import A4
@@ -19,6 +18,8 @@ from reportlab.platypus import (
     BaseDocTemplate, Flowable, Frame, HRFlowable, KeepTogether,
     PageBreak, PageTemplate, Paragraph, Spacer, Table, TableStyle,
 )
+
+import figures
 
 from manuscript import ASSETS, BOLD, CITE, PDF, YEAR, Book, ideas
 
@@ -67,7 +68,12 @@ ref_url = style("refurl", "Mono", 8.15, 10.1, RUST, spaceAfter=3, splitLongWords
 toc_style = style("toc", "Serif", 14.2, 16.8, SEA)
 
 
+def print_text(source):
+    return source.translate(str.maketrans("ʿ₀₁₂₃₄₅₆₇₈₉","’0123456789"))
+
+
 def rich(source, records):
+    source = print_text(source)
     def cite(m):
         label = m[1]
         text = f'<font name="Mono" color="{RUST}" size="8.6">[{label}]</font>'
@@ -76,7 +82,7 @@ def rich(source, records):
 
 
 def link(url, label):
-    return f'<link href="{escape(url, quote=True)}">{escape(label, quote=False)}</link>'
+    return f'<link href="{escape(url, quote=True)}">{escape(print_text(label), quote=False)}</link>'
 
 
 def anchor(obj, key, label=None, depth=0, running=None):
@@ -88,6 +94,44 @@ def txt(c, x, y, string, face="Body", size=11, color=INK, right=False):
     c.setFont(face, size)
     c.setFillColor(hexcolor(color))
     (c.drawRightString if right else c.drawString)(x, y, string)
+
+
+class FigureCard(Flowable):
+    """The public data file provides all displayed labels and magnitudes."""
+    def __init__(self, number, records):
+        super().__init__()
+        self.number = number
+        self.spec = figures.FIGURES[number]
+        self.width = WIDTH
+        self.bars = list(figures.geometry(self.spec))
+        self.foot = Paragraph(rich(self.spec["note"], records), ref_note)
+        self.foot.wrap(WIDTH-34, 120)
+        self.height = 89 + 18*len(self.bars) + self.foot.height
+        self.spaceAfter=9
+        self.spaceBefore=3
+
+    def draw(self):
+        c = self.canv
+        h = self.height
+        c.setFillColor(hexcolor(PALE))
+        c.rect(0,0,WIDTH,h,fill=1,stroke=0)
+        c.setFillColor(hexcolor(SEA))
+        c.rect(0,0,3.2,h,fill=1,stroke=0)
+        txt(c,17,h-17,self.spec["type"].upper()+"   /   "+self.number,"Mono",8.6,RUST)
+        assert pdfmetrics.stringWidth(self.spec["title"],"Serif",15.6) <= WIDTH-34
+        txt(c,17,h-37,self.spec["title"],"Serif",15.6,INK)
+        txt(c,17,h-52,self.spec["unit"],"Body",10,MUTED)
+        for i,(name,value,portion) in enumerate(self.bars):
+            y = h-72-i*18
+            assert pdfmetrics.stringWidth(name,"Body",9.9) < 126,(name,self.number)
+            txt(c,17,y,name,"Body",9.9,INK)
+            c.setFillColor(hexcolor("#d3dfd3"))
+            c.rect(151,y+.2,WIDTH-229,7,fill=1,stroke=0)
+            c.setFillColor(hexcolor(SEA))
+            c.rect(151,y+.2,(WIDTH-229)*portion,7,fill=1,stroke=0)
+            txt(c,WIDTH-17,y,value,"Mono",9.9,SEA,True)
+        self.foot.drawOn(c,17,11)
+
 
 
 class Cover(Flowable):
@@ -212,12 +256,17 @@ def story(book, pages):
                     "Bracketed letters and numbers link directly to the research records. "
                     "The foot of every page leads back here.", body)
     yield Spacer(1, 4)
+    entries = len(book.chapters) + 1
+    step = ceil(entries / ceil(entries / 15))
     for i, ch in enumerate(book.chapters):
-        if i and i % 16 == 0:
+        if i and i % step == 0:
             yield PageBreak()
             yield Paragraph("READING MAP   /   CONTINUED", label)
             yield Paragraph("Contents", ch_title)
         yield TocRow(ch.anchor, ch.num, ch.title, pages.get(ch.anchor, "···"))
+    if len(book.chapters) % step == 0:
+        yield PageBreak()
+        yield Paragraph("Contents", ch_title)
     yield TocRow("sources", "S", "Sources and evidence notes", pages.get("sources", "···"))
     yield Spacer(1, 16)
     yield Paragraph("The cover is a concept illustration of water collecting behind earthen banks. "
@@ -227,6 +276,14 @@ def story(book, pages):
     for ch in book.chapters:
         yield PageBreak()
         num = ch.num
+        # Vary paragraph spacing a little to keep the last section together.
+        chapter_body = body.clone("chapter-" + num)
+        if num in {"04", "24"}:
+            chapter_body.leading = 15.18
+            chapter_body.spaceAfter = 7.3
+        elif num == "20":
+            chapter_body.leading = 15.05
+            chapter_body.spaceAfter = 7.1
         banner = f"CHAPTER {num}   /   {ch.region.upper()}"
         yield anchor(Paragraph(escape(banner), label), ch.anchor, f"{num}   {ch.title}", running=f"{num}   /   {ch.region}")
         yield Paragraph(escape(ch.title), ch_title)
@@ -246,7 +303,10 @@ def story(book, pages):
             elif kind == "li":
                 yield Paragraph(t, bullet, bulletText="•")
             else:
-                yield Paragraph(t, {"p": body, "h3": subhead, "lead": lead}[kind])
+                yield Paragraph(t, {"p": chapter_body, "h3": subhead, "lead": lead}[kind])
+
+            if kind == "lead" and num in figures.FIGURES:
+                yield FigureCard(num, book.refs)
 
     yield PageBreak()
     yield anchor(Paragraph("EVIDENCE   /   READING LIST", label), "sources", "Sources and evidence notes", running="Sources")
@@ -260,8 +320,8 @@ def story(book, pages):
         back = "  ".join(link("#" + ch.anchor, ch.num) for ch in book.used[rid])
         parts = [
             anchor(Paragraph(name, ref_title), "ref-"+rid),
-            Paragraph(escape(r["author"] + "  ·  " + r["year"]) + f'   /   <font color="{RUST}">Ch. {back}</font>', ref_main),
-            Paragraph(escape(r["note"]), ref_note),
+            Paragraph(escape(print_text(r["author"] + "  ·  " + r["year"])) + f'   /   <font color="{RUST}">Ch. {back}</font>', ref_main),
+            Paragraph(escape(print_text(r["note"])), ref_note),
             Paragraph(link(r["url"], r["url"]), ref_url),
             HRFlowable(width="100%", thickness=.45, color=hexcolor(LINE), spaceBefore=3, spaceAfter=8),
         ]

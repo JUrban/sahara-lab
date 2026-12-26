@@ -1,0 +1,566 @@
+{
+  "10": {
+    "type": "Scenario",
+    "title": "What the robot does with its time",
+    "unit": "Minutes in a 150-stop round",
+    "series": [
+      [
+        "Travel",
+        133
+      ],
+      [
+        "Stop and dose",
+        50
+      ],
+      [
+        "Fill and check",
+        30
+      ]
+    ],
+    "note": "The 213-minute minimum leaves out breakdowns, queues and failed attempts."
+  },
+  "11": {
+    "type": "Scenario",
+    "title": "Water for one percent of the Sahara",
+    "unit": "Cubic kilometres of product water per year",
+    "series": [
+      [
+        "Sparse planting",
+        33.75
+      ],
+      [
+        "Intensive woodland",
+        135
+      ]
+    ],
+    "note": "The same nine million hectares. The net irrigation gap rises from 300 to 1,200 mm."
+  },
+  "12": {
+    "type": "Geometry",
+    "title": "Same area, different edge",
+    "unit": "Approximate outer perimeter in kilometres",
+    "series": [
+      [
+        "One square",
+        126
+      ],
+      [
+        "Long belt",
+        410
+      ],
+      [
+        "100 separate squares",
+        1265
+      ]
+    ],
+    "note": "All cover 1,000 km². Edge length says nothing by itself about extra rainfall."
+  },
+  "13": {
+    "type": "Field records",
+    "title": "A June view of two terraces",
+    "unit": "Available water on 15 June in mm, downstream plot",
+    "series": [
+      [
+        "2019",
+        61
+      ],
+      [
+        "2020",
+        56
+      ],
+      [
+        "2021",
+        57
+      ],
+      [
+        "2022",
+        26
+      ]
+    ],
+    "note": "In June 2022 the upper plot held 28 mm. Selection from table 4, CC BY 4.0. [E01]"
+  },
+  "14": {
+    "type": "Scenario",
+    "title": "Where the 240 hectares come from",
+    "unit": "Estimated hectares of gain after independent checks",
+    "series": [
+      [
+        "Mapped as gain",
+        160
+      ],
+      [
+        "Mapped as other",
+        80
+      ]
+    ],
+    "note": "One third of the estimated gain lies outside the class labelled as positive."
+  },
+  "15": {
+    "type": "Scenario",
+    "title": "How much must one hectare deliver?",
+    "unit": "Break-even US dollars per equivalent hectare-year",
+    "series": [
+      [
+        "0% real discount",
+        209.96
+      ],
+      [
+        "3% real discount",
+        233.51
+      ],
+      [
+        "5% real discount",
+        250.59
+      ],
+      [
+        "10% real discount",
+        298.29
+      ]
+    ],
+    "note": "The same ten years of costs and services. Most of the expenditure comes first."
+  },
+  "16": {
+    "type": "Scenario",
+    "title": "Three valid descriptions of one district",
+    "unit": "Hectares under different counting rules",
+    "series": [
+      [
+        "Team totals",
+        1280
+      ],
+      [
+        "Distinct land",
+        1000
+      ],
+      [
+        "Qualifying land",
+        625
+      ]
+    ],
+    "note": "Work reported by separate teams overlaps. Count each parcel once in the land total."
+  },
+  "17": {
+    "type": "Field records",
+    "title": "A forest trying to replace itself",
+    "unit": "First summer survivors per 10,000 germinants",
+    "series": [
+      [
+        "2015",
+        230
+      ],
+      [
+        "2016",
+        590
+      ],
+      [
+        "2018",
+        5
+      ],
+      [
+        "2019",
+        5
+      ],
+      [
+        "2020",
+        930
+      ]
+    ],
+    "note": "Rates rescaled to a common base. The 2017 gap is missing data, not a zero. [F13]"
+  },
+  "18": {
+    "type": "Water accounts",
+    "title": "Two ways to count reclaimed water",
+    "unit": "Million m³ in Israeli agricultural supply, 2023",
+    "series": [
+      [
+        "Reclamation labels",
+        637
+      ],
+      [
+        "Less fresh additions",
+        540
+      ]
+    ],
+    "note": "Reclassification of documented additions only. The total stays at 1,261 million m³. [F27]"
+  },
+  "19": {
+    "type": "Capacity test",
+    "title": "Who fits on the first irrigation line?",
+    "unit": "Million m³ per year at the stated assumptions",
+    "series": [
+      [
+        "Initial line at 365 days",
+        45.625
+      ],
+      [
+        "12,000 ha",
+        43.2
+      ],
+      [
+        "13,600 ha",
+        48.96
+      ],
+      [
+        "15,000 ha",
+        54
+      ]
+    ],
+    "note": "Test at 3,600 m³/ha. Contract terms and actual deliveries can differ. [G09] [G10]"
+  },
+  "20": {
+    "type": "Mapped land",
+    "title": "Growth of the East Oweinat fields",
+    "unit": "Approximate hectares mapped in each year",
+    "series": [
+      [
+        "2000",
+        2087
+      ],
+      [
+        "2009",
+        21516
+      ],
+      [
+        "2018",
+        81711
+      ]
+    ],
+    "note": "Converted from reported feddans. Expansion cannot establish aquifer sustainability. [G35]"
+  },
+  "21": {
+    "type": "Field comparison",
+    "title": "Five villages, five histories",
+    "unit": "Reported trees per hectare in 2012",
+    "series": [
+      [
+        "Dan Saga",
+        151
+      ],
+      [
+        "El Guéiza",
+        109
+      ],
+      [
+        "Daré",
+        95
+      ],
+      [
+        "Zédrawa",
+        79
+      ],
+      [
+        "Ara Sofoua",
+        65
+      ]
+    ],
+    "note": "Ara Sofoua started with the largest count in the 2005 comparison. [H05]"
+  },
+  "22": {
+    "type": "Scenario",
+    "title": "What a milk route costs",
+    "unit": "Thousands of CFA francs over 60 days",
+    "series": [
+      [
+        "Extra sales",
+        72
+      ],
+      [
+        "Feed",
+        48
+      ],
+      [
+        "Water and handling",
+        6
+      ],
+      [
+        "Time",
+        12
+      ],
+      [
+        "What remains",
+        6
+      ]
+    ],
+    "note": "Subtract the three costs from sales. The remaining return excludes other expenses."
+  },
+  "23": {
+    "type": "Scenario",
+    "title": "Same annual rain, different drainage",
+    "unit": "Millimetres reaching below a shallow store",
+    "series": [
+      [
+        "One wet spell",
+        90
+      ],
+      [
+        "Two wet spells",
+        0
+      ]
+    ],
+    "note": "Both arrangements deliver 240 mm. An illustrative budget cannot reconstruct a lake."
+  },
+  "24": {
+    "type": "Dust collectors",
+    "title": "What landed in the collector in June?",
+    "unit": "Mean deposit in grams per m² for the month",
+    "series": [
+      [
+        "Banizoumbou",
+        43.7
+      ],
+      [
+        "Cinzana",
+        37.8
+      ],
+      [
+        "M’Bour",
+        12.8
+      ]
+    ],
+    "note": "The stations cover different years between 2006 and 2012. A collector can catch material that originated close by. [I33]"
+  },
+  "25": {
+    "type": "Bench measurements",
+    "title": "A water share through a small opening",
+    "unit": "Reported flow in millilitres per second",
+    "series": [
+      [
+        "Whole",
+        33
+      ],
+      [
+        "Half",
+        19
+      ],
+      [
+        "Third",
+        11
+      ],
+      [
+        "Quarter",
+        8
+      ],
+      [
+        "Sixth",
+        5
+      ]
+    ],
+    "note": "Labels are nominal shares. Observations from a reproduction of the Tamentit divider. [J06]"
+  },
+  "00": {
+    "type": "Editorial judgement",
+    "title": "What would we do next?",
+    "unit": "Number of proposals",
+    "series": [
+      [
+        "Start locally",
+        19
+      ],
+      [
+        "Run a trial",
+        40
+      ],
+      [
+        "Model first",
+        5
+      ],
+      [
+        "Reject this use",
+        8
+      ]
+    ],
+    "note": "The 72 judgements refer to specific uses. All need a local check."
+  },
+  "01": {
+    "type": "Scenario",
+    "title": "The cost of additional survivors",
+    "unit": "US dollars per extra tree",
+    "series": [
+      [
+        "16 survive unaided",
+        4.5
+      ],
+      [
+        "25 survive unaided",
+        18
+      ]
+    ],
+    "note": "In both cases 28 survive with $54 of extra care. Only the comparison changes."
+  },
+  "02": {
+    "type": "Scenario",
+    "title": "A closer spacing raises the bill",
+    "unit": "US dollars per hectare",
+    "series": [
+      [
+        "50 m spacing",
+        316
+      ],
+      [
+        "33 m spacing",
+        479
+      ],
+      [
+        "25 m spacing",
+        632
+      ]
+    ],
+    "note": "Shorter spacing means more stone and more labour on each hectare."
+  },
+  "03": {
+    "type": "Scenario",
+    "title": "From a flood diversion to a usable reserve",
+    "unit": "Thousands of cubic metres",
+    "series": [
+      [
+        "Diverted",
+        100
+      ],
+      [
+        "Into target aquifer",
+        60
+      ],
+      [
+        "Extra recharge",
+        25
+      ],
+      [
+        "After recovery",
+        15
+      ],
+      [
+        "After allowance",
+        10
+      ]
+    ],
+    "note": "Selected stages in one water balance. Subtract the recharge that would already occur."
+  },
+  "04": {
+    "type": "Scenario",
+    "title": "More crossings on both paths",
+    "unit": "Completed crossings per 100 approaches",
+    "series": [
+      [
+        "Trial before",
+        30
+      ],
+      [
+        "Trial after",
+        40
+      ],
+      [
+        "Comparison before",
+        40
+      ],
+      [
+        "Comparison after",
+        50
+      ]
+    ],
+    "note": "Both routes gain ten percentage points. The trial shows no extra gain on this measure."
+  },
+  "05": {
+    "type": "Scenario",
+    "title": "How much pumping really stops?",
+    "unit": "Net relief in thousands of m³ per year",
+    "series": [
+      [
+        "No new pumping",
+        490
+      ],
+      [
+        "+150,000 m³ nearby",
+        385
+      ],
+      [
+        "+400,000 m³ nearby",
+        150
+      ]
+    ],
+    "note": "Returns are 30% in the first two cases and 50% in the third. See proposal 29."
+  },
+  "06": {
+    "type": "Scenario",
+    "title": "Shade has a different price as trees grow",
+    "unit": "US dollars per added shaded hour",
+    "series": [
+      [
+        "Built shade at stops",
+        2
+      ],
+      [
+        "Young trees",
+        3
+      ],
+      [
+        "Mature trees",
+        0.75
+      ],
+      [
+        "Mature and built",
+        1.4
+      ]
+    ],
+    "note": "Include the years waiting for crowns to form and the route people actually use."
+  },
+  "07": {
+    "type": "Field records",
+    "title": "Three years at Sidi Ifni",
+    "unit": "Average daily fog yield in litres per m²",
+    "series": [
+      [
+        "2020",
+        1.6
+      ],
+      [
+        "2021",
+        6
+      ],
+      [
+        "2022",
+        3.9
+      ]
+    ],
+    "note": "The weakest year is missing in a two-year record beginning in 2021. [C02]"
+  },
+  "08": {
+    "type": "Scenario",
+    "title": "How much cooling is available?",
+    "unit": "Dry-bulb minus wet-bulb temperature in °C",
+    "series": [
+      [
+        "Air at 38°C / 22°C",
+        16
+      ],
+      [
+        "Air at 34°C / 29°C",
+        5
+      ],
+      [
+        "Air at 30°C / 28°C",
+        2
+      ]
+    ],
+    "note": "Each pair gives dry and wet bulb. The cooling pad captures only part of the difference."
+  },
+  "09": {
+    "type": "Scenario",
+    "title": "A wider pipe changes the energy bill",
+    "unit": "Friction head in metres",
+    "series": [
+      [
+        "30 cm diameter",
+        153
+      ],
+      [
+        "40 cm diameter",
+        36
+      ],
+      [
+        "50 cm diameter",
+        12
+      ]
+    ],
+    "note": "Same 25 km line and flow of 100 litres per second. Add the separate 300 m lift."
+  }
+}

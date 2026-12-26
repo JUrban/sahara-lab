@@ -213,3 +213,16 @@ caption{text-align:left;font-size:.9rem;margin-bottom:.6em}
  .herogrid,.sectionhead,.board,.downloads,.chaptergrid,.paths,.notelist{display:block}
  .chaptergrid a,.notelist a{break-inside:avoid}
 }
+.evidence{background:var(--mist);padding:clamp(16px,3vw,34px);border-left:4px solid var(--sea);margin:2em 0;break-inside:avoid}
+.evidence .eyebrow{margin-bottom:.55em}
+.evidence .charttitle{font:400 clamp(1.38rem,2.1vw,1.8rem)/1.18 var(--serif);letter-spacing:-.02em}
+.evidence .unit{font-size:.92em;color:var(--muted);margin:.35em 0 1.15em}
+.evidence figcaption{font:.87em/1.53 DM,sans-serif;color:var(--muted);margin-top:1.02em}
+.stripes>div{display:grid;grid-template-columns:31% 1fr 15%;gap:.85em;align-items:center;font-size:.88em;margin:.68em 0;line-height:1.22}
+.stripes strong{font:.94em var(--mono);text-align:right}
+.stripes i{height:.75em;background:#d3dfd3}
+.stripes b{display:block;height:100%;background:var(--sea)}
+@media(max-width:500px){
+ .stripes>div{grid-template-columns:1fr 6em;gap:.32em;font-size:.92em}
+ .stripes i{grid-column:span 2;grid-row:2}
+}
