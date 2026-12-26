@@ -1,0 +1,402 @@
+[
+  {
+    "id": "I01",
+    "author": "Peter deMenocal et al.",
+    "year": "2000",
+    "title": "Abrupt onset and termination of the African Humid Period: rapid climate responses to gradual insolation forcing",
+    "url": "https://authors.library.caltech.edu/records/36n5r-awc83",
+    "note": "Site 658C off Cap Blanc. Dates, resolution and variations in land-derived sediment."
+  },
+  {
+    "id": "I02",
+    "author": "Edward Armstrong et al.",
+    "year": "2023",
+    "title": "North African humid periods over the past 800,000 years",
+    "url": "https://doi.org/10.1038/s41467-023-41219-4",
+    "note": "Modelled precession response and the suppressing influence of glacial ice."
+  },
+  {
+    "id": "I03",
+    "author": "Timothy M. Shanahan et al.",
+    "year": "2015",
+    "title": "The time-transgressive termination of the African Humid Period",
+    "url": "https://doi.org/10.1038/ngeo2329",
+    "note": "Comparison of hydroclimate archives with Lake Bosumtwi, Ghana."
+  },
+  {
+    "id": "I04",
+    "author": "Anne Dallmeyer et al.",
+    "year": "2020",
+    "title": "The end of the African humid period as seen by a transient comprehensive Earth system model simulation of the last 8000 years",
+    "url": "https://cp.copernicus.org/articles/16/117/2020/",
+    "note": "Seasonality, extratropical troughs and geographical patterns in the timing of drying."
+  },
+  {
+    "id": "I05",
+    "author": "Rachid Cheddadi et al.",
+    "year": "2021",
+    "title": "Early Holocene greening of the Sahara requires Mediterranean winter rainfall",
+    "url": "https://doi.org/10.1073/pnas.2024898118",
+    "note": "Lake Tislit pollen and wax record, Figure 2 and seasonal vegetation experiments."
+  },
+  {
+    "id": "I06",
+    "author": "Lijuan Sha et al.",
+    "year": "2019",
+    "title": "How Far North Did the African Monsoon Fringe Expand During the African Humid Period? Insights From Southwest Moroccan Speleothems",
+    "url": "https://doi.org/10.1029/2019GL084879",
+    "note": "Wintimdouine cave oxygen isotopes and interpretation of summer precipitation."
+  },
+  {
+    "id": "I07",
+    "author": "Christelle Hély, Anne-Marie Lézine and contributors",
+    "year": "2014",
+    "title": "Holocene changes in African vegetation: tradeoff between climate and water availability",
+    "url": "https://doi.org/10.5194/cp-10-681-2014",
+    "note": "Pollen and surface-water networks. Northern reach of tropical plants versus rain-belt core."
+  },
+  {
+    "id": "I08",
+    "author": "Simon J. Armitage, Charlie S. Bristow and Nick A. Drake",
+    "year": "2015",
+    "title": "West African monsoon dynamics inferred from abrupt fluctuations of Lake Mega-Chad",
+    "url": "https://doi.org/10.1073/pnas.1417655112",
+    "note": "Figures 1 and 2, shoreline and dune ages, overflow elevations and later northern-basin changes."
+  },
+  {
+    "id": "I09",
+    "author": "J. Quade et al.",
+    "year": "2018",
+    "title": "Megalakes in the Sahara? A Review",
+    "url": "https://doi.org/10.1017/qua.2018.46",
+    "note": "Geomorphic criteria, water balance and objections to extensive Holocene lake maps."
+  },
+  {
+    "id": "I10",
+    "author": "N. A. Drake et al.",
+    "year": "2022",
+    "title": "Sedimentary and geomorphic evidence of Saharan megalakes: A synthesis",
+    "url": "https://doi.org/10.1016/j.quascirev.2021.107318",
+    "note": "Remote sensing and sedimentary evidence for large older lakes and timing of highstands."
+  },
+  {
+    "id": "I11",
+    "author": "Florence Sylvestre et al.",
+    "year": "2026",
+    "title": "Decadal-scale droughts disrupted the African Humid Period in the Sahara",
+    "url": "https://doi.org/10.1038/s41586-026-10336-7",
+    "note": "Figure 2, Extended Data Figures 4 and 6, age model, drought proxies and local lake response."
+  },
+  {
+    "id": "I12",
+    "author": "Anne-Marie Lézine et al.",
+    "year": "2011",
+    "title": "Late Holocene plant and climate evolution at Lake Yoa, northern Chad: pollen data and climate simulations",
+    "url": "https://cp.copernicus.org/articles/7/1351/2011/",
+    "note": "Vegetation shifts, seasonal timing of rainfall and establishment of desert conditions."
+  },
+  {
+    "id": "I13",
+    "author": "Paul C. Sereno et al.",
+    "year": "2008",
+    "title": "Lakeside Cemeteries in the Sahara: 5000 Years of Holocene Population and Environmental Change",
+    "url": "https://doi.org/10.1371/journal.pone.0002995",
+    "note": "Gobero. Site geography, phase chronology, Table 2, pollen and subsistence evidence."
+  },
+  {
+    "id": "I14",
+    "author": "Christopher M. Stojanowski et al.",
+    "year": "2026",
+    "title": "Early to Middle Holocene Hunter-Fisher-Gatherers From the Green Sahara (Gobero, Niger): Dental Evidence for Regional African Affinities",
+    "url": "https://doi.org/10.1002/ajpa.70262",
+    "note": "Dental comparison of the two occupation phases and alternative interpretation of continuity."
+  },
+  {
+    "id": "I15",
+    "author": "Wim Van Neer et al.",
+    "year": "2020",
+    "title": "Aquatic fauna from the Takarkori rock shelter reveals the Holocene central Saharan climate and palaeohydrography",
+    "url": "https://doi.org/10.1371/journal.pone.0228588",
+    "note": "Table 2, fish assemblage, body size changes and proposed aquatic connections."
+  },
+  {
+    "id": "I16",
+    "author": "Julie Dunne et al.",
+    "year": "2016",
+    "title": "Earliest direct evidence of plant processing in prehistoric Saharan pottery",
+    "url": "https://doi.org/10.1038/nplants.2016.194",
+    "note": "Online publication. Plant waxes in vessels from Takarkori and Uan Afuda."
+  },
+  {
+    "id": "I17",
+    "author": "Julie Dunne et al.",
+    "year": "2012",
+    "title": "First dairying in green Saharan Africa in the fifth millennium BC",
+    "url": "https://doi.org/10.1038/nature11186",
+    "note": "Isotope analyses of fats absorbed in pottery from Takarkori."
+  },
+  {
+    "id": "I18",
+    "author": "UNESCO World Heritage Centre",
+    "year": "1982",
+    "title": "Tassili n'Ajjer",
+    "url": "https://whc.unesco.org/en/list/179",
+    "note": "Algerian rock art, subjects and heritage values. Year of inscription."
+  },
+  {
+    "id": "I19",
+    "author": "Rudolph Kuper and Stefan Kröpelin",
+    "year": "2006",
+    "title": "Climate-Controlled Holocene Occupation in the Sahara: Motor of Africa’s Evolution",
+    "url": "https://doi.org/10.1126/science.1130989",
+    "note": "Radiocarbon data from 150 eastern Saharan excavations and shifts in occupation."
+  },
+  {
+    "id": "I20",
+    "author": "David K. Wright",
+    "year": "2017",
+    "title": "Humans as Agents in the Termination of the African Humid Period",
+    "url": "https://doi.org/10.3389/feart.2017.00004",
+    "note": "Proposed human contribution to vegetation change near a threshold."
+  },
+  {
+    "id": "I21",
+    "author": "Chris Brierley, Katie Manning and Mark Maslin",
+    "year": "2018",
+    "title": "Pastoralism may have delayed the end of the green Sahara",
+    "url": "https://doi.org/10.1038/s41467-018-06321-y",
+    "note": "Modelled timing of vulnerability and an alternative interpretation of pastoral land use."
+  },
+  {
+    "id": "I22",
+    "author": "Zhengyao Lu et al.",
+    "year": "2018",
+    "title": "Dynamic Vegetation Simulations of the Mid-Holocene Green Sahara",
+    "url": "https://doi.org/10.1029/2018GL079195",
+    "note": "Vegetation response to simulated climates with differing assumptions about dust and cover."
+  },
+  {
+    "id": "I23",
+    "author": "K. Schepanski et al.",
+    "year": "2009",
+    "title": "Meteorological processes forcing Saharan dust emission inferred from MSG-SEVIRI observations of subdaily dust source activation and numerical models",
+    "url": "https://doi.org/10.1029/2008JD010325",
+    "note": "Fifteen-minute imagery from March 2006 to February 2008. Timing of source activation."
+  },
+  {
+    "id": "I24",
+    "author": "B. Heinold et al.",
+    "year": "2013",
+    "title": "The role of deep convection and nocturnal low-level jets for dust emission in summertime West Africa: Estimates from convection-permitting simulations",
+    "url": "https://doi.org/10.1002/jgrd.50402",
+    "note": "Simulations for 25 July–2 September 2006. Outflows, jets and cloud masking."
+  },
+  {
+    "id": "I25",
+    "author": "Richard Washington et al.",
+    "year": "2006",
+    "title": "Dust and the low-level circulation over the Bodélé Depression, Chad: Observations from BoDEx 2005",
+    "url": "https://doi.org/10.1029/2005JD006502",
+    "note": "Measurements of the low-level jet and the timing of surface winds."
+  },
+  {
+    "id": "I26",
+    "author": "Martin C. Todd et al.",
+    "year": "2007",
+    "title": "Mineral dust emission from the Bodélé Depression, northern Chad, during BoDEx 2005",
+    "url": "https://doi.org/10.1029/2006JD007170",
+    "note": "Event emission estimate, threshold conditions and electron microscopy in Figure 7."
+  },
+  {
+    "id": "I27",
+    "author": "Paul Ginoux et al.",
+    "year": "2012",
+    "title": "Global-scale attribution of anthropogenic and natural dust sources and their emission rates based on MODIS Deep Blue aerosol products",
+    "url": "https://doi.org/10.1029/2012RG000388",
+    "note": "Geographical attribution and estimated natural and human-related fractions for North Africa."
+  },
+  {
+    "id": "I28",
+    "author": "Sophie M. Cowie, Peter Knippertz and John H. Marsham",
+    "year": "2013",
+    "title": "Are vegetation-related roughness changes the cause of the recent decrease in dust emission from the Sahel?",
+    "url": "https://doi.org/10.1002/grl.50273",
+    "note": "Surface observation trends, roughness and potential mechanisms."
+  },
+  {
+    "id": "I29",
+    "author": "D. Kim et al.",
+    "year": "2017",
+    "title": "Role of surface wind and vegetation cover in multi-decadal variations of dust emission in the Sahara and Sahel",
+    "url": "https://doi.org/10.1016/j.atmosenv.2016.10.051",
+    "note": "1982–2008 regional wind and vegetation correlations with modelled emissions."
+  },
+  {
+    "id": "I30",
+    "author": "Amadou Abdourhamane Toure et al.",
+    "year": "2011",
+    "title": "Impact of very low crop residues cover on wind erosion in the Sahel",
+    "url": "https://doi.org/10.1016/j.catena.2011.01.002",
+    "note": "Seasonal loss of cover, critical residue levels and onset of high winds on millet fields."
+  },
+  {
+    "id": "I31",
+    "author": "K. Michels, M. V. K. Sivakumar and B. E. Allison",
+    "year": "1995",
+    "title": "Wind erosion control using crop residue I. Effects on soil flux and soil properties",
+    "url": "https://oar.icrisat.org/5964/",
+    "note": "Niger field experiment from 1991 to 1993. Surface losses and horizontal flux at 10 cm."
+  },
+  {
+    "id": "I32",
+    "author": "B. Marticorena et al.",
+    "year": "2010",
+    "title": "Temporal variability of mineral dust concentrations over West Africa: analyses of a pluriannual monitoring from the AMMA Sahelian Dust Transect",
+    "url": "https://acp.copernicus.org/articles/10/8899/2010/",
+    "note": "Three surface stations in Niger, Mali and Senegal in 2006–08. Local peaks versus regional transport."
+  },
+  {
+    "id": "I33",
+    "author": "B. Marticorena et al.",
+    "year": "2017",
+    "title": "Mineral dust over west and central Sahel: Seasonal patterns of dry and wet deposition fluxes from a pluriannual sampling (2006–2012)",
+    "url": "https://doi.org/10.1002/2016JD025995",
+    "note": "Table 4 and Figure 4. Monthly collected deposition, station-specific periods and rain timing."
+  },
+  {
+    "id": "I34",
+    "author": "Direction de la Réglementation Environnementale et du Contrôle, Sénégal",
+    "year": "n.d.",
+    "title": "Stations – CGQA",
+    "url": "https://www.denv.gouv.sn/stations-cgqa/",
+    "note": "Dakar air quality monitoring sites, surroundings and pollutants measured."
+  },
+  {
+    "id": "I35",
+    "author": "World Health Organization",
+    "year": "2025",
+    "title": "Sand and dust storms",
+    "url": "https://www.who.int/news-room/fact-sheets/detail/sand-and-dust-storms",
+    "note": "23 April fact sheet. Particulate exposure, health evidence and response."
+  },
+  {
+    "id": "I36",
+    "author": "Sam Heft-Neal et al.",
+    "year": "2020",
+    "title": "Dust pollution from the Sahara and African infant mortality",
+    "url": "https://doi.org/10.1038/s41893-020-0562-1",
+    "note": "Birth records and estimated fine-particle exposure. Study design and uncertainty interval."
+  },
+  {
+    "id": "I37",
+    "author": "National Academies of Sciences, Engineering, and Medicine",
+    "year": "2020",
+    "title": "Effectiveness and Impacts of Dust Control Measures for Owens Lake",
+    "url": "https://www.nationalacademies.org/read/25658/chapter/2",
+    "note": "Summary. Water share, reported expenditure through May 2019 and management alternatives."
+  },
+  {
+    "id": "I38",
+    "author": "Ilan Koren et al.",
+    "year": "2006",
+    "title": "The Bodélé depression: a single spot in the Sahara that provides most of the mineral dust to the Amazon forest",
+    "url": "https://doi.org/10.1088/1748-9326/1/1/014005",
+    "note": "Early estimate of the annual Bodélé contribution to Amazon dust supply."
+  },
+  {
+    "id": "I39",
+    "author": "Yan Yu et al.",
+    "year": "2020",
+    "title": "Disproving the Bodélé Depression as the Primary Source of Dust Fertilizing the Amazon Rainforest",
+    "url": "https://doi.org/10.1029/2020GL088020",
+    "note": "Trajectory experiment including dry and wet removal from El Djouf and Bodélé."
+  },
+  {
+    "id": "I40",
+    "author": "Anne E. Barkley et al.",
+    "year": "2022",
+    "title": "Interannual Variability in the Source Location of North African Dust Transported to the Amazon",
+    "url": "https://doi.org/10.1029/2021GL097344",
+    "note": "Strontium and neodymium in Cayenne samples. Winter 2014 and 2016 source comparisons."
+  },
+  {
+    "id": "I41",
+    "author": "D. Moran-Zuloaga et al.",
+    "year": "2018",
+    "title": "Long-term study on coarse mode aerosols in the Amazon rain forest with the frequent intrusion of Saharan dust plumes",
+    "url": "https://acp.copernicus.org/articles/18/10055/2018/",
+    "note": "Amazon Tall Tower Observatory. Seasonal pulses and mixture of particles in the forest."
+  },
+  {
+    "id": "I42",
+    "author": "Hongbin Yu et al.",
+    "year": "2015",
+    "title": "The fertilizing role of African dust in the Amazon rainforest: A first multiyear assessment based on data from Cloud-Aerosol Lidar and Infrared Pathfinder Satellite Observations",
+    "url": "https://doi.org/10.1002/2015GL063040",
+    "note": "Section 3.3. Assumed phosphorus fraction, mass and uncertainty in a 2007–13 satellite analysis."
+  },
+  {
+    "id": "I43",
+    "author": "Anne E. Barkley et al.",
+    "year": "2019",
+    "title": "African biomass burning is a substantial source of phosphorus deposition to the Amazon, Tropical Atlantic Ocean, and Southern Ocean",
+    "url": "https://doi.org/10.1073/pnas.1906909116",
+    "note": "Cayenne observations of total and soluble phosphorus and transport model attribution."
+  },
+  {
+    "id": "I44",
+    "author": "Matthew M. Mills et al.",
+    "year": "2004",
+    "title": "Iron and phosphorus co-limit nitrogen fixation in the eastern tropical North Atlantic",
+    "url": "https://doi.org/10.1038/nature02550",
+    "note": "Meteor 55 experiments with nutrient and mineral dust additions."
+  },
+  {
+    "id": "I45",
+    "author": "Ross H. Williams et al.",
+    "year": "2016",
+    "title": "Glacial to Holocene changes in trans-Atlantic Saharan dust transport and dust-climate feedbacks",
+    "url": "https://doi.org/10.1126/sciadv.1600445",
+    "note": "Marine sediment reconstructions from the Bahamas and tropical North Atlantic."
+  },
+  {
+    "id": "I46",
+    "author": "Francesco S. R. Pausata, Gabriele Messori and Qiong Zhang",
+    "year": "2016",
+    "title": "Impacts of dust reduction on the northward expansion of the African monsoon during the Green Sahara period",
+    "url": "https://doi.org/10.1016/j.epsl.2015.11.049",
+    "note": "Mid-Holocene simulations comparing prescribed vegetation with and without a dust reduction."
+  },
+  {
+    "id": "I47",
+    "author": "Peter O. Hopcroft and Paul J. Valdes",
+    "year": "2019",
+    "title": "On the Role of Dust-Climate Feedbacks During the Mid-Holocene",
+    "url": "https://doi.org/10.1029/2018GL080483",
+    "note": "Sensitivity of rainfall effects to particle size and absorption."
+  },
+  {
+    "id": "I48",
+    "author": "S. Vandenbussche et al.",
+    "year": "2020",
+    "title": "North African mineral dust sources: new insights from a combined analysis based on 3D dust aerosol distributions, surface winds and ancillary soil parameters",
+    "url": "https://acp.copernicus.org/articles/20/15127/2020/",
+    "note": "Figure 5 and comparison with previous source maps, including central Algeria."
+  },
+  {
+    "id": "I49",
+    "author": "Stewart Isaacs et al.",
+    "year": "2023",
+    "title": "Dust soiling effects on decentralized solar in West Africa",
+    "url": "https://doi.org/10.1016/j.apenergy.2023.120993",
+    "note": "Modelled seasonal and interannual variation in power losses due to deposited dust."
+  },
+  {
+    "id": "I50",
+    "author": "Jasper F. Kok et al.",
+    "year": "2012",
+    "title": "The physics of wind-blown sand and dust",
+    "url": "https://doi.org/10.1088/0034-4885/75/10/106901",
+    "note": "Physical review of saltation, entrainment thresholds and dust emission mechanisms."
+  }
+]
