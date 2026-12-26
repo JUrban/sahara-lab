@@ -1,0 +1,362 @@
+[
+  {
+    "id": "N01",
+    "title": "Chott Merouane and Khrouf Oued",
+    "author": "Algeria, Ramsar information sheet",
+    "year": "2001",
+    "url": "https://rsis.ramsar.org/RISapp/files/RISrep/DZ1054RISformer.pdf",
+    "note": "Items 6 and 7 and hydrological values. Designation area, historical salinity, flow and drainage sources."
+  },
+  {
+    "id": "N02",
+    "title": "Seasonal monitoring of the surface water in Chott Merouane by remote sensing",
+    "author": "M. Hacini and M. Z. Mehiri, Université Kasdi Merbah Ouargla",
+    "year": "2024",
+    "url": "https://dspace.univ-ouargla.dz/jspui/handle/123456789/37127",
+    "note": "University dissertation abstract. Monthly estimates of mapped water in 2022."
+  },
+  {
+    "id": "N03",
+    "title": "Application of AVHRR to monitoring a climatically sensitive playa. Case study Chott El Djerid, Southern Tunisia",
+    "author": "R. G. Bryant",
+    "year": "1999",
+    "url": "https://onlinelibrary.wiley.com/doi/abs/10.1002/%28SICI%291096-9837%28199904%2924%3A4%3C283%3A%3AAID-ESP950%3E3.0.CO%3B2-9",
+    "note": "Abstract. Timing of surface water and effective rainfall in a 36-month record."
+  },
+  {
+    "id": "N04",
+    "title": "Does salinity have an influence on the diversity and structure of the wintering waterbirds of the Saharan wetlands in Algeria?",
+    "author": "F. Khirani-Betrouche and R. Moulaï",
+    "year": "2022",
+    "url": "https://www.gbif.org/dataset/20eb55d9-e808-4ae1-af7a-172a3358f926",
+    "note": "Dataset v1.2. Description and sampling for winter waterbirds in the Oued Righ valley."
+  },
+  {
+    "id": "N05",
+    "title": "Distribution of breeding waterbirds in relation to wetland characteristics in the Oued Righ valley in the Algerian Sahara",
+    "author": "F. Khirani-Betrouche and R. Moulaï",
+    "year": "2022",
+    "url": "https://reference-global.com/article/10.2478/eko-2022-0025",
+    "note": "Breeding assemblage and 2018 colony sizes in pairs."
+  },
+  {
+    "id": "N06",
+    "title": "Chott Merouane (Algérie), un nouveau site de reproduction du Flamant rose Phoenicopterus roseus",
+    "author": "E. Bensaci et al.",
+    "year": "2011",
+    "url": "https://www.wetlands.org/wp-content/uploads/2015/11/Flamingo-Newsletter-18-March-2011.pdf",
+    "note": "Flamingo 18, PDF p. 39. Field report on 2010 breeding, hatching, fox access and the crèche estimate."
+  },
+  {
+    "id": "N07",
+    "title": "Tentatives de reproduction du Flamant rose Phoenicopterus roseus dans le Sahara algérien (2007-2017)",
+    "author": "A. Bouzid et al.",
+    "year": "2018",
+    "url": "https://dspace.univ-ouargla.dz/jspui/bitstream/123456789/20108/1/B080206.pdf",
+    "note": "Revue des BioRessources 8(2), pp. 53–59. Attempts and failures at three sites, later chick estimate."
+  },
+  {
+    "id": "N08",
+    "title": "A Salty Desert Retreat",
+    "author": "NASA Earth Observatory",
+    "year": "2023",
+    "url": "https://science.nasa.gov/earth/earth-observatory/a-salty-desert-retreat-151238/",
+    "note": "January satellite view and sources of water in Siwa."
+  },
+  {
+    "id": "N09",
+    "title": "Assessment of groundwater resources in Siwa Oasis, Western Desert, Egypt",
+    "author": "N. H. Moghazy and J. J. Kaluarachchi",
+    "year": "2020",
+    "url": "https://www.sciencedirect.com/science/article/pii/S1110016819301590",
+    "note": "Table 6 and sections 4.2 onward. Withdrawals, efficiency, mapped lakes, salinity and yields."
+  },
+  {
+    "id": "N10",
+    "title": "Change detection in land degradation and environmental hazards sensitivity in some soils of Siwa Oasis",
+    "author": "H. S. A. Rashed",
+    "year": "2016",
+    "url": "https://journals.ekb.eg/article_3135_d346f8099c40185708040ad2757be2d1.pdf",
+    "note": "Table 8. Separate lake and wetland land-cover classes in 1999 and 2014."
+  },
+  {
+    "id": "N11",
+    "title": "A new subspecies of Eurasian Reed Warbler Acrocephalus scirpaceus in Egypt",
+    "author": "J. Hering, H. Winkler and F. D. Steinheimer",
+    "year": "2016",
+    "url": "https://boc-online.org/bulletins/downloads/BBOC1362-Hering.pdf",
+    "note": "Summary and breeding ecology. Reed, palm and olive habitats, local territory density."
+  },
+  {
+    "id": "N12",
+    "title": "Siwa Oasis Development Project",
+    "author": "Ministry of Water Resources and Irrigation, Egypt",
+    "year": "undated",
+    "url": "https://www.mwri.gov.eg/mwri2/?lang=en&portfolio=siwa-oasis-development-project",
+    "note": "Development budget, objectives and three phases of irrigation and drainage work."
+  },
+  {
+    "id": "N13",
+    "title": "Irrigation Minister inspects water management system in Siwa Oasis",
+    "author": "Egypt State Information Service",
+    "year": "2026",
+    "url": "https://sis.gov.eg/en/media-center/news/irrigation-minister-inspects-water-management-system-in-siwa-oasis/",
+    "note": "14 November. Drainage transfer, ministerial visit and account of consultations."
+  },
+  {
+    "id": "N14",
+    "title": "Mitigation of negative ecological and socio-economic impacts of the Diama dam on the Senegal River Delta wetland (Mauritania), using a model based decision support system",
+    "author": "S. Duvail and O. Hamerlynck",
+    "year": "2003",
+    "url": "https://hess.copernicus.org/articles/7/133/2003/hess-7-133-2003.pdf",
+    "note": "Table 2, flood simulations, users’ preferences and operating compromises in the Bell basin."
+  },
+  {
+    "id": "N15",
+    "title": "CSH et scénario d’inondation",
+    "author": "Parc National du Diawling",
+    "year": "undated",
+    "url": "https://www.pnd.mr/csh-scenario-inondation/",
+    "note": "Hydrological monitoring committee, annual decisions and general calendar."
+  },
+  {
+    "id": "N16",
+    "title": "Suivi hydrologique et hydrogéologique",
+    "author": "Parc National du Diawling",
+    "year": "undated",
+    "url": "https://www.pnd.mr/suivi-hydrologique-hydrogeologique/",
+    "note": "Water levels, surface and groundwater monitoring and quality variables."
+  },
+  {
+    "id": "N17",
+    "title": "Plan d’aménagement et de gestion du Parc National du Diawling 2023–2027",
+    "author": "Parc National du Diawling",
+    "year": "2023",
+    "url": "https://www.pnd.mr/wp-content/uploads/2023/08/PAG-PND-2023-2027-VF-Version-finale-Numerique_compressed_compressed.pdf",
+    "note": "Hydrological management review, consultations and changing developments around the park."
+  },
+  {
+    "id": "N18",
+    "title": "Le PND procède au Dénombrement international des oiseaux d’eau 2025",
+    "author": "Parc National du Diawling",
+    "year": "2025",
+    "url": "https://www.pnd.mr/actualites/le-pnd-procede-au-denombrement-international-des-oiseaux-deau-2025/",
+    "note": "Routes, coverage and original 2025 species and individual totals."
+  },
+  {
+    "id": "N19",
+    "title": "Le PND procède au Dénombrement international des oiseaux d’eau 2026",
+    "author": "Parc National du Diawling",
+    "year": "2026",
+    "url": "https://www.pnd.mr/actualites/le-pnd-procede-au-denombrement-international-des-oiseaux-deau-2026/",
+    "note": "January results, including retrospective figures for 2024 and 2025."
+  },
+  {
+    "id": "N20",
+    "title": "Rapport annuel 2024",
+    "author": "BACoMaB",
+    "year": "2024",
+    "url": "https://bacomab.org/wp-content/uploads/2025/05/V8-Rapport-annuel-2024-Version-numerique-Compressee.pdf",
+    "note": "Diawling fisheries. Catch, people fishing and women trading fish in 2023–24."
+  },
+  {
+    "id": "N21",
+    "title": "Monitoring of playa evaporites as seen with optical remote sensing sensors, case of Chott El Jerid, Tunisia, from 2003 to present",
+    "author": "K. Abbas, J.-P. Deroin and S. Bouaziz",
+    "year": "2018",
+    "url": "https://doi.org/10.1007/s12517-018-3410-0",
+    "note": "Abstract. Field interpretation of evaporites following floods and differences in surface minerals."
+  },
+  {
+    "id": "N22",
+    "title": "Abundance and diversity of prokaryotes in ephemeral hypersaline lake Chott El Jerid using Illumina Miseq sequencing, DGGE and qPCR assays",
+    "author": "M. Ben Abdallah et al.",
+    "year": "2018",
+    "url": "https://www.documentation.ird.fr/hor/fdi%3A010073760",
+    "note": "Wet-season sampling and molecular methods compared in the abstract."
+  },
+  {
+    "id": "N23",
+    "title": "Charte des eaux du fleuve Sénégal",
+    "author": "Organisation pour la mise en valeur du fleuve Sénégal",
+    "year": "2002",
+    "url": "https://cda-omvs.org/wp-content/uploads/attachments/2006-ef0059-crd_0.pdf",
+    "note": "Articles 9, 13 and 14. Scarcity, information and the conditional annual artificial flood."
+  },
+  {
+    "id": "N24",
+    "title": "Siwa Oasis",
+    "author": "FAO",
+    "year": "undated",
+    "url": "https://www.fao.org/giahs/giahs-around-the-world/egypt-siwa-oasis-dates-system/en",
+    "note": "Agricultural heritage account. Intercropping, farmer skills, social organization and water management."
+  },
+  {
+    "id": "N25",
+    "title": "Non-detriment finding for scimitar-horned oryx (Oryx dammah)",
+    "author": "Norwegian Scientific Committee for Food and Environment",
+    "year": "2025",
+    "url": "https://vkm.no/download/18.15cbb88f195472cce873c085/1740749711604/NDF_Oryx_dammah_Feb25.pdf",
+    "note": "VKM Bulletin 2025:08. Historical distribution, September 2022 numbers, uncertainty and maturity from the species assessment."
+  },
+  {
+    "id": "N26",
+    "title": "Environment Agency – Abu Dhabi’s successful oryx reintroduction programme results in IUCN Red List reclassification",
+    "author": "Abu Dhabi Media Office and Environment Agency – Abu Dhabi",
+    "year": "2023",
+    "url": "https://www.mediaoffice.abudhabi/en/environment/environment-agency-abu-dhabis-successful-oryx-reintroduction-programme-results-in-iucn-red-list-reclassification/",
+    "note": "20 December announcement. Programme start, translocations, target and change in status."
+  },
+  {
+    "id": "N27",
+    "title": "Benefits and pitfalls of captive conservation genetic management. Evaluating diversity in scimitar-horned oryx to support reintroduction planning",
+    "author": "R. Ogden et al.",
+    "year": "2019",
+    "url": "https://www.pure.ed.ac.uk/ws/portalfiles/portal/185094877/Manuscript_revised_R2.pdf",
+    "note": "Edinburgh manuscript, Biological Conservation 241, 108244. Founder sampling, poorly documented collections and small founder effects."
+  },
+  {
+    "id": "N28",
+    "title": "Scimitar-horned Oryx. Back to the Wild",
+    "author": "P. Chardonnet, J. Newby, S. Whitemore and J. Martin, editors",
+    "year": "2024",
+    "url": "https://www.marwell.org.uk/wp-content/uploads/2024/10/Gnusletter-Special-Issue-2-Scimitar-horned-Oryx-compressed.pdf",
+    "note": "IUCN SSC Antelope Specialist Group, Gnusletter Special Issue 2. Especially T. Wacher on post-release monitoring, pp. 64–66."
+  },
+  {
+    "id": "N29",
+    "title": "Chad Oryx Reintroduction Project, annual report 2023",
+    "author": "Sahara Conservation and partners",
+    "year": "2023",
+    "url": "https://saharaconservation.org/wp-content/uploads/2024/11/Oryx-Project-Annual-report-2023-EN.pdf",
+    "note": "Monitoring section. Transect estimates and inputs to Vortex population model, including additional releases."
+  },
+  {
+    "id": "N30",
+    "title": "Chad Oryx Reintroduction Project, annual report 2024",
+    "author": "Sahara Conservation and partners",
+    "year": "2024",
+    "url": "https://saharaconservation.org/wp-content/uploads/2025/10/Oryx-Project-Annual-report-2024-EN.pdf",
+    "note": "Population change, carcass survey table 1 and environmental conditions associated with mortality, section 4.1."
+  },
+  {
+    "id": "N31",
+    "title": "Chad Oryx Reintroduction Project, annual report July 2025 – June 2026",
+    "author": "Sahara Conservation and partners",
+    "year": "2026",
+    "url": "https://saharaconservation.org/wp-content/uploads/2026/10/Oryx-Project-Annual-report-2025-EN_compressed.pdf",
+    "note": "Transport and releases, monitoring pp. 25–27, survey coverage, oryx recovery, addax births and dama records."
+  },
+  {
+    "id": "N32",
+    "title": "Rapport d’activités Tchad, premier trimestre 2026",
+    "author": "Sahara Conservation",
+    "year": "2026",
+    "url": "https://saharaconservation.org/wp-content/uploads/2026/07/Rapport-dactivites-Tchad-T1-2026-Web.pdf",
+    "note": "French field update on transects, oryx groups and reintroduced addax."
+  },
+  {
+    "id": "N33",
+    "title": "Experience and social factors influence movement and habitat selection in scimitar-horned oryx (Oryx dammah) reintroduced into Chad",
+    "author": "M. M. Majaliwa et al.",
+    "year": "2022",
+    "url": "https://link.springer.com/article/10.1186/s40462-022-00348-z",
+    "note": "Models comparing time since release, group size and environmental effects, especially figure 3."
+  },
+  {
+    "id": "N34",
+    "title": "What is a season to an oryx? Movement rates identify three seasons for scimitar-horned oryx reintroduced into their native range",
+    "author": "K. Whyle et al.",
+    "year": "2025",
+    "url": "https://link.springer.com/article/10.1186/s40462-025-00536-7",
+    "note": "Data selection and predicted daytime movement rates for 104 animals during 2016–22."
+  },
+  {
+    "id": "N35",
+    "title": "Seasonal trade-offs between resources and human activity shape habitat selection in reintroduced scimitar-horned oryx in the Sahel",
+    "author": "C. Ngaba Waye Taroum et al.",
+    "year": "2026",
+    "url": "https://www.frontiersin.org/journals/ecology-and-evolution/articles/10.3389/fevo.2026.1849632/full",
+    "note": "Seasonal movement models, methods and limits on interpreting overlap with humans."
+  },
+  {
+    "id": "N36",
+    "title": "Gazelle–livestock interactions and impact of water resource development in the Ouadi Rimé–Ouadi Achim Reserve, Chad",
+    "author": "T. Wacher et al.",
+    "year": "2023",
+    "url": "https://www.cambridge.org/core/journals/oryx/article/gazellelivestock-interactions-and-impact-of-water-resource-development-in-the-ouadi-rimeouadi-achim-reserve-chad/7272404547675710E9F434CFB38E314E",
+    "note": "Oryx 57, pp. 205–215. Gazelles, livestock, burns, water points and proposed conservation zone."
+  },
+  {
+    "id": "N37",
+    "title": "Implementation Completion and Results Report, Chad Local Development and Adaptation Project (ALBIA)",
+    "author": "World Bank",
+    "year": "2026",
+    "url": "https://documents1.worldbank.org/curated/en/099052726185523325/pdf/BOSIB-4e53f1aa-8000-45e8-9cbd-ed38a68e2a50.pdf",
+    "note": "ICR00567, paragraphs 19–30 and monitoring critique. Attributions, firebreaks, livelihoods and reserve metrics."
+  },
+  {
+    "id": "N38",
+    "title": "On the brink of extinction. Habitat selection of addax and dorcas gazelle across the Tin Toumma desert, Niger",
+    "author": "J. A. Stabach et al.",
+    "year": "2017",
+    "url": "https://doi.org/10.1111/ddi.12563",
+    "note": "Abstract. Seven years of surveys, different correlates of occurrence, declining addax and disturbance."
+  },
+  {
+    "id": "N39",
+    "title": "Saharan addax antelope faces imminent extinction",
+    "author": "IUCN",
+    "year": "2016",
+    "url": "https://iucn.org/content/saharan-addax-antelope-faces-imminent-extinction-0",
+    "note": "May statement on the 2016 ground and aerial surveys, the 2010 estimate and development pressures."
+  },
+  {
+    "id": "N40",
+    "title": "Addax (Addax nasomaculatus) monitoring using dromedary patrols in the Tin-Toumma desert, Niger",
+    "author": "T. Bohm et al.",
+    "year": "2023",
+    "url": "https://noe.org/app/uploads/2025/07/Bohm-et-al.-2023-Gnusletter-401-Addax-monitoring-using-dromedary-patrols-in-the-Tin-Toumma-Desert-Niger.pdf",
+    "note": "Gnusletter 40(1). 2022 and 2023 survey effort, direct observations and tracks."
+  },
+  {
+    "id": "N41",
+    "title": "Fin de la coopération entre l’Etat nigérien et Noé pour la gestion de la Réserve Naturelle de Termit et Tin-Toumma",
+    "author": "Noé",
+    "year": "2025",
+    "url": "https://noe.org/fin-de-la-cooperation-entre-letat-nigerien-et-noe-pour-la-gestion-de-la-reserve-naturelle-de-termit-et-tin-toumma/",
+    "note": "Former partner’s account of the 2018 agreement, loss of funding and end of delegated management."
+  },
+  {
+    "id": "N42",
+    "title": "Genetic diversity in global populations of the critically endangered addax (Addax nasomaculatus) and its implications for conservation",
+    "author": "K. L. Dicks et al.",
+    "year": "2023",
+    "url": "https://doi.org/10.1111/eva.13515",
+    "note": "Mitochondrial comparisons, table 2 and figure 2. Nuclear variation across Tunisian herds, section 3.4."
+  },
+  {
+    "id": "N43",
+    "title": "Conservation of the Sahelo-Saharan fauna and their arid steppe habitat in Tunisia, report on 2021 conservation action and impact",
+    "author": "M. Petretto, T. Gilbert and P. Riordan",
+    "year": "2022",
+    "url": "https://www.marwell.org.uk/wp-content/uploads/2022/05/Tunisia-report_2021-new.pdf",
+    "note": "Marwell Wildlife. Addax population estimates, protected areas and translocation history."
+  },
+  {
+    "id": "N44",
+    "title": "Conservation of Sahelo-Saharan fauna and their arid steppe habitats in Tunisia, report on 2024 conservation action and impact",
+    "author": "M. Petretto and T. Gilbert",
+    "year": "2025",
+    "url": "https://www.marwell.org.uk/wp-content/uploads/2025/09/Tunisia-Annual-Report-Marwell-Wildlife-2024.pdf",
+    "note": "Marwell Wildlife. Summary, population estimates, monitoring capacity and response to drought."
+  },
+  {
+    "id": "N45",
+    "title": "The conservation status of the Nubian Bustard Nubotis nuba, a review and prognosis",
+    "author": "N. J. Collar and T. Wacher",
+    "year": "2023",
+    "url": "https://www.cambridge.org/core/journals/bird-conservation-international/article/conservation-status-of-the-nubian-bustard-nubotis-nuba-a-review-and-prognosis/1F171DD5F0C48922CAF469B82DE9263C",
+    "note": "Habitat, records in Chad, survey coverage and threats from access and infrastructure."
+  }
+]
