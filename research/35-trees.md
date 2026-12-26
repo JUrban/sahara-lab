@@ -137,7 +137,7 @@ Now change one parameter in proposal 66. Keep the 90,000 km² footprint, the 300
 | Guide intensive case | 135.00 | 610.5 | 143.3 |
 | Luxor poplar illustration, Table 4 | 279.94 | 1,265.8 | 297.1 |
 
-These are alternative water orders for **different outcomes**. The first row deliberately gives the infrastructure a much easier job. It uses a schedule proposed for a sparsely planted site and prices the corresponding volume of desalinated water. The calculation does not claim that treated effluent and desalinated water are interchangeable, that this species could be planted safely at scale, or that 9 million hectares of this design would resemble a dense forest.
+These are alternative water orders for **different outcomes**. The first row deliberately gives the infrastructure a much easier job. It uses a schedule proposed for a sparsely planted site and prices the corresponding volume of desalinated water. The calculation does not claim that treated effluent and desalinated water are interchangeable, that this species could be planted safely at scale, or that 9 million hectares of this design would resemble a dense forest. Chapter 80 adds a lower row for an acacia from the same research programme.
 
 Even that first row requires about 54 million m³ of product each day. At a hypothetical 100,000 m³/day per plant and 90% annual availability, the count rounds up to about 600 plants. At 45% recovery about 43.7 km³ of seawater must enter each year and 24.1 km³ of concentrate must leave. At fixed spacing there are about 1.84 billion tree positions. Replacing just 1% in a year would mean dealing with about 18 million positions. Neither the water bill nor the electricity count prices that work.
 

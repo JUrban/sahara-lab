@@ -6,7 +6,7 @@ Explore 72 proposals, from protecting living roots on a farm to supplying water 
 
 [Open the website](docs/index.html) · [Field guide PDF](docs/Sahara-Field-Guide.pdf) · [Research book PDF](docs/Sahara-Lab-Research.pdf) · [Editable chapters](research/)
 
-Edition 04 contains **80 chapters** spanning 889 research pages, a 48-page field guide, 12 calculators and 72 proposed field studies. The research register has 1,021 records pointing to 984 distinct URLs. Several keys can refer to the same publication. The guide uses its own numbered bibliography.
+Edition 04 contains **81 chapters** spanning 896 research pages, a 48-page field guide, 12 calculators and 72 proposed field studies. The research register has 1,026 records pointing to 989 distinct URLs. Several keys can refer to the same publication. The guide uses its own numbered bibliography.
 
 ## Choose a starting point
 
@@ -97,7 +97,7 @@ Edit the relevant source and regenerate before committing. Include updated publi
 
 ## Interpretation
 
-Sahara Lab is an AI-assisted research project prepared by ChatGPT with four Astra research contributors covering land restoration, oases and livelihoods, engineering, and climate. Source notes distinguish observations, interpretations and illustrative trials. The studies and package costs are proposed exercises. They are not procurement offers, audited project outcomes, or engineering designs. Reporting an apparently suitable area is only the beginning of a site assessment.
+Sahara Lab is an AI-assisted research project prepared by ChatGPT with four Astra research contributors covering land restoration, oases and livelihoods, engineering, and climate. Chapter 80 and its sources were added later by Claude. Source notes distinguish observations, interpretations and illustrative trials. The studies and package costs are proposed exercises. They are not procurement offers, audited project outcomes, or engineering designs. Reporting an apparently suitable area is only the beginning of a site assessment.
 
 Local rights, water claims, consent, ecosystem protection, health safeguards, operating capacity and the ability to stop are prerequisites for implementation. Intact desert can be the preferred outcome. No field visit, external peer review or stakeholder endorsement is implied.
 

@@ -12,6 +12,8 @@
 
 - Added tests of reference destinations, internal links, chapter content, calculator outputs and scenario counts.
 
+- Added chapter 80 on an acacia forest watered by one desalination plant, with Abu Dhabi as the precedent, five source records and an independent arithmetic test. Chapter 35 now points to it. Two of the new sources were read as abstracts only and the thesis and Red List through extracted text.
+
 - Packaged the project as a prebuilt GitHub Pages site with editable inputs and reconstruction scripts.
 
 The earlier field guide is preserved as the shorter route through the subject. The research edition adds evidence and dissenting cases. Publication does not imply local technical sign-off.

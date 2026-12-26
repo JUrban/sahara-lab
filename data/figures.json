@@ -1478,5 +1478,33 @@
       ]
     ],
     "note": "Same 25 km line and flow of 100 litres per second. Add the separate 300 m lift."
+  },
+  "80": {
+    "type": "Stress test",
+    "title": "One plant, five possible plantings",
+    "unit": "Area in km² from 131.4 million m³ a year",
+    "series": [
+      [
+        "Samr, 12.5 litres",
+        1411
+      ],
+      [
+        "Sidr schedule",
+        601
+      ],
+      [
+        "Ghaf schedule",
+        504
+      ],
+      [
+        "Guide sparse case",
+        350
+      ],
+      [
+        "Guide woodland",
+        88
+      ]
+    ],
+    "note": "The same annual water buys different landscapes. A 7 m grid is inferred for samr. No pipe losses are included. [Z22] [E36] [E37]"
   }
 }

@@ -47,9 +47,9 @@ for i,r in enumerate(proposals,1):
     close(prices[i],total)
 refs = read('references')
 records = json.loads((tables/'references.csl.json').read_text(encoding='utf-8'))
-assert len(refs)==len(records)==1021
+assert len(refs)==len(records)==1026
 assert {r['id']:r['url'] for r in refs}=={r['id']:r['URL'] for r in records}
-assert len({r['URL'] for r in records})==984
+assert len({r['URL'] for r in records})==989
 print('Verified all study pages, notebook prompts, choices and bibliography export.')
 
 # Match observations by slope, independently of source row order.

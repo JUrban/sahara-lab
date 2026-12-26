@@ -19149,5 +19149,100 @@
         ]
       ]
     }
+  },
+  {
+    "id": "Z21",
+    "type": "document",
+    "title": "Water use of Al Samr (Acacia tortilis) forests irrigated with saline groundwater and treated sewage effluent in the hyper-arid deserts of Abu Dhabi",
+    "author": [
+      {
+        "literal": "W. Al-Yamani et al."
+      }
+    ],
+    "URL": "https://ideas.repec.org/a/eee/agiwat/v216y2019icp361-364.html",
+    "note": "Abstract. Range of daily use, annual totals for the two supplies and the recommendation based on a constant 10 litres a day. Full article not inspected.",
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    }
+  },
+  {
+    "id": "Z22",
+    "type": "document",
+    "title": "Maintaining the hyper-arid forests of Abu Dhabi by sustainable irrigation using treated sewage effluent in conjunction with groundwater",
+    "author": [
+      {
+        "literal": "Wafa Al Yamani"
+      }
+    ],
+    "URL": "https://mro.massey.ac.nz/handle/10179/15308",
+    "note": "Massey University doctoral thesis. Chapter 7 and Table 8.1 for samr, p. 13 for the general 7 m spacing. Samr spacing was not found in the text inspected.",
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    }
+  },
+  {
+    "id": "Z23",
+    "type": "document",
+    "title": "Abu Dhabi Red List of Ecosystems",
+    "author": [
+      {
+        "literal": "S. Javed et al., editors"
+      }
+    ],
+    "URL": "https://portals.iucn.org/library/sites/library/files/documents/2023-033-En.pdf",
+    "note": "IUCN. Forest assessment, pp. 131–148. Page 133 gives 382 km² decommissioned, p. 143 gives 308. We use the first, which matches the change in extent. Survival estimate attributed to a 2018 agency assessment.",
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    }
+  },
+  {
+    "id": "Z24",
+    "type": "document",
+    "title": "The historical basis and future options for native plant-species in the hyper-arid forests of Abu Dhabi",
+    "author": [
+      {
+        "literal": "W. Al-Yamani et al."
+      }
+    ],
+    "URL": "https://www.sciencedirect.com/science/article/abs/pii/S0264837718319744",
+    "note": "Abstract. Groundwater use of 188 million m³ a year, the 2020 target, the 55-year depletion estimate and the options considered.",
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    }
+  },
+  {
+    "id": "Z25",
+    "type": "document",
+    "title": "The future health of our forests requires prudent investment now",
+    "author": [
+      {
+        "literal": "Razan Khalifa Al Mubarak, The National"
+      }
+    ],
+    "URL": "https://www.thenationalnews.com/opinion/the-future-health-of-our-forests-requires-prudent-investment-now-1.42603",
+    "note": "Opinion article by the then secretary general of the Environment Agency. Extent, tree count and dependence on irrigation.",
+    "issued": {
+      "date-parts": [
+        [
+          2017
+        ]
+      ]
+    }
   }
 ]

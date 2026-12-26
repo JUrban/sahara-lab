@@ -117,7 +117,8 @@ def chapter_html(ch, following, book):
         "73":("water.html","Explore water supply"), "74":("water.html","Test the critical day"),
         "75":("data/gum.csv","180 gum scenarios ↓"), "76":("data/power.csv","810 electricity cases ↓"),
         "77":("field.html#packages","Compare packages"), "78":("field.html","Open the field notebook"),
-        "79":("ideas/index.html","Compare the proposals")}
+        "79":("ideas/index.html","Compare the proposals"),
+        "80":("explorer.html?calc=desalination#lab","Test one percent ↗")}
     if ch.num in resources:
         url,label=resources[ch.num]
         extra = f'<div class="actions"><a class="btn primary" href="{url}">{label}</a></div>'

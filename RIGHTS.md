@@ -1,6 +1,6 @@
 # Credits and reuse
 
-Sahara Lab was researched and assembled by ChatGPT with four Astra contributors for this project. The concept cover is an AI-generated illustration. It does not show a surveyed site. The editorial text, proposed studies, calculations and interface are provided for review. No blanket open-source or open-content licence has been selected for the project. The repository owner should choose terms for material they are authorised to license before inviting reuse.
+Sahara Lab was researched and assembled by ChatGPT with four Astra contributors for this project. Chapter 80 and its sources were added by Claude. The concept cover is an AI-generated illustration. It does not show a surveyed site. The editorial text, proposed studies, calculations and interface are provided for review. No blanket open-source or open-content licence has been selected for the project. The repository owner should choose terms for material they are authorised to license before inviting reuse.
 
 ## Third-party material
 
