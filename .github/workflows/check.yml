@@ -1,0 +1,39 @@
+name: Validate publication
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  publication:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: |
+            requirements.txt
+            requirements-dev.txt
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: python -m pip install -r requirements-dev.txt
+      - name: Test checked-in site
+        run: python tools/check.py
+      - name: Rebuild all publications
+        run: python tools/build.py
+      - name: Run research and publication checks
+        run: python tools/check.py
+      - name: Check interactive pages under a project URL
+        run: |
+          python -m playwright install --with-deps chromium
+          python tests/browser.py
+      - name: Produce portable editions
+        run: python tools/portable.py ../release
