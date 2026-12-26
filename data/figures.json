@@ -347,6 +347,26 @@
     ],
     "note": "Labels are nominal shares. Observations from a reproduction of the Tamentit divider. [J06]"
   },
+  "26": {
+    "type": "Agency estimates",
+    "title": "Two accounts of the same river",
+    "unit": "Millions of cubic metres in 2024",
+    "series": [
+      [
+        "Project production",
+        934.4
+      ],
+      [
+        "Provided to utility",
+        330.96
+      ],
+      [
+        "Difference",
+        603.44
+      ]
+    ],
+    "note": "How much of the difference reached farmers? Subtracting these figures cannot tell us. [J22]"
+  },
   "00": {
     "type": "Editorial judgement",
     "title": "What would we do next?",

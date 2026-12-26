@@ -10,6 +10,7 @@ import json
 import re
 import sys
 from dataclasses import dataclass
+from functools import cached_property
 from pathlib import Path
 from urllib.parse import urlparse
 
@@ -75,7 +76,7 @@ class Chapter:
     def proposals(self):
         return [b for b in self.blocks if b.number]
 
-    @property
+    @cached_property
     def cite(self):
         return list(dict.fromkeys(CITE.findall(self.plain())))
 
