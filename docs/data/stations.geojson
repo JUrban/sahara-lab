@@ -1,0 +1,1484 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "40190",
+      "properties": {
+        "station": "40190",
+        "city": "Beer Sheva City",
+        "country": "Israel",
+        "review": "",
+        "elevation_m": 280,
+        "annual_sum_mm": 187.8,
+        "jun_sep_mm": 0.2,
+        "nov_feb_mm": 144.3,
+        "wettest_3mo": "Dec–Feb",
+        "wettest_3mo_mm": 128.9,
+        "wettest_3mo_percent": 68.63684771033014,
+        "hottest_3mo": "Jul–Sep",
+        "hottest_3mo_mm": 0.0,
+        "p_weighted_monthly_mean_c": 14.69888178913738,
+        "equal_month_mean_c": 20.7,
+        "credit": "Sahara Lab calculations based on JMA ClimatView monthly normals, 1991–2020 base period"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.8,
+          31.25
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "40199",
+      "properties": {
+        "station": "40199",
+        "city": "Eilat",
+        "country": "Israel",
+        "review": "",
+        "elevation_m": 20,
+        "annual_sum_mm": 20.7,
+        "jun_sep_mm": 0.0,
+        "nov_feb_mm": 13.0,
+        "wettest_3mo": "Dec–Feb",
+        "wettest_3mo_mm": 11.2,
+        "wettest_3mo_percent": 54.106280193236714,
+        "hottest_3mo": "Jun–Aug",
+        "hottest_3mo_mm": 0.0,
+        "p_weighted_monthly_mean_c": 20.71207729468599,
+        "equal_month_mean_c": 25.675,
+        "credit": "Sahara Lab calculations based on JMA ClimatView monthly normals, 1991–2020 base period"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.95,
+          29.55
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "60101",
+      "properties": {
+        "station": "60101",
+        "city": "Tangier aerodrome",
+        "country": "Morocco",
+        "review": "",
+        "elevation_m": 14,
+        "annual_sum_mm": 673.3,
+        "jun_sep_mm": 34.4,
+        "nov_feb_mm": 386.0,
+        "wettest_3mo": "Nov–Jan",
+        "wettest_3mo_mm": 320.7,
+        "wettest_3mo_percent": 47.631070845091344,
+        "hottest_3mo": "Jul–Sep",
+        "hottest_3mo_mm": 26.5,
+        "p_weighted_monthly_mean_c": 15.554032377840489,
+        "equal_month_mean_c": 18.1,
+        "credit": "Sahara Lab calculations based on JMA ClimatView monthly normals, 1991–2020 base period"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.91,
+          35.73
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "60135",
+      "properties": {
+        "station": "60135",
+        "city": "Rabat–Salé",
+        "country": "Morocco",
+        "review": "",
+        "elevation_m": 74,
+        "annual_sum_mm": 523.7,
+        "jun_sep_mm": 17.6,
+        "nov_feb_mm": 328.6,
+        "wettest_3mo": "Nov–Jan",
+        "wettest_3mo_mm": 266.1,
+        "wettest_3mo_percent": 50.8115333206034,
+        "hottest_3mo": "Jul–Sep",
+        "hottest_3mo_mm": 14.2,
+        "p_weighted_monthly_mean_c": 14.795799121634525,
+        "equal_month_mean_c": 17.45,
+        "credit": "Sahara Lab calculations based on JMA ClimatView monthly normals, 1991–2020 base period"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.76,
+          34.05
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "60155",
+      "properties": {
+        "station": "60155",
+        "city": "Casablanca",
+        "country": "Morocco",
+        "review": "",
+        "elevation_m": 56,
+        "annual_sum_mm": 403.5,
+        "jun_sep_mm": 15.7,
+        "nov_feb_mm": 250.9,
+        "wettest_3mo": "Nov–Jan",
+        "wettest_3mo_mm": 206.9,
+        "wettest_3mo_percent": 51.27633209417596,
+        "hottest_3mo": "Jul–Sep",
+        "hottest_3mo_mm": 12.7,
+        "p_weighted_monthly_mean_c": 16.075216852540272,
+        "equal_month_mean_c": 18.4,
+        "credit": "Sahara Lab calculations based on JMA ClimatView monthly normals, 1991–2020 base period"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.67,
+          33.57
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "60195",
+      "properties": {
+        "station": "60195",
+        "city": "Midelt",
+        "country": "Morocco",
+        "review": "",
+        "elevation_m": 1508,
+        "annual_sum_mm": 183.0,
+        "jun_sep_mm": 51.5,
+        "nov_feb_mm": 52.3,
+        "wettest_3mo": "Mar–May",
+        "wettest_3mo_mm": 58.8,
+        "wettest_3mo_percent": 32.131147540983605,
+        "hottest_3mo": "Jun–Aug",
+        "hottest_3mo_mm": 34.2,
+        "p_weighted_monthly_mean_c": 15.377486338797814,
+        "equal_month_mean_c": 15.433333333333334,
+        "credit": "Sahara Lab calculations based on JMA ClimatView monthly normals, 1991–2020 base period"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.73,
+          32.68
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "60230",
+      "properties": {
+        "station": "60230",
+        "city": "Marrakech",
+        "country": "Morocco",
+        "review": "",
+        "elevation_m": 464,
+        "annual_sum_mm": 212.5,
+        "jun_sep_mm": 26.4,
+        "nov_feb_mm": 100.2,
+        "wettest_3mo": "Jan–Mar",
+        "wettest_3mo_mm": 80.6,
+        "wettest_3mo_percent": 37.92941176470588,
+        "hottest_3mo": "Jun–Aug",
+        "hottest_3mo_mm": 8.3,
+        "p_weighted_monthly_mean_c": 17.509552941176473,
+        "equal_month_mean_c": 20.216666666666665,
+        "credit": "Sahara Lab calculations based on JMA ClimatView monthly normals, 1991–2020 base period"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.03,
+          31.62
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "60265",
+      "properties": {
+        "station": "60265",
+        "city": "Ouarzazate",
+        "country": "Morocco",
+        "review": "",
+        "elevation_m": 1136,
+        "annual_sum_mm": 107.8,
+        "jun_sep_mm": 32.5,
+        "nov_feb_mm": 35.2,
+        "wettest_3mo": "Aug–Oct",
+        "wettest_3mo_mm": 40.4,
+        "wettest_3mo_percent": 37.47680890538033,
+        "hottest_3mo": "Jun–Aug",
+        "hottest_3mo_mm": 19.9,
+        "p_weighted_monthly_mean_c": 19.216141001855288,
+        "equal_month_mean_c": 19.933333333333334,
+        "credit": "Sahara Lab calculations based on JMA ClimatView monthly normals, 1991–2020 base period"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.9,
+          30.93
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "60318",
+      "properties": {
+        "station": "60318",
+        "city": "Tétouan",
+        "country": "Morocco",
+        "review": "",
+        "elevation_m": 4,
+        "annual_sum_mm": 728.1,
+        "jun_sep_mm": 53.5,
+        "nov_feb_mm": 428.9,
+        "wettest_3mo": "Dec–Feb",
+        "wettest_3mo_mm": 350.1,
+        "wettest_3mo_percent": 48.084054388133495,
+        "hottest_3mo": "Jul–Sep",
+        "hottest_3mo_mm": 39.0,
+        "p_weighted_monthly_mean_c": 16.309476720230737,
+        "equal_month_mean_c": 18.925,
+        "credit": "Sahara Lab calculations based on JMA ClimatView monthly normals, 1991–2020 base period"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.33,
+          35.59
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "60390",
+      "properties": {
+        "station": "60390",
+        "city": "Dar El Beïda",
+        "country": "Algeria",
+        "review": "",
+        "elevation_m": 25,
+        "annual_sum_mm": 603.8,
+        "jun_sep_mm": 46.8,
+        "nov_feb_mm": 347.7,
+        "wettest_3mo": "Nov–Jan",
+        "wettest_3mo_mm": 275.7,
+        "wettest_3mo_percent": 45.66081483935078,
+        "hottest_3mo": "Jul–Sep",
+        "hottest_3mo_mm": 37.8,
+        "p_weighted_monthly_mean_c": 14.802434580987082,
+        "equal_month_mean_c": 17.95,
+        "credit": "Sahara Lab calculations based on JMA ClimatView monthly normals, 1991–2020 base period"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.22,
+          36.68
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "60525",
+      "properties": {
+        "station": "60525",
+        "city": "Biskra",
+        "country": "Algeria",
+        "review": "",
+        "elevation_m": 82,
+        "annual_sum_mm": 129.6,
+        "jun_sep_mm": 24.9,
+        "nov_feb_mm": 48.7,
+        "wettest_3mo": "Sep–Nov",
+        "wettest_3mo_mm": 46.9,
+        "wettest_3mo_percent": 36.18827160493827,
+        "hottest_3mo": "Jun–Aug",
+        "hottest_3mo_mm": 7.2,
+        "p_weighted_monthly_mean_c": 20.246836419753087,
+        "equal_month_mean_c": 22.633333333333333,
+        "credit": "Sahara Lab calculations based on JMA ClimatView monthly normals, 1991–2020 base period"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.73,
+          34.8
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "60555",
+      "properties": {
+        "station": "60555",
+        "city": "Touggourt",
+        "country": "Algeria",
+        "review": "",
+        "elevation_m": 87,
+        "annual_sum_mm": 59.8,
+        "jun_sep_mm": 10.2,
+        "nov_feb_mm": 25.8,
+        "wettest_3mo": "Jan–Mar",
+        "wettest_3mo_mm": 23.8,
+        "wettest_3mo_percent": 39.79933110367893,
+        "hottest_3mo": "Jun–Aug",
+        "hottest_3mo_mm": 3.5,
+        "p_weighted_monthly_mean_c": 18.76989966555184,
+        "equal_month_mean_c": 22.275,
+        "credit": "Sahara Lab calculations based on JMA ClimatView monthly normals, 1991–2020 base period"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.13,
+          33.12
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "60566",
+      "properties": {
+        "station": "60566",
+        "city": "Ghardaïa",
+        "country": "Algeria",
+        "review": "",
+        "elevation_m": 468,
+        "annual_sum_mm": 62.4,
+        "jun_sep_mm": 17.6,
+        "nov_feb_mm": 21.6,
+        "wettest_3mo": "Sep–Nov",
+        "wettest_3mo_mm": 23.9,
+        "wettest_3mo_percent": 38.30128205128205,
+        "hottest_3mo": "Jun–Aug",
+        "hottest_3mo_mm": 6.0,
+        "p_weighted_monthly_mean_c": 20.729807692307695,
+        "equal_month_mean_c": 22.366666666666667,
+        "credit": "Sahara Lab calculations based on JMA ClimatView monthly normals, 1991–2020 base period"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.8,
+          32.4
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "60571",
+      "properties": {
+        "station": "60571",
+        "city": "Béchar",
+        "country": "Algeria",
+        "review": "",
+        "elevation_m": 809,
+        "annual_sum_mm": 99.4,
+        "jun_sep_mm": 20.1,
+        "nov_feb_mm": 40.4,
+        "wettest_3mo": "Sep–Nov",
+        "wettest_3mo_mm": 44.9,
+        "wettest_3mo_percent": 45.17102615694165,
+        "hottest_3mo": "Jun–Aug",
+        "hottest_3mo_mm": 10.0,
+        "p_weighted_monthly_mean_c": 19.612575452716296,
+        "equal_month_mean_c": 21.733333333333334,
+        "credit": "Sahara Lab calculations based on JMA ClimatView monthly normals, 1991–2020 base period"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.25,
+          31.5
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "60611",
+      "properties": {
+        "station": "60611",
+        "city": "In Amenas",
+        "country": "Algeria",
+        "review": "",
+        "elevation_m": 561,
+        "annual_sum_mm": 20.6,
+        "jun_sep_mm": 2.4,
+        "nov_feb_mm": 4.6,
+        "wettest_3mo": "Mar–May",
+        "wettest_3mo_mm": 9.6,
+        "wettest_3mo_percent": 46.601941747572816,
+        "hottest_3mo": "Jun–Aug",
+        "hottest_3mo_mm": 1.1,
+        "p_weighted_monthly_mean_c": 21.522815533980584,
+        "equal_month_mean_c": 23.066666666666666,
+        "credit": "Sahara Lab calculations based on JMA ClimatView monthly normals, 1991–2020 base period"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.63,
+          28.05
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "60620",
+      "properties": {
+        "station": "60620",
+        "city": "Adrar",
+        "country": "Algeria",
+        "review": "",
+        "elevation_m": 279,
+        "annual_sum_mm": 15.0,
+        "jun_sep_mm": 4.3,
+        "nov_feb_mm": 5.8,
+        "wettest_3mo": "Jan–Mar",
+        "wettest_3mo_mm": 5.7,
+        "wettest_3mo_percent": 38.0,
+        "hottest_3mo": "Jun–Aug",
+        "hottest_3mo_mm": 0.8,
+        "p_weighted_monthly_mean_c": 23.512,
+        "equal_month_mean_c": 25.791666666666668,
+        "credit": "Sahara Lab calculations based on JMA ClimatView monthly normals, 1991–2020 base period"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.18,
+          27.88
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "60630",
+      "properties": {
+        "station": "60630",
+        "city": "In Salah",
+        "country": "Algeria",
+        "review": "",
+        "elevation_m": 268,
+        "annual_sum_mm": 11.2,
+        "jun_sep_mm": 2.2,
+        "nov_feb_mm": 5.4,
+        "wettest_3mo": "Jan–Mar",
+        "wettest_3mo_mm": 4.8,
+        "wettest_3mo_percent": 42.857142857142854,
+        "hottest_3mo": "Jun–Aug",
+        "hottest_3mo_mm": 0.9,
+        "p_weighted_monthly_mean_c": 23.177678571428572,
+        "equal_month_mean_c": 26.791666666666668,
+        "credit": "Sahara Lab calculations based on JMA ClimatView monthly normals, 1991–2020 base period"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.5,
+          27.23
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "60656",
+      "properties": {
+        "station": "60656",
+        "city": "Tindouf",
+        "country": "Algeria",
+        "review": "",
+        "elevation_m": 443,
+        "annual_sum_mm": 61.1,
+        "jun_sep_mm": 18.1,
+        "nov_feb_mm": 18.8,
+        "wettest_3mo": "Aug–Oct",
+        "wettest_3mo_mm": 35.0,
+        "wettest_3mo_percent": 57.283142389525366,
+        "hottest_3mo": "Jul–Sep",
+        "hottest_3mo_mm": 16.9,
+        "p_weighted_monthly_mean_c": 23.678887070376433,
+        "equal_month_mean_c": 23.783333333333335,
+        "credit": "Sahara Lab calculations based on JMA ClimatView monthly normals, 1991–2020 base period"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.17,
+          27.7
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "60670",
+      "properties": {
+        "station": "60670",
+        "city": "Djanet",
+        "country": "Algeria",
+        "review": "",
+        "elevation_m": 968,
+        "annual_sum_mm": 13.0,
+        "jun_sep_mm": 7.2,
+        "nov_feb_mm": 1.7,
+        "wettest_3mo": "May–Jul",
+        "wettest_3mo_mm": 5.0,
+        "wettest_3mo_percent": 38.46153846153846,
+        "hottest_3mo": "Jun–Aug",
+        "hottest_3mo_mm": 4.8,
+        "p_weighted_monthly_mean_c": 27.162307692307696,
+        "equal_month_mean_c": 23.883333333333333,
+        "credit": "Sahara Lab calculations based on JMA ClimatView monthly normals, 1991–2020 base period"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.47,
+          24.27
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "60680",
+      "properties": {
+        "station": "60680",
+        "city": "Tamanrasset",
+        "country": "Algeria",
+        "review": "",
+        "elevation_m": 1362,
+        "annual_sum_mm": 56.2,
+        "jun_sep_mm": 38.2,
+        "nov_feb_mm": 3.0,
+        "wettest_3mo": "Aug–Oct",
+        "wettest_3mo_mm": 33.2,
+        "wettest_3mo_percent": 59.07473309608541,
+        "hottest_3mo": "Jun–Aug",
+        "hottest_3mo_mm": 31.7,
+        "p_weighted_monthly_mean_c": 26.675266903914594,
+        "equal_month_mean_c": 22.691666666666666,
+        "credit": "Sahara Lab calculations based on JMA ClimatView monthly normals, 1991–2020 base period"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.43,
+          22.8
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "60715",
+      "properties": {
+        "station": "60715",
+        "city": "Tunis–Carthage",
+        "country": "Tunisia",
+        "review": "",
+        "elevation_m": 4,
+        "annual_sum_mm": 472.2,
+        "jun_sep_mm": 75.7,
+        "nov_feb_mm": 231.9,
+        "wettest_3mo": "Dec–Feb",
+        "wettest_3mo_mm": 178.3,
+        "wettest_3mo_percent": 37.75942397289284,
+        "hottest_3mo": "Jul–Sep",
+        "hottest_3mo_mm": 63.9,
+        "p_weighted_monthly_mean_c": 17.470097416349006,
+        "equal_month_mean_c": 19.8,
+        "credit": "Sahara Lab calculations based on JMA ClimatView monthly normals, 1991–2020 base period"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.23,
+          36.83
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "60735",
+      "properties": {
+        "station": "60735",
+        "city": "Kairouan",
+        "country": "Tunisia",
+        "review": "",
+        "elevation_m": 60,
+        "annual_sum_mm": 301.5,
+        "jun_sep_mm": 82.5,
+        "nov_feb_mm": 94.4,
+        "wettest_3mo": "Sep–Nov",
+        "wettest_3mo_mm": 114.8,
+        "wettest_3mo_percent": 38.076285240464344,
+        "hottest_3mo": "Jun–Aug",
+        "hottest_3mo_mm": 28.3,
+        "p_weighted_monthly_mean_c": 20.26729684908789,
+        "equal_month_mean_c": 21.033333333333335,
+        "credit": "Sahara Lab calculations based on JMA ClimatView monthly normals, 1991–2020 base period"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.1,
+          35.67
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "60745",
+      "properties": {
+        "station": "60745",
+        "city": "Gafsa",
+        "country": "Tunisia",
+        "review": "",
+        "elevation_m": 313,
+        "annual_sum_mm": 150.8,
+        "jun_sep_mm": 30.1,
+        "nov_feb_mm": 55.7,
+        "wettest_3mo": "Sep–Nov",
+        "wettest_3mo_mm": 52.4,
+        "wettest_3mo_percent": 34.748010610079575,
+        "hottest_3mo": "Jun–Aug",
+        "hottest_3mo_mm": 12.0,
+        "p_weighted_monthly_mean_c": 18.41558355437666,
+        "equal_month_mean_c": 20.158333333333335,
+        "credit": "Sahara Lab calculations based on JMA ClimatView monthly normals, 1991–2020 base period"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.82,
+          34.42
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "60765",
+      "properties": {
+        "station": "60765",
+        "city": "Gabès",
+        "country": "Tunisia",
+        "review": "",
+        "elevation_m": 4,
+        "annual_sum_mm": 168.5,
+        "jun_sep_mm": 28.7,
+        "nov_feb_mm": 74.7,
+        "wettest_3mo": "Sep–Nov",
+        "wettest_3mo_mm": 64.1,
+        "wettest_3mo_percent": 38.04154302670623,
+        "hottest_3mo": "Jul–Sep",
+        "hottest_3mo_mm": 26.8,
+        "p_weighted_monthly_mean_c": 18.479643916913947,
+        "equal_month_mean_c": 20.45,
+        "credit": "Sahara Lab calculations based on JMA ClimatView monthly normals, 1991–2020 base period"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.1,
+          33.88
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "61017",
+      "properties": {
+        "station": "61017",
+        "city": "Bilma",
+        "country": "Niger",
+        "review": "",
+        "elevation_m": 355,
+        "annual_sum_mm": 15.0,
+        "jun_sep_mm": 11.7,
+        "nov_feb_mm": 0.3,
+        "wettest_3mo": "Jul–Sep",
+        "wettest_3mo_mm": 11.4,
+        "wettest_3mo_percent": 76.0,
+        "hottest_3mo": "Jun–Aug",
+        "hottest_3mo_mm": 10.7,
+        "p_weighted_monthly_mean_c": 33.03933333333333,
+        "equal_month_mean_c": 27.56666666666667,
+        "credit": "Sahara Lab calculations based on JMA ClimatView monthly normals, 1991–2020 base period"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.92,
+          18.68
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "61024",
+      "properties": {
+        "station": "61024",
+        "city": "Agadez",
+        "country": "Niger",
+        "review": "",
+        "elevation_m": 501,
+        "annual_sum_mm": 164.6,
+        "jun_sep_mm": 158.2,
+        "nov_feb_mm": 0.0,
+        "wettest_3mo": "Jul–Sep",
+        "wettest_3mo_mm": 148.3,
+        "wettest_3mo_percent": 90.09720534629405,
+        "hottest_3mo": "Apr–Jun",
+        "hottest_3mo_mm": 15.5,
+        "p_weighted_monthly_mean_c": 31.969137302551637,
+        "equal_month_mean_c": 29.3,
+        "credit": "Sahara Lab calculations based on JMA ClimatView monthly normals, 1991–2020 base period"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.98,
+          16.97
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "61052",
+      "properties": {
+        "station": "61052",
+        "city": "Niamey airport",
+        "country": "Niger",
+        "review": "",
+        "elevation_m": 223,
+        "annual_sum_mm": 556.2,
+        "jun_sep_mm": 501.0,
+        "nov_feb_mm": 0.0,
+        "wettest_3mo": "Jul–Sep",
+        "wettest_3mo_mm": 419.8,
+        "wettest_3mo_percent": 75.47644732110751,
+        "hottest_3mo": "Apr–Jun",
+        "hottest_3mo_mm": 117.7,
+        "p_weighted_monthly_mean_c": 29.818824163969794,
+        "equal_month_mean_c": 29.89166666666667,
+        "credit": "Sahara Lab calculations based on JMA ClimatView monthly normals, 1991–2020 base period"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.17,
+          13.48
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "61080",
+      "properties": {
+        "station": "61080",
+        "city": "Maradi",
+        "country": "Niger",
+        "review": "",
+        "elevation_m": 372,
+        "annual_sum_mm": 523.0,
+        "jun_sep_mm": 491.1,
+        "nov_feb_mm": 0.2,
+        "wettest_3mo": "Jul–Sep",
+        "wettest_3mo_mm": 430.8,
+        "wettest_3mo_percent": 82.37093690248565,
+        "hottest_3mo": "Apr–Jun",
+        "hottest_3mo_mm": 85.4,
+        "p_weighted_monthly_mean_c": 28.386118546845125,
+        "equal_month_mean_c": 28.05833333333333,
+        "credit": "Sahara Lab calculations based on JMA ClimatView monthly normals, 1991–2020 base period"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.08,
+          13.47
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "61090",
+      "properties": {
+        "station": "61090",
+        "city": "Zinder",
+        "country": "Niger",
+        "review": "",
+        "elevation_m": 452,
+        "annual_sum_mm": 424.9,
+        "jun_sep_mm": 398.0,
+        "nov_feb_mm": 0.5,
+        "wettest_3mo": "Jul–Sep",
+        "wettest_3mo_mm": 353.8,
+        "wettest_3mo_percent": 83.2666509767004,
+        "hottest_3mo": "Apr–Jun",
+        "hottest_3mo_mm": 62.1,
+        "p_weighted_monthly_mean_c": 29.156013179571666,
+        "equal_month_mean_c": 28.675,
+        "credit": "Sahara Lab calculations based on JMA ClimatView monthly normals, 1991–2020 base period"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.98,
+          13.78
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "61223",
+      "properties": {
+        "station": "61223",
+        "city": "Timbuktu",
+        "country": "Mali",
+        "review": "",
+        "elevation_m": 263,
+        "annual_sum_mm": 186.6,
+        "jun_sep_mm": 172.6,
+        "nov_feb_mm": 0.9,
+        "wettest_3mo": "Jul–Sep",
+        "wettest_3mo_mm": 159.3,
+        "wettest_3mo_percent": 85.36977491961414,
+        "hottest_3mo": "May–Jul",
+        "hottest_3mo_mm": 64.2,
+        "p_weighted_monthly_mean_c": 32.04335476956056,
+        "equal_month_mean_c": 29.48333333333333,
+        "credit": "Sahara Lab calculations based on JMA ClimatView monthly normals, 1991–2020 base period"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3,
+          16.72
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "61291",
+      "properties": {
+        "station": "61291",
+        "city": "Bamako / Sénou",
+        "country": "Mali",
+        "review": "",
+        "elevation_m": 380,
+        "annual_sum_mm": 951.3,
+        "jun_sep_mm": 802.2,
+        "nov_feb_mm": 2.3,
+        "wettest_3mo": "Jul–Sep",
+        "wettest_3mo_mm": 685.7,
+        "wettest_3mo_percent": 72.08031115315883,
+        "hottest_3mo": "Mar–May",
+        "hottest_3mo_mm": 92.5,
+        "p_weighted_monthly_mean_c": 26.955839377693685,
+        "equal_month_mean_c": 27.825,
+        "credit": "Sahara Lab calculations based on JMA ClimatView monthly normals, 1991–2020 base period"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.95,
+          12.53
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "61404",
+      "properties": {
+        "station": "61404",
+        "city": "Zouérate",
+        "country": "Mauritania",
+        "review": "",
+        "elevation_m": 343,
+        "annual_sum_mm": 52.1,
+        "jun_sep_mm": 31.6,
+        "nov_feb_mm": 7.3,
+        "wettest_3mo": "Aug–Oct",
+        "wettest_3mo_mm": 35.4,
+        "wettest_3mo_percent": 67.94625719769674,
+        "hottest_3mo": "Jul–Sep",
+        "hottest_3mo_mm": 24.0,
+        "p_weighted_monthly_mean_c": 28.99481765834933,
+        "equal_month_mean_c": 26.116666666666667,
+        "credit": "Sahara Lab calculations based on JMA ClimatView monthly normals, 1991–2020 base period"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -12.48,
+          22.75
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "61415",
+      "properties": {
+        "station": "61415",
+        "city": "Nouadhibou",
+        "country": "Mauritania",
+        "review": "",
+        "elevation_m": 5,
+        "annual_sum_mm": 23.6,
+        "jun_sep_mm": 7.3,
+        "nov_feb_mm": 8.0,
+        "wettest_3mo": "Aug–Oct",
+        "wettest_3mo_mm": 12.1,
+        "wettest_3mo_percent": 51.271186440677965,
+        "hottest_3mo": "Aug–Oct",
+        "hottest_3mo_mm": 12.1,
+        "p_weighted_monthly_mean_c": 22.147457627118644,
+        "equal_month_mean_c": 21.725,
+        "credit": "Sahara Lab calculations based on JMA ClimatView monthly normals, 1991–2020 base period"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -17.03,
+          20.93
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "61442",
+      "properties": {
+        "station": "61442",
+        "city": "Nouakchott",
+        "country": "Mauritania",
+        "review": "",
+        "elevation_m": 2,
+        "annual_sum_mm": 131.7,
+        "jun_sep_mm": 111.5,
+        "nov_feb_mm": 11.6,
+        "wettest_3mo": "Jul–Sep",
+        "wettest_3mo_mm": 107.9,
+        "wettest_3mo_percent": 81.92862566438876,
+        "hottest_3mo": "Aug–Oct",
+        "hottest_3mo_mm": 105.6,
+        "p_weighted_monthly_mean_c": 28.426119969627944,
+        "equal_month_mean_c": 25.85,
+        "credit": "Sahara Lab calculations based on JMA ClimatView monthly normals, 1991–2020 base period"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.95,
+          18.1
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "61497",
+      "properties": {
+        "station": "61497",
+        "city": "Néma",
+        "country": "Mauritania",
+        "review": "",
+        "elevation_m": 269,
+        "annual_sum_mm": 245.7,
+        "jun_sep_mm": 224.4,
+        "nov_feb_mm": 1.2,
+        "wettest_3mo": "Jul–Sep",
+        "wettest_3mo_mm": 205.2,
+        "wettest_3mo_percent": 83.51648351648352,
+        "hottest_3mo": "Apr–Jun",
+        "hottest_3mo_mm": 23.1,
+        "p_weighted_monthly_mean_c": 32.31017501017501,
+        "equal_month_mean_c": 31.025,
+        "credit": "Sahara Lab calculations based on JMA ClimatView monthly normals, 1991–2020 base period"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.27,
+          16.6
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "61630",
+      "properties": {
+        "station": "61630",
+        "city": "Matam",
+        "country": "Senegal",
+        "review": "",
+        "elevation_m": 15,
+        "annual_sum_mm": 383.6,
+        "jun_sep_mm": 361.9,
+        "nov_feb_mm": 2.2,
+        "wettest_3mo": "Jul–Sep",
+        "wettest_3mo_mm": 333.6,
+        "wettest_3mo_percent": 86.96558915537018,
+        "hottest_3mo": "Apr–Jun",
+        "hottest_3mo_mm": 30.1,
+        "p_weighted_monthly_mean_c": 31.06438998957247,
+        "equal_month_mean_c": 30.65,
+        "credit": "Sahara Lab calculations based on JMA ClimatView monthly normals, 1991–2020 base period"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -13.25,
+          15.63
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "61641",
+      "properties": {
+        "station": "61641",
+        "city": "Dakar / Yoff",
+        "country": "Senegal",
+        "review": "",
+        "elevation_m": 24,
+        "annual_sum_mm": 401.3,
+        "jun_sep_mm": 371.3,
+        "nov_feb_mm": 2.5,
+        "wettest_3mo": "Jul–Sep",
+        "wettest_3mo_mm": 362.6,
+        "wettest_3mo_percent": 90.3563418888612,
+        "hottest_3mo": "Aug–Oct",
+        "hottest_3mo_mm": 334.4,
+        "p_weighted_monthly_mean_c": 27.726812858210813,
+        "equal_month_mean_c": 24.625,
+        "credit": "Sahara Lab calculations based on JMA ClimatView monthly normals, 1991–2020 base period"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -17.5,
+          14.73
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "62019",
+      "properties": {
+        "station": "62019",
+        "city": "Sirte",
+        "country": "Libya",
+        "review": "",
+        "elevation_m": 13,
+        "annual_sum_mm": 178.4,
+        "jun_sep_mm": 9.1,
+        "nov_feb_mm": 130.9,
+        "wettest_3mo": "Dec–Feb",
+        "wettest_3mo_mm": 111.7,
+        "wettest_3mo_percent": 62.61210762331839,
+        "hottest_3mo": "Jul–Sep",
+        "hottest_3mo_mm": 8.0,
+        "p_weighted_monthly_mean_c": 17.7597533632287,
+        "equal_month_mean_c": 21.325,
+        "credit": "Sahara Lab calculations based on JMA ClimatView monthly normals, 1991–2020 base period"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.58,
+          31.2
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "62271",
+      "properties": {
+        "station": "62271",
+        "city": "Kufra",
+        "country": "Libya",
+        "review": "",
+        "elevation_m": 417,
+        "annual_sum_mm": 1.8,
+        "jun_sep_mm": 0.4,
+        "nov_feb_mm": 0.6,
+        "wettest_3mo": "Feb–Apr",
+        "wettest_3mo_mm": 0.7,
+        "wettest_3mo_percent": 38.888888888888886,
+        "hottest_3mo": "Jun–Aug",
+        "hottest_3mo_mm": 0.4,
+        "p_weighted_monthly_mean_c": 24.022222222222222,
+        "equal_month_mean_c": 24.725,
+        "credit": "Sahara Lab calculations based on JMA ClimatView monthly normals, 1991–2020 base period"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.3,
+          24.22
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "62306",
+      "properties": {
+        "station": "62306",
+        "city": "Mersa Matruh",
+        "country": "Egypt",
+        "review": "",
+        "elevation_m": 29,
+        "annual_sum_mm": 133.6,
+        "jun_sep_mm": 0.6,
+        "nov_feb_mm": 107.7,
+        "wettest_3mo": "Nov–Jan",
+        "wettest_3mo_mm": 89.2,
+        "wettest_3mo_percent": 66.76646706586827,
+        "hottest_3mo": "Jul–Sep",
+        "hottest_3mo_mm": 0.6,
+        "p_weighted_monthly_mean_c": 16.045284431137723,
+        "equal_month_mean_c": 20.133333333333333,
+        "credit": "Sahara Lab calculations based on JMA ClimatView monthly normals, 1991–2020 base period"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.22,
+          31.33
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "62378",
+      "properties": {
+        "station": "62378",
+        "city": "Helwan",
+        "country": "Egypt",
+        "review": "",
+        "elevation_m": 139,
+        "annual_sum_mm": 29.7,
+        "jun_sep_mm": 0.2,
+        "nov_feb_mm": 18.5,
+        "wettest_3mo": "Jan–Mar",
+        "wettest_3mo_mm": 18.1,
+        "wettest_3mo_percent": 60.94276094276094,
+        "hottest_3mo": "Jun–Aug",
+        "hottest_3mo_mm": 0.0,
+        "p_weighted_monthly_mean_c": 16.739393939393942,
+        "equal_month_mean_c": 22.333333333333336,
+        "credit": "Sahara Lab calculations based on JMA ClimatView monthly normals, 1991–2020 base period"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.35,
+          29.86
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "62414",
+      "properties": {
+        "station": "62414",
+        "city": "Aswan",
+        "country": "Egypt",
+        "review": "",
+        "elevation_m": 202,
+        "annual_sum_mm": 3.6,
+        "jun_sep_mm": 0.3,
+        "nov_feb_mm": 0.4,
+        "wettest_3mo": "Mar–May",
+        "wettest_3mo_mm": 2.2,
+        "wettest_3mo_percent": 61.111111111111114,
+        "hottest_3mo": "Jun–Aug",
+        "hottest_3mo_mm": 0.0,
+        "p_weighted_monthly_mean_c": 25.644444444444446,
+        "equal_month_mean_c": 27.083333333333332,
+        "credit": "Sahara Lab calculations based on JMA ClimatView monthly normals, 1991–2020 base period"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.82,
+          23.96
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "62417",
+      "properties": {
+        "station": "62417",
+        "city": "Siwa",
+        "country": "Egypt",
+        "review": "",
+        "elevation_m": -15,
+        "annual_sum_mm": 4.0,
+        "jun_sep_mm": 0.0,
+        "nov_feb_mm": 3.1,
+        "wettest_3mo": "Jan–Mar",
+        "wettest_3mo_mm": 3.1,
+        "wettest_3mo_percent": 77.5,
+        "hottest_3mo": "Jun–Aug",
+        "hottest_3mo_mm": 0.0,
+        "p_weighted_monthly_mean_c": 16.23,
+        "equal_month_mean_c": 22.783333333333335,
+        "credit": "Sahara Lab calculations based on JMA ClimatView monthly normals, 1991–2020 base period"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.48,
+          29.2
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "62435",
+      "properties": {
+        "station": "62435",
+        "city": "Kharga Agrimet",
+        "country": "Egypt",
+        "review": "",
+        "elevation_m": 59,
+        "annual_sum_mm": 0.6,
+        "jun_sep_mm": 0.0,
+        "nov_feb_mm": 0.2,
+        "wettest_3mo": "Mar–May",
+        "wettest_3mo_mm": 0.4,
+        "wettest_3mo_percent": 66.66666666666667,
+        "hottest_3mo": "Jun–Aug",
+        "hottest_3mo_mm": 0.0,
+        "p_weighted_monthly_mean_c": 24.85,
+        "equal_month_mean_c": 25.316666666666666,
+        "credit": "Sahara Lab calculations based on JMA ClimatView monthly normals, 1991–2020 base period"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.54,
+          25.46
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "62641",
+      "properties": {
+        "station": "62641",
+        "city": "Port Sudan",
+        "country": "Sudan",
+        "review": "",
+        "elevation_m": 3,
+        "annual_sum_mm": 61.5,
+        "jun_sep_mm": 6.5,
+        "nov_feb_mm": 36.0,
+        "wettest_3mo": "Oct–Dec",
+        "wettest_3mo_mm": 50.2,
+        "wettest_3mo_percent": 81.6260162601626,
+        "hottest_3mo": "Jun–Aug",
+        "hottest_3mo_mm": 6.5,
+        "p_weighted_monthly_mean_c": 28.791707317073172,
+        "equal_month_mean_c": 29.43333333333333,
+        "credit": "Sahara Lab calculations based on JMA ClimatView monthly normals, 1991–2020 base period"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.22,
+          19.58
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "62650",
+      "properties": {
+        "station": "62650",
+        "city": "Dongola",
+        "country": "Sudan",
+        "review": "",
+        "elevation_m": 226,
+        "annual_sum_mm": 10.6,
+        "jun_sep_mm": 10.0,
+        "nov_feb_mm": 0.0,
+        "wettest_3mo": "Jul–Sep",
+        "wettest_3mo_mm": 9.9,
+        "wettest_3mo_percent": 93.39622641509433,
+        "hottest_3mo": "Jun–Aug",
+        "hottest_3mo_mm": 9.0,
+        "p_weighted_monthly_mean_c": 35.677358490566036,
+        "equal_month_mean_c": 28.85,
+        "credit": "Sahara Lab calculations based on JMA ClimatView monthly normals, 1991–2020 base period"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.48,
+          19.17
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "62680",
+      "properties": {
+        "station": "62680",
+        "city": "Atbara",
+        "country": "Sudan",
+        "review": "Verify May before use. See chapter 49, sources E48 and E55–57.",
+        "elevation_m": 347,
+        "annual_sum_mm": 170.6,
+        "jun_sep_mm": 48.2,
+        "nov_feb_mm": 0.0,
+        "wettest_3mo": "May–Jul",
+        "wettest_3mo_mm": 120.1,
+        "wettest_3mo_percent": 70.39859320046894,
+        "hottest_3mo": "May–Jul",
+        "hottest_3mo_mm": 120.1,
+        "p_weighted_monthly_mean_c": 34.71559202813599,
+        "equal_month_mean_c": 30.69166666666667,
+        "credit": "Sahara Lab calculations based on JMA ClimatView monthly normals, 1991–2020 base period"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          33.97,
+          17.7
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "62721",
+      "properties": {
+        "station": "62721",
+        "city": "Khartoum",
+        "country": "Sudan",
+        "review": "",
+        "elevation_m": 382,
+        "annual_sum_mm": 151.2,
+        "jun_sep_mm": 137.9,
+        "nov_feb_mm": 0.0,
+        "wettest_3mo": "Jul–Sep",
+        "wettest_3mo_mm": 135.1,
+        "wettest_3mo_percent": 89.35185185185185,
+        "hottest_3mo": "Apr–Jun",
+        "hottest_3mo_mm": 6.2,
+        "p_weighted_monthly_mean_c": 32.25066137566138,
+        "equal_month_mean_c": 30.51666666666667,
+        "credit": "Sahara Lab calculations based on JMA ClimatView monthly normals, 1991–2020 base period"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.55,
+          15.6
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "64700",
+      "properties": {
+        "station": "64700",
+        "city": "N’Djamena",
+        "country": "Chad",
+        "review": "",
+        "elevation_m": 295,
+        "annual_sum_mm": 573.6,
+        "jun_sep_mm": 518.8,
+        "nov_feb_mm": 0.0,
+        "wettest_3mo": "Jul–Sep",
+        "wettest_3mo_mm": 463.2,
+        "wettest_3mo_percent": 80.75313807531381,
+        "hottest_3mo": "Apr–Jun",
+        "hottest_3mo_mm": 88.2,
+        "p_weighted_monthly_mean_c": 28.287622036262206,
+        "equal_month_mean_c": 28.675,
+        "credit": "Sahara Lab calculations based on JMA ClimatView monthly normals, 1991–2020 base period"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.03,
+          12.13
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "65503",
+      "properties": {
+        "station": "65503",
+        "city": "Ouagadougou",
+        "country": "Burkina Faso",
+        "review": "",
+        "elevation_m": 303,
+        "annual_sum_mm": 763.6,
+        "jun_sep_mm": 647.6,
+        "nov_feb_mm": 1.2,
+        "wettest_3mo": "Jul–Sep",
+        "wettest_3mo_mm": 562.3,
+        "wettest_3mo_percent": 73.63803038239917,
+        "hottest_3mo": "Mar–May",
+        "hottest_3mo_mm": 79.8,
+        "p_weighted_monthly_mean_c": 28.237938711367207,
+        "equal_month_mean_c": 28.85,
+        "credit": "Sahara Lab calculations based on JMA ClimatView monthly normals, 1991–2020 base period"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.52,
+          12.35
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "65510",
+      "properties": {
+        "station": "65510",
+        "city": "Bobo-Dioulasso",
+        "country": "Burkina Faso",
+        "review": "",
+        "elevation_m": 432,
+        "annual_sum_mm": 1049.3,
+        "jun_sep_mm": 805.4,
+        "nov_feb_mm": 10.7,
+        "wettest_3mo": "Jul–Sep",
+        "wettest_3mo_mm": 666.9,
+        "wettest_3mo_percent": 63.556656818831605,
+        "hottest_3mo": "Mar–May",
+        "hottest_3mo_mm": 162.0,
+        "p_weighted_monthly_mean_c": 26.529190889164205,
+        "equal_month_mean_c": 27.625,
+        "credit": "Sahara Lab calculations based on JMA ClimatView monthly normals, 1991–2020 base period"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.3,
+          11.17
+        ]
+      }
+    }
+  ]
+}

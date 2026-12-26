@@ -399,3 +399,61 @@ caption{text-align:left;font-size:.9rem;margin-bottom:.6em}
 @media (max-width:530px){#auditControls .studycontrols{grid-template-columns:1fr}}
 @media print{#auditControls{display:none}.audit{display:block;break-inside:avoid}.audit h3{margin-top:1.2em}.audit-source{display:block}}
 
+
+/* Historical tank comparison */
+#replayExample{background:var(--sea);color:var(--cream);padding:clamp(1.25rem,3.4vw,3rem);margin-bottom:1.4rem}
+#replayExample .eyebrow{color:var(--gold)}
+#replayExample h2,.replaypage h2{font-size:clamp(1.9rem,3.4vw,3.3rem);margin:0 0 .52em}
+.replaypage p{max-width:82ch}
+.replaypage .note{margin-block:1em}
+#trialSource,#trialCondition,#trialFault{padding:.85em 1.35em;border-left:3px solid var(--rust);background:var(--sand);max-width:none;margin:1.5em 0}
+#trialFault{color:var(--rust)}
+#trialMatrix{display:grid;gap:5px;margin:1em 0 2.3em}
+#trialMatrix button{display:grid;grid-template-columns:4rem 1fr 5rem;gap:1rem;align-items:center;color:var(--sea);border:none;background:var(--mist);padding:.5rem}
+#trialMatrix span{display:grid;grid-template-columns:repeat(12,1fr);gap:3px;align-items:center}
+#trialMatrix i{font:400 1rem/1.65rem var(--mono);height:1.65rem;color:#fff;background:#276353}
+#trialMatrix i.miss{background:#a13e21}
+#trialMatrix button[aria-pressed=true]{background:var(--gold)}
+#trialMatrix button:hover{box-shadow:inset 0 0 0 2px var(--ink)}
+#trialMatrix strong,#trialMatrix small{font:.87rem/1 var(--mono)}
+#trialResults h3{font-size:1.7rem}
+.replaydata{border-top:1px solid var(--line);padding-top:3em;margin-top:3em}
+.replaypage table{font-variant-numeric:tabular-nums}
+.replaypage table td,.replaypage table th{text-align:right;white-space:nowrap}
+.replaypage table th:first-child{text-align:left}
+@media(max-width:580px){#trialMatrix button{grid-template-columns:3rem 1fr 3.65rem;gap:3px;padding-inline:.25rem}#trialMatrix strong,#trialMatrix small{font-size:.75rem}#trialMatrix span{gap:1px}}
+@media print{.replaypage .pickers{display:none}}
+
+
+/* Proposal permalinks, notebook and water scenarios */
+.focus{max-width:970px;padding-block:clamp(2rem,4vw,4rem) 6rem;overflow-wrap:anywhere}
+.focus h1{max-width:19ch;font-size:clamp(2.55rem,5.1vw,4.75rem)}
+.focus h2{font-size:clamp(1.95rem,3vw,2.7rem);margin-bottom:1rem}
+.focus p{max-width:70ch;margin:1.15rem 0}
+.focus .lead{font-size:1.25rem}
+.panel{padding:clamp(1.1rem,3vw,2.3rem);background:var(--mist);margin:2.4rem 0;border-radius:6px}
+.choices{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.65rem;margin-top:2rem}
+.choice{padding:1.5rem 0;border-top:1px solid var(--line)}
+.choice h2{font-size:1.65rem;line-height:1.15}
+.choice a{display:block;color:var(--rust);margin-top:.7em}
+.choice a:hover{color:var(--ink)}
+.focus .result{border-left:4px solid var(--rust);padding-left:1.25em;margin:2.25em 0}
+.focus select,.focus input,.focus textarea{box-sizing:border-box;max-width:100%;font:inherit;color:var(--ink)}
+.focus select,.focus textarea{width:100%;border:1px solid #6c8378;padding:.7rem;border-radius:5px;background:white;display:block;margin-top:.4rem}
+.focus label{font-weight:bold;display:block}
+.prompt{margin-top:1.8rem;break-inside:avoid}
+.prompt span{display:block;font-weight:400;margin:.35rem 0 .65rem}
+.focus textarea{resize:vertical;min-height:6rem}
+.focus .paper{display:none}
+.focus a.btn:hover{color:var(--ink)}
+.focus #restore{font-size:.87rem}
+@media(max-width:720px){.choices{grid-template-columns:1fr;gap:1rem}.focus .actions{gap:.95rem}.focus .btn{max-width:100%;text-align:left}.focus h1{max-width:none}}
+@media print{
+ body.field .focus{padding:0;width:100%;font-size:11pt}
+ body.field #packages,body.field .focus>p,body.field .focus>h1,body.field #status,body.field .prompt textarea{display:none}
+ body.field .panel{background:white;margin:0;padding:0}
+ body.field .prompt{margin-top:12pt}
+ body.field .prompt span{margin:.25rem 0}
+ body.field .paper{white-space:pre-wrap;display:block;min-height:78pt;border:1px solid #889990;padding:6pt;margin:.3rem 0}
+ body.field .prompt:nth-of-type(4n+6){break-before:page}
+}

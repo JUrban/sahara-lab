@@ -1,0 +1,65 @@
+<main class="wrap ledger replaypage" id="main">
+  <div class="sectionhead">
+    <div><p class="eyebrow">Historical replay &nbsp;/&nbsp; Niger 2008–2024</p>
+      <h1>Did the tank last until the rain?</h1></div>
+    <div>
+      <p>Size a tank with ten years of rainfall. Then follow it through the next seven. An average year smooths away the dry spells that cost a nursery its seedlings.</p>
+      <p>The rainfall comes from published station tables. Each roof, tank and request for water is hypothetical. The calculation tests monthly quantities and cannot promise a daily supply.</p>
+      <div class="actions"><a href="research.html#ch-54" class="under">Read the experiment ↗</a><a href="#records" class="under">Data &amp; sources ↓</a></div>
+    </div>
+  </div>
+  <noscript><p>Enable JavaScript for the replay. The example, data and research below work without it.</p></noscript>
+  <aside id="replayExample">
+    <p class="eyebrow">Try the source comparison</p>
+    <h2>A storm moves by a month</h2>
+    <p>At N’Guigmi, two official tables report the same 369.1 mm for 2020. One puts 118.1 mm in August, the other in July. With the default ten-year design, the seven-year shortfall falls from 1,052.5 litres to 90 when you choose the regional 2020 record. Try switching between the national tables and E90 for 2020.</p>
+  </aside>
+  <section id="trialApp" hidden>
+    <div class="pickers">
+      <label>Station<select id="trialStation">@STATIONS@</select></label>
+      <label>Replace one interval<select id="trialVariant"></select></label>
+      <label>Roof area, m²<input id="trial-area" type="number" min="1" max="5000" step="1" value="100"></label>
+      <label>Rain collected, %<input id="trial-percent" type="number" min="0" max="100" step="1" value="75"></label>
+      <label>Annual demand, litres<input id="trial-annual" type="number" min="1" max="1000000" step="1" value="12000"></label>
+      <label>Demand pattern<select id="trial-profile"><option value="flat">Equal every month</option>
+        <option value="summer">June–September peak</option><option value="winter">November–February peak</option></select></label>
+      <label>Within each month<select id="trial-order"><option value="net">Balance the month</option><option value="rain_first">Fill and spill first</option>
+        <option value="demand_first">Use stored water first</option></select></label>
+      <label>Your tank, litres<input id="trial-capacity" type="number" min="0" max="10000000" step="1" value="5000"></label>
+      <button class="linkbutton" id="trialReset" type="button">Restore the example</button>
+    </div>
+    <p class="note">A peak month requests four times as much as a quiet month. In the balanced case, rain can meet demand in the same month before overflow. The other two choices put all collection or all demand first.</p>
+    <p role="alert" id="trialFault" hidden></p>
+    <div id="trialResults">
+      <p id="trialSource" role="status"></p>
+      <h2>Three tanks, seven test years</h2>
+      <p>The first tank repeats a single average year for sizing. The second repeats the whole 2008–2017 sequence. Each is the smallest model tank that meets every request on that cycle. The third holds the quantity you entered.</p>
+      <p class="note">All start empty in January 2008 and carry their December 2017 balance into the test. The 84 months shown begin in January 2018. No refilling between years. All volumes are in litres. Results are rounded for display.</p>
+      <div tabindex="0" role="region" aria-live="polite" aria-label="Tank comparison" class="scrollable" id="trialTotals"></div>
+      <p id="trialCondition">The ten-year supply falls short of demand. No finite tank can sustain the repeating schedule. Your tank still shows the service possible during the recorded months.</p>
+      <div class="pickers">
+        <label>Inspect a tank<select id="trialModel"><option value="mean">Average year</option><option value="decade" selected>Ten-year record</option><option value="custom">Your tank</option></select></label>
+        <label>Show monthly accounts for<select id="trialYear">@YEARS@</select></label>
+        <button type="button" id="trialExport" class="linkbutton">Download all feasible ledgers ↓</button>
+      </div>
+      <p class="note">Read each year from January to December. A cross marks a month with unmet demand. Choose a year to see the amounts.</p>
+      <div id="trialMatrix"></div>
+      <h3 id="trialTableTitle"></h3>
+      <div id="trialDetails" tabindex="0" role="region" aria-label="Monthly account" class="scrollable"></div>
+      <details class="audit-method"><summary id="trialGapsTitle">Possible runs without a rain day</summary>
+        <p>Each range describes the shortest and longest possible run without a reported rain day, given only the monthly counts. All windows begin in July. The last column includes the next six months after December, so 2024 has no complete row there.</p>
+        <p>These are mathematical limits. The actual dates are unknown. A dash in the yearbook adds no days in the calculation. Alternative amounts above do not change the day counts. The July 2020 gap at N’Guigmi is disputed.</p>
+        <div id="trialGaps" tabindex="0" role="region" aria-label="Longest gap bounds" class="scrollable"></div>
+        <a href="research.html#ch-55" class="under">Why these bounds work ↗</a>
+      </details>
+    </div>
+  </section>
+  <section id="records" class="replaydata">
+    <p class="eyebrow">Inspect the inputs</p>
+    <h2>When the tables disagree</h2>
+    <p>We retain the monthly cells and grant no water for a dash. Eight of the 68 station-years have conflicting amounts in at least one comparison with a printed total. The discrepancies range from a tenth of a millimetre to over 240 mm. Check the register before interpreting a single result.</p>
+    <p>The four stations come from national yearbooks <a href="research.html#ref-E71">E71</a>, <a href="research.html#ref-E72">E72</a>, <a href="research.html#ref-E73">E73</a> and <a href="research.html#ref-E74">E74</a>. The optional replacements come from regional yearbooks <a href="research.html#ref-E90">E90</a> and <a href="research.html#ref-E92">E92</a> and selected precipitation observations in <a href="research.html#ref-E91">JMA ClimatView</a> from the Japan Meteorological Agency. The latter replace June through October 2020 only. Values selected and rearranged by Sahara Lab.</p>
+    <div class="actions">@LINKS@</div>
+  </section>
+</main>
+<script id="replayData" type="application/json">@DATA@</script>

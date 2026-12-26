@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Egyptian treatment stations | Sahara Lab</title>
+<meta name="description" content="Egyptian treatment stations">
+<meta name="author" content="ChatGPT">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#133831">
+<link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/site.css">
+<script defer src="assets/water.js"></script>
+</head>
+<body class="water">
+<a href="#main" class="skip">Skip to content</a>
+<header><div class="wrap mast">
+<a class="brand" href="index.html"><img width="39" height="39" src="assets/mark.svg" alt="">Sahara Lab</a>
+<nav aria-label="Main"><a href="explorer.html#browse">72 ideas</a><a href="explorer.html#lab">Calculators</a>
+<a href="research.html#contents">Research</a><a href="studies.html">Study budgets</a><a href="atlas.html">Atlas</a><a href="field.html">Field notebook</a>
+<a href="index.html#downloads">Downloads</a></nav>
+</div></header>
+<main class="wrap focus" id="main"><p class="eyebrow">Egypt / 2023–24 / CAPMAS</p>
+    <h1>What can 518 stations supply?</h1><p class="lead">Test one hypothetical grove per station. The published data give totals for 73 groups. Each group admits many possible distributions among its stations.</p>
+    <form class="panel" id="flow"><div class="choices"><div><label for="w0">Hectares per grove</label><select id="w0"><option value="5" >5</option><option value="15" >15</option><option value="25" selected>25</option><option value="40.5" >40.5</option></select></div><div><label for="w1">Output available (%)</label><select id="w1"><option value="5" >5</option><option value="10" selected>10</option><option value="20" >20</option><option value="50" >50</option></select></div><div><label for="w2">Treatment categories</label><select id="w2"><option value="PST" selected>All categories</option><option value="ST" >Secondary and tertiary</option><option value="T" >Tertiary only</option></select></div><div><label for="w3">Delivery efficiency (%)</label><select id="w3"><option value="100" >100</option><option value="75" selected>75</option></select></div><div><label for="w4">Gross m³/ha per year</label><select id="w4"><option value="7500" >7500</option><option value="15000" selected>15000</option><option value="22500" >22500</option></select></div><div><label for="w5">Peak demand (% of mean)</label><select id="w5"><option value="100" >100</option><option value="150" selected>150</option></select></div><div><label for="w6">Source flow (% of mean)</label><select id="w6"><option value="100" >100</option><option value="50" selected>50</option></select></div></div><div class="result" aria-live="polite">
+    <p class="eyebrow">Possible count above or at the volume threshold</p><h2 id="countRange">16–162 of 518 stations</h2>
+    <p id="threshold">15 million m³ per year at the source.</p><p id="equal">An equal split within each group gives 46.</p></div>
+    <button class="btn outline" type="reset">Reset example</button></form>
+    <noscript>These results describe the original settings. Enable JavaScript to change the example or use the CSV below.</noscript>
+    <h2>Why an interval?</h2><p>Divide each group total by the threshold and round down, capped at its station count. This gives the maximum possible count. If the group mean clears the threshold at least one must qualify. Otherwise an equal division could leave every station below it.</p>
+    <p>The threshold expresses a peak rate as an annual equivalent. All eligible stations face the same assumed conditions. Quality, prior claims, location and operating schedules still require verification. The number of authorised sites could be zero.</p>
+    <div class="actions"><a class="btn primary" href="research.html#ch-73">Read the method ↗</a><a class="under" href="research.html#ch-74">Stress test ↗</a><a class="under" href="data/egypt.csv" download>73 groups ↓</a><a class="under" href="data/water-bounds.csv" download>1,152 cases ↓</a></div>
+    <script type="application/json" id="cells">[[20, "Cairo", "S", 14405, 4], [20, "Alexandria", "T", 60, 3], [20, "Alexandria", "S", 3825, 17], [20, "Alexandria", "P", 1554, 1], [20, "Port Said", "T", 79, 2], [20, "Port Said", "S", 715, 5], [20, "Suez", "S", 712, 2], [20, "Damietta", "T", 1, 1], [20, "Damietta", "S", 1086, 25], [20, "Dakahlia", "S", 2264, 54], [20, "Sharkia", "S", 1151, 37], [20, "Kalyoubia", "T", 12, 3], [20, "Kalyoubia", "S", 1242, 21], [20, "Kafr El Sheikh", "S", 1018, 23], [20, "Gharbia", "S", 1826, 40], [20, "Gharbia", "P", 4, 2], [20, "Menoufia", "S", 1385, 27], [20, "Behera", "S", 1900, 34], [20, "Ismailia", "S", 765, 8], [20, "Giza", "S", 8544, 6], [20, "Beni Suef", "T", 284, 4], [20, "Beni Suef", "S", 385, 13], [20, "Fayoum", "S", 851, 27], [20, "Menia", "T", 3, 2], [20, "Menia", "S", 586, 12], [20, "Asyout", "T", 600, 7], [20, "Asyout", "S", 139, 6], [20, "Asyout", "P", 45, 1], [20, "Suhag", "T", 336, 5], [20, "Suhag", "S", 450, 8], [20, "Qena", "S", 535, 12], [20, "Aswan", "T", 518, 4], [20, "Aswan", "S", 140, 2], [20, "Aswan", "P", 272, 11], [20, "Luxor", "S", 379, 5], [20, "Red Sea", "T", 152, 1], [20, "Red Sea", "S", 14, 1], [20, "Red Sea", "P", 35, 3], [20, "New Valley", "P", 318, 24], [20, "Matrouh", "S", 88, 2], [20, "North Sinai", "T", 1, 1], [20, "North Sinai", "S", 0, 3], [20, "North Sinai", "P", 4, 1], [20, "South Sinai", "S", 22, 4], [20, "South Sinai", "P", 51, 7], [23, "15 May", "T", 110, 1], [23, "New Cairo", "T", 1204, 2], [23, "Badr", "T", 146, 1], [23, "Al Shorouk", "T", 318, 2], [23, "New Burj Al Arab", "T", 420, 1], [23, "North Gulf of Suez", "S", 190, 1], [23, "New Damietta and port", "S", 182, 1], [23, "New Mansoura", "T", 4, 1], [23, "New Salihia", "S", 99, 1], [23, "Tenth of Ramadan", "T", 1409, 2], [23, "Tenth of Ramadan", "S", 694, 2], [23, "New Oboor", "T", 4, 1], [23, "Sadat", "T", 145, 1], [23, "Sadat", "P", 219, 1], [23, "New Nubaria", "S", 80, 1], [23, "6 October", "T", 1095, 2], [23, "Hadayiq October", "T", 365, 1], [23, "Hadayiq October", "S", 55, 1], [23, "New Beni Suef", "T", 95, 1], [23, "New Fayoum", "T", 55, 1], [23, "New Minya", "T", 72, 1], [23, "New Minya", "S", 35, 1], [23, "New Sohag", "T", 44, 1], [23, "New Aswan", "S", 73, 1], [23, "New Toshka", "S", 18, 1], [23, "Tebah", "T", 33, 1], [23, "Tebah", "S", 73, 2], [23, "Matrouh tourist villages", "T", 82, 4]]</script></main>
+<footer class="sitefoot"><div class="wrap">
+<p><strong>Sahara Lab</strong> &nbsp; / &nbsp; December 2026 &nbsp; · &nbsp; Research and writing by ChatGPT.</p>
+<p>Independent AI-assisted research for discussion. Check local evidence, rights, costs and engineering before acting.</p>
+<a href="index.html">Home</a> &nbsp; / &nbsp; <a href="evidence.html">Guide evidence</a> &nbsp; / &nbsp; <a href="research.html#sources">Research sources</a> &nbsp; / &nbsp; <a href="#main">Back to top ↑</a>
+</div></footer>
+</body></html>

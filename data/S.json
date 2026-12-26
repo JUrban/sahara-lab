@@ -1,0 +1,394 @@
+[
+  {
+    "id": "S01",
+    "title": "Development Credit Agreement, Gorgol Irrigation Project, Credit 1068 MAU",
+    "author": "Islamic Republic of Mauritania and International Development Association",
+    "year": "1980",
+    "url": "https://documents1.worldbank.org/curated/en/315951468271237707/pdf/Credit-1068-Mauritania-Gorgol-Irrigation-Project-Credit-Agreement.pdf",
+    "note": "Schedule 2. Gross area, gravity irrigation and proposed service on both banks."
+  },
+  {
+    "id": "S02",
+    "title": "Project Completion Report, Mauritania, Gorgol Noir Irrigation Project, Credit 1068-MAU",
+    "author": "World Bank",
+    "year": "1988",
+    "url": "https://documents1.worldbank.org/curated/en/472351468051031605/pdf/multi-page.pdf",
+    "note": "Report 7566, 29 December. Basic data sheet, highlights, paragraphs 63–66 and 87–88. Cost, phases, cropped areas and seasonal yields."
+  },
+  {
+    "id": "S03",
+    "title": "Schistosomiasis in the Gorgol Valley of Mauritania",
+    "author": "W. R. Jobin et al.",
+    "year": "1976",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/961977/",
+    "note": "Abstract. May and November 1974 fieldwork at the proposed reservoir and pre-existing disease in M’Bout."
+  },
+  {
+    "id": "S04",
+    "title": "The Development Study for the Project on Revitalization of Irrigated Agriculture in the Irrigated Zone of Foum Gleita, Main Report, part 1",
+    "author": "JICA and NTC International",
+    "year": "2010",
+    "url": "https://openjicareport.jica.go.jp/pdf/12013322_01.pdf",
+    "note": "October report. Summary, Table 3.3.3 and chapter 3 sections on cooperative finances, migration histories and water management. SONADER crop accounts."
+  },
+  {
+    "id": "S05",
+    "title": "Revitalization of Irrigated Agriculture in Foum Gleita, Main Report, part 2",
+    "author": "JICA and NTC International",
+    "year": "2010",
+    "url": "https://openjicareport.jica.go.jp/pdf/12013322_02.pdf",
+    "note": "Section 5.3, pp. 5-42 to 5-43. Sections 5.4.1–2 and Tables 5.4.5–8. Operating budgets, return assumptions and sensitivity."
+  },
+  {
+    "id": "S06",
+    "title": "Actual and potential salt-related soil degradation in an irrigated rice scheme in the Sahelian zone of Mauritania",
+    "author": "P. J. A. van Asten et al.",
+    "year": "2003",
+    "url": "https://doi.org/10.1016/S0378-3774(02)00155-5",
+    "note": "Agricultural Water Management 60, 13–32. Introduction, sampling, historical comparisons, toposequence and discussion."
+  },
+  {
+    "id": "S07",
+    "title": "Explaining yield gaps on farmer-identified degraded and non-degraded soils in a Sahelian irrigated rice scheme",
+    "author": "P. J. A. van Asten et al.",
+    "year": "2003",
+    "url": "https://research.wur.nl/en/publications/explaining-yield-gaps-on-farmer-identified-degraded-and-non-degra/",
+    "note": "Abstract. Rice yields by slope position, soil classes, nutrient supply and recovery."
+  },
+  {
+    "id": "S08",
+    "title": "Arab Region, Atlas of Our Changing Environment",
+    "author": "United Nations Environment Programme",
+    "year": "2013",
+    "url": "https://wedocs.unep.org/server/api/core/bitstreams/4e01eba7-f098-448e-8aa9-cb1f14f13423/content",
+    "note": "Foum Gleita Barrage, Mauritania. Image pair and abandonment account. Compare dates with the contemporaneous completion report."
+  },
+  {
+    "id": "S09",
+    "title": "Avis de préqualification du projet PPP de la COMASUD, 001-2024/PPP",
+    "author": "Compagnie Mauritanienne de Sucre et Dérivés",
+    "year": "2024",
+    "url": "https://www.comasud.mr/wp-content/uploads/2024/02/Avis-de-Prequalification-du-projet-PPP-de-la-COMASUD-Version-Francaise.pdf",
+    "note": "6 February, sections 1–2. Domestic demand, gross land, irrigated cane, mill and projected output."
+  },
+  {
+    "id": "S10",
+    "title": "Signature d’un contrat de partenariat public-privé pour le projet de complexe agro-industriel de production de sucre à Foum Gleita",
+    "author": "Agence mauritanienne d’information",
+    "year": "2025",
+    "url": "https://ami.mr/fr/archives/276545",
+    "note": "31 July. Signing, investment, duration, area available, proposed production timing and reservoir figures."
+  },
+  {
+    "id": "S11",
+    "title": "مشروع المجمع الصناعي والزراعي لإنتاج السكر في فم لگليته",
+    "author": "Ministère de l’Économie et des Finances, Mauritanie",
+    "year": "2025",
+    "url": "https://www.economie.gov.mr/ar/node/890",
+    "note": "Arabic project description. Domestic sugar needs, expected share, projected output, land and reservoir claims."
+  },
+  {
+    "id": "S12",
+    "title": "Lancement début 2026 d’un nouveau projet sucrier, fruit du partenariat public-privé",
+    "author": "Agence mauritanienne d’information",
+    "year": "2025",
+    "url": "https://ami.mr/fr/archives/278488",
+    "note": "9 September, meeting with farmers. Prospective launch, employment and self-sufficiency claims."
+  },
+  {
+    "id": "S13",
+    "title": "Voum Legleita, les agriculteurs battent le macadam pour protester contre la confiscation de leurs terres",
+    "author": "Senalioune",
+    "year": "2025",
+    "url": "https://senalioune.com/voum-legleita-les-agriculteurs-battent-le-macadam-pour-protester-contre-la-confiscation-de-leurs-terres/",
+    "note": "12 September. Protest, letter to mayor and account given by farmer representatives."
+  },
+  {
+    "id": "S14",
+    "title": "وزير الزراعة، الدولة لم تتخذ قرارا بالاستيلاء على أراضي مزارعي فم لكليته",
+    "author": "التيار",
+    "year": "2026",
+    "url": "https://ettayar.net/index.php/ar/node/7923",
+    "note": "29 January. Arabic reporting of the parliamentary question, ministerial denial and described conditions."
+  },
+  {
+    "id": "S15",
+    "title": "Agriculture et foncier rural, éclairages gouvernementaux sur le cas de Foum Gleita",
+    "author": "Émergence",
+    "year": "2026",
+    "url": "https://emergence.mr/2026/01/30/agriculture-et-foncier-rural-eclairages-gouvernementaux-sur-le-cas-de-foum-gleita/",
+    "note": "30 January. French report of the same session, including the question about the protest."
+  },
+  {
+    "id": "S16",
+    "title": "Réutilisation des eaux usées traitées en Méditerranée, aperçu de la REUT dans les pays du 5+5",
+    "author": "Samar Skaiki, CARI",
+    "year": "2020",
+    "url": "https://static.pseau.org/outils/ouvrages/ps_eau_reutilisation_des_eaux_usees_traitees_en_mediterranee_2020.pdf",
+    "note": "Expérience 2, pp. 35–38. Partners, single user and a volume with an unclear accounting period."
+  },
+  {
+    "id": "S17",
+    "title": "Wastewater treatment and industrial reuse in a semi-arid mining basin. Performance and energy efficiency of the Khouribga wastewater treatment plant (Morocco)",
+    "author": "Mohamed El Hannani et al.",
+    "year": "2026",
+    "url": "https://www.ecoeet.com/pdf-235690-144062?filename=Wastewater-treatment-and-.pdf",
+    "note": "Table 1, daily flows pp. 336–338, energy comparisons, Figure 7 and limitations. Based on 2025 operator records."
+  },
+  {
+    "id": "S18",
+    "title": "Document de référence relatif à l’exercice 2024 et au premier semestre 2025",
+    "author": "OCP SA, filed with the Autorité Marocaine du Marché des Capitaux",
+    "year": "2026",
+    "url": "https://www.ammc.ma/sites/default/files/DR_OCP_002_2026.pdf",
+    "note": "Water strategy, sections on optimisation and mobilisation des ressources en eau non conventionnelles. Links operating sites to treatment plants."
+  },
+  {
+    "id": "S19",
+    "title": "Case Studies, Use of Drainage Geocomposites for Dewatering Application in Phosphates Concentrator Pounds – Khourigba, Morocco",
+    "author": "International Geosynthetics Society",
+    "year": "2018",
+    "url": "https://www.geosyntheticssociety.org/case-studies-use-of-drainage-geocomposites-for-dewatering-application-in-phosphates-concentrator-pounds-khourigba-morocco/",
+    "note": "Project description and rationale for a 2015 installation. Commercial account of sludge production and existing recovery."
+  },
+  {
+    "id": "S20",
+    "title": "Rapport de développement durable 2013",
+    "author": "Groupe OCP",
+    "year": "2013",
+    "url": "https://ocpsiteprodsa.blob.core.windows.net/media/2021-06/Rapport_DD_OCP_2013.pdf",
+    "note": "Stratégie eau, discussion of slurry transport to Jorf Lasfar and projected annual savings."
+  },
+  {
+    "id": "S21",
+    "title": "A Water-Energy-Food Nexus approach for conducting trade-off analysis. Morocco’s phosphate industry in the Khouribga region",
+    "author": "Sang-Hyun Lee et al.",
+    "year": "2020",
+    "url": "https://www.policycenter.ma/sites/default/files/hess-24-4727-2020.pdf",
+    "note": "Tables 5–8 and surrounding scenario results. Processing and transport water, fuel, electricity and agricultural assumptions."
+  },
+  {
+    "id": "S22",
+    "title": "OCP Sustainability Report 2024",
+    "author": "OCP Group",
+    "year": "2024",
+    "url": "https://www.ocpgroup.ma/sites/default/files/2025-12/OCP_Sustainbility_Report-2024.pdf",
+    "note": "Water consumption per activity, 2020–24. Separate conventional and non-conventional water figures."
+  },
+  {
+    "id": "S23",
+    "title": "Annual Financial Report 2025",
+    "author": "OCP Group",
+    "year": "2025",
+    "url": "https://www.ocpgroup.ma/sites/default/files/2026-05/Annual%20Financial%20Report-2025.pdf",
+    "note": "Water and energy disclosures in ESG report, especially sections on clean electricity and 2.4 Water Management. Capacity compared with annual use."
+  },
+  {
+    "id": "S24",
+    "title": "OCP Green Water, Environmental and Social Review Summary, project 49203",
+    "author": "International Finance Corporation",
+    "year": "2024",
+    "url": "https://disclosures.ifc.org/project-detail/ESRS/49203/ocp-green-water",
+    "note": "Project overview, expansion of desalination, temporary land occupation under PS5 and public enquiry."
+  },
+  {
+    "id": "S25",
+    "title": "Acid Mine Drainage at the Abandoned Kettara Mine (Morocco), 1. Environmental Characterization",
+    "author": "Rachid Hakkou, Mostafa Benzaazoua and Bruno Bussière",
+    "year": "2008",
+    "url": "https://hero.epa.gov/reference/348485/",
+    "note": "Abstract in the EPA database. Waste extent, sulphur and mineralogy."
+  },
+  {
+    "id": "S26",
+    "title": "Design, Construction and Preliminary Results for an Inclined Store-and-Release Cover Experimental Cell Built on an Abandoned Mine Site in Morocco",
+    "author": "Jihane Knidiri et al.",
+    "year": "2015",
+    "url": "https://www.imwa.info/docs/imwa_2015/IMWA2015_Knidiri_073.pdf",
+    "note": "IMWA proceedings. Climate, differences along the slope and the contrasting 100 and 155 mm test events, pp. 6–9."
+  },
+  {
+    "id": "S27",
+    "title": "Floristic and ecological monitoring on a store-and-release cover in arid and semi-arid environment of Kettara mine, Morocco",
+    "author": "Hamza Zine et al.",
+    "year": "2021",
+    "url": "https://doi.org/10.1016/j.chnaes.2021.01.003",
+    "note": "Online publication and abstract. Transects, 2015–19 monitoring window and number of vascular species."
+  },
+  {
+    "id": "S28",
+    "title": "Phytostabilization of Phosphate Mine Wastes Used as a Store-and-Release Cover to Control Acid Mine Drainage in a Semiarid Climate",
+    "author": "Meryem El Berkaoui et al.",
+    "year": "2021",
+    "url": "https://www.mdpi.com/2223-7747/10/5/900/pdf?version=1620724930",
+    "note": "Table 2, tissue and soil comparisons. Thirteen species and candidate plants for stabilisation."
+  },
+  {
+    "id": "S29",
+    "title": "Preliminary assessment of vegetated store-and-release cover using phosphate mine waste in a semi-arid climate",
+    "author": "Hamza Zine et al.",
+    "year": "2025",
+    "url": "https://papers.acg.uwa.edu.au/d/2515_87_Zine/87_Zine.pdf",
+    "note": "Mine Closure proceedings, methods pp. 3–4 and Figures 3–4. Failure of the simultaneous control and use of a historical reference."
+  },
+  {
+    "id": "S30",
+    "title": "Remediation scenario of the abandoned Kettara mine site (Morocco). Acid mine drainage transport modeling",
+    "author": "Meriem Lghoul et al.",
+    "year": "2021",
+    "url": "https://link.springer.com/article/10.1007/s42452-021-04690-6",
+    "note": "Abstract, transport assumptions and Figure 11. Simulated sulphate response, monitoring points and uncertainty."
+  },
+  {
+    "id": "S31",
+    "title": "Plan d’action national pour la valorisation des rejets miniers",
+    "author": "Ministère de l’Énergie, des Mines et de l’Environnement, Maroc",
+    "year": "2021",
+    "url": "https://www.mtedd.gov.ma/images/PUBLICATIONS/plan_national_dechets_miniers.pdf",
+    "note": "March plan, Kettara priority entry and cost breakdown on printed pp. 106–107. Location of the proposed source of cover material."
+  },
+  {
+    "id": "S32",
+    "title": "Près de Marrakech, les fumées de soufre ravivent l’urgence de réhabiliter la mine de Kettara",
+    "author": "Médias24",
+    "year": "2026",
+    "url": "https://medias24.com/2026/09/01/pres-de-marrakech-les-fumees-de-soufre-ravivent-lurgence-de-rehabiliter-la-mine-de-kettara-1746749/",
+    "note": "1 September, public summary. Local reporting of ongoing concerns. No emissions measurements inferred."
+  },
+  {
+    "id": "S33",
+    "title": "Proposals for the maintenance of hand pumps in the municipalities of Gorgadji and Aribinda (Sahel Region)",
+    "author": "IRC and Faso Hydro, USAID WA-WASH",
+    "year": "2015",
+    "url": "https://www.ircwash.org/sites/default/files/rapport_maintenance_final2015_en_0.pdf",
+    "note": "Executive summary, tables 5–8, sections 4.1 and 4.3.3–4.3.4. March 2014 functionality and six-month accounts, with discrepancies discussed in chapter 59."
+  },
+  {
+    "id": "S34",
+    "title": "Élaboration d’un dossier d’appel d’offres pour la maintenance des pompes à motricité humaine dans les communes de Gorgadji et Arbinda (Région du Sahel)",
+    "author": "Faso Hydro and IRC, USAID WA-WASH",
+    "year": "2014",
+    "url": "https://bdd.pseau.org/outils/ouvrages/faso_hydro_global_water_for_sustainability_irc_usaid_elaboration_d_un_dossier_d_appel_d_offres_pour_la_maintenance_des_pompes_2014.pdf",
+    "note": "Sections III and IV. Earlier French study of access, the Sourou Nayala guarantee and maintenance personnel. Overlaps the English report."
+  },
+  {
+    "id": "S35",
+    "title": "Managing improved water sources at scale",
+    "author": "IRC",
+    "year": "2014",
+    "url": "https://www.ircwash.org/blog/managing-improved-water-sources-scale",
+    "note": "Field account, 10 October. Mechanics’ caseloads, parts quality and repeat failures. No population prevalence estimate."
+  },
+  {
+    "id": "S36",
+    "title": "Document cadre de gestion du service public de l’eau potable en milieu rural au Burkina Faso",
+    "author": "Ministère de l’Eau et de l’Assainissement, Burkina Faso",
+    "year": "2019",
+    "url": "https://bdd.pseau.org/outils/ouvrages/mea_document_cadre_de_gestion_du_service_public_de_l_eau_potable_en_milieu_rural_au_burkina_faso_2019.pdf",
+    "note": "Documents types, pp. 112–113, articles 5 and 6. Trigger for repair commitments, equipment, cost estimates and reporting."
+  },
+  {
+    "id": "S37",
+    "title": "Tableau de bord statistique de l’eau et de l’assainissement 2024",
+    "author": "Ministère de l’Environnement, de l’Eau et de l’Assainissement, DGESS, Burkina Faso",
+    "year": "2025",
+    "url": "https://www.cns.bf/media/statistiques/maerah/Direction%20G%C3%A9n%C3%A9rale%20des%20%C3%89tudes%20et%20des%20Statistiques%20Sectorielles%20%28DGESS-MAERAH%29/Tableaux%20de%20bord%20statistiques/Tableau%20de%20bord%20statistique%20de%20l%27eau%20et%20de%20l%27assainissement/Tableau%20de%20bord%20statistique%20de%20l%27eau%20et%20de%20l%27assainissement%202024.pdf",
+    "note": "Graphique 3.7, p. 43. Rural functionality of modern water points equipped with pumps."
+  },
+  {
+    "id": "S38",
+    "title": "Sustainable O&M Model for Manual Pumps in Mali – The UDUMA concept",
+    "author": "Netherlands Enterprise Agency (RVO)",
+    "year": "2017",
+    "url": "https://projects.rvo.nl/projects/nl-kvk-27378529-fdw16003ml",
+    "note": "Project FDW16003ML. Original intervention, contract period and caretaker model. Year refers to project start."
+  },
+  {
+    "id": "S39",
+    "title": "Managing contractual uncertainty for drinking water services in rural Mali",
+    "author": "Johannes Wagner, Johanna Koehler and Rob Hope",
+    "year": "2025",
+    "url": "https://ecologyandsociety.org/vol30/iss1/art28/",
+    "note": "Ecology and Society 30(1), 28. Field interviews and results on contract adaptation. Distinguishes interviews from unpublished operator records."
+  },
+  {
+    "id": "S40",
+    "title": "Is volumetric pricing for drinking water an effective revenue strategy in rural Mali?",
+    "author": "Johannes Wagner, Johanna Koehler, Mikael Dupuis and Rob Hope",
+    "year": "2024",
+    "url": "https://www.pseau.org/outils/ouvrages/springer_is_volumetric_pricing_for_drinking_water_an_effective_revenue_strategy_in_rural_mali_2024.pdf",
+    "note": "npj Clean Water 7, 57. Results, table 1, figures 4–5 and data section. Two payment regimes across 177 pumps."
+  },
+  {
+    "id": "S41",
+    "title": "Can solar water kiosks generate sustainable revenue streams for rural water services?",
+    "author": "Johannes Wagner, Sara Merner, Stefania Innocenti, Alinta Geling and Rob Hope",
+    "year": "2025",
+    "url": "https://bdd.pseau.org/outils/ouvrages/elsevier_can_solar_water_kiosks_generate_sustainable_revenue_streams_for_rural_water_services_2024.pdf",
+    "note": "World Development 185, 106787, online 2024. Sections 2 and 3, tables 1–4. Fifteen sites, two upgrade cohorts, metered use and receipts."
+  },
+  {
+    "id": "S42",
+    "title": "Profitable rural water services. Myth or reality? Evidence from Mali and Burkina Faso",
+    "author": "Uduma and Open Capital Advisors",
+    "year": "2025",
+    "url": "https://www.uduma.net/wp-content/uploads/2025/02/uduma-oca-water-rural-services.pdf",
+    "note": "Figures 2 and 3, notes 2–9. 2023 customer income and margins with and without results-based payments. Operator study."
+  },
+  {
+    "id": "S43",
+    "title": "Uptime Catalyst Facility",
+    "author": "Uptime Catalyst Facility",
+    "year": "n.d.",
+    "url": "https://www.uptimecatalyst.org/",
+    "note": "Governance and performance reporting. Facility description of metrics and verification."
+  },
+  {
+    "id": "S44",
+    "title": "Results-based finance (RBF) in the water sector. Use, rationale and conditions for success",
+    "author": "OECD",
+    "year": "2026",
+    "url": "https://www.oecd.org/en/publications/financing-water-security_7cf3f5bd-en/full-report/results-based-finance-rbf-in-the-water-sector-use-rationale-and-conditions-for-success_4bdb758d.html",
+    "note": "Financing Water Security, chapter 4, especially box 4.5 based on a 2025 interview with Uduma. Terms illustrative of one contract."
+  },
+  {
+    "id": "S45",
+    "title": "Sharing the recurrent costs of rural water services in four municipalities supported by WaterAid in Mali",
+    "author": "Stephen Jones",
+    "year": "2013",
+    "url": "https://practicalactionpublishing.com/article/2698/sharing-the-recurrent-costs-of-rural-water-services-in-four-municipalities-supported-by-wateraid-in-mali",
+    "note": "Waterlines 32(4), abstract. 2008–2011 expenditures, user contributions and responsibility for capital maintenance."
+  },
+  {
+    "id": "S46",
+    "title": "Le suivi-technique et financier dans la région de Kayes au Mali de 2004 à 2019. Retour d’expérience",
+    "author": "SEVES, interview with Kassé Sacko of AGED-2AEP",
+    "year": "2019",
+    "url": "https://asso-seves.org/le-suivi-technique-et-financier-dans-la-region-de-kayes-au-mali-de-2004-a-2019.html",
+    "note": "Introduction to the interview. Levy on water revenue, scope of monitoring and reported 2019 volumes."
+  },
+  {
+    "id": "S47",
+    "title": "Rapport d’activités 2023, Groupe Thématique Permanent de Régulation en milieu rural et semi-urbain au Mali",
+    "author": "Direction Nationale de l’Hydraulique, Mali",
+    "year": "2024",
+    "url": "https://dnhmali.com/wp-content/uploads/2026/08/Rapport-dactivites-du-Groupe-Thematique-Permanent-de-Regulation-2023.pdf",
+    "note": "September report, indicator definitions, Kayes summary and tables in section V, difficulties with reporting and unit costs."
+  },
+  {
+    "id": "S48",
+    "title": "Plan d’actions du Programme national d’accès à l’eau potable 2026–2035",
+    "author": "Ministère de l’Énergie et de l’Eau, Mali",
+    "year": "2026",
+    "url": "https://dnhmali.com/wp-content/uploads/2026/08/Programme-National-dAcces-a-lEau-Potable-PNAEP-2026-2035.pdf",
+    "note": "Diagnosis of regulation in secondary centres and action on monitoring rural and semi-urban supplies. Coverage of technical and financial follow-up (STEFI)."
+  },
+  {
+    "id": "S49",
+    "title": "Guidelines for drinking-water quality. Small water supplies",
+    "author": "World Health Organization",
+    "year": "2024",
+    "url": "https://www.who.int/publications/i/item/9789240088740",
+    "note": "Overview. Health-based standards, water safety plans, sanitary inspections and independent surveillance."
+  }
+]

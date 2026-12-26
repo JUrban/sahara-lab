@@ -11,6 +11,8 @@ import figures
 import studies
 import atlas
 import evidence
+import replay
+import field
 
 from manuscript import BOLD, CITE, DOCS, PDF, TEMPLATES, YEAR, Book, groups, ideas
 
@@ -35,7 +37,7 @@ def page(title, description, body, scripts, kind):
 <header><div class="wrap mast">
 <a class="brand" href="index.html"><img width="39" height="39" src="assets/mark.svg" alt="">Sahara Lab</a>
 <nav aria-label="Main"><a href="explorer.html#browse">72 ideas</a><a href="explorer.html#lab">Calculators</a>
-<a href="research.html#contents">Research</a><a href="studies.html">Study budgets</a><a href="atlas.html">Atlas</a><a href="index.html#drought">Drought lab</a>
+<a href="research.html#contents">Research</a><a href="studies.html">Study budgets</a><a href="atlas.html">Atlas</a><a href="field.html">Field notebook</a>
 <a href="index.html#downloads">Downloads</a></nav>
 </div></header>
 {body}
@@ -109,6 +111,16 @@ def chapter_html(ch, following, book):
         extra = '<div class="actions"><a class="btn primary" href="atlas.html#cistern">Try the roof experiment ↗</a><a class="under" href="data/roof-service.csv" download>2,295 cases ↓</a><a class="under" href="data/roof-months.csv" download>Monthly ledgers ↓</a></div>'
     if ch.num=="51":
         extra = '<div class="actions"><a class="btn primary" href="explorer.html?calc=budget#lab">Price a farm package ↗</a><a class="under" href="data/niger-items.csv" download>80 items ↓</a><a class="under" href="data/niger-renewal.csv" download>72 schedules ↓</a></div>'
+    resources={
+        "54":("replay.html","Replay rainfall"), "55":("replay.html","Explore dry gaps"),
+        "56":("data/avdat-comparison.csv","Forty plot readings ↓"),
+        "73":("water.html","Explore water supply"), "74":("water.html","Test the critical day"),
+        "75":("data/gum.csv","180 gum scenarios ↓"), "76":("data/power.csv","810 electricity cases ↓"),
+        "77":("field.html#packages","Compare packages"), "78":("field.html","Open the field notebook"),
+        "79":("ideas/index.html","Compare the proposals")}
+    if ch.num in resources:
+        url,label=resources[ch.num]
+        extra = f'<div class="actions"><a class="btn primary" href="{url}">{label}</a></div>'
     content = [f"""<article id="{ch.anchor}" class="chapter">
 <div class="eyebrow">Ch. {ch.num} &nbsp;/&nbsp; {esc(ch.region)}</div>
 <h2>{esc(ch.title)}</h2>
@@ -136,7 +148,7 @@ def chapter_html(ch, following, book):
                 row=book.studies[b.number]
                 other=(f'<a href="#idea-{b.number}">Read the proposal</a>' if ch.is_study
                        else f'<a href="#study-{b.number}">Read the study design</a>')
-                content.append(f'<div class="pair">{other}<a href="studies.html#cost-{b.number}">Edit the study budget ↗</a></div>')
+                content.append(f'<div class="pair">{other}<a href="studies.html#cost-{b.number}">Edit the study budget ↗</a><a href="ideas/{b.number}.html">Proposal page ↗</a></div>')
         elif kind == "h3":
             content.append(f"<h4>{text}</h4>")
         elif kind == "table":
@@ -212,6 +224,11 @@ def build(book):
                  "Check the findings and limits behind all 85 numbered sources in the Sahara field guide.",
                  evidence.render(), ["evidence"], "evidence")
     (DOCS/"evidence.html").write_text(audit, encoding="utf-8")
+    weather = page("Sahara Lab | Historical rainfall replay",
+                   "Compare roof water storage against seventeen years of rainfall records from Niger.",
+                   replay.render(), ["replay"], "replay")
+    (DOCS/"replay.html").write_text(weather, encoding="utf-8")
+    field.build(book,page)
     print(book.summary())
 
 

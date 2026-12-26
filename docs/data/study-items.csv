@@ -1,0 +1,403 @@
+﻿proposal,item_id,item,quantity,rate_usd,subtotal_usd
+1,1,"Joint field walks, paired observer days",8,110,880
+1,2,"Cultivator time, visits",24,16,384
+1,3,"Local transport, days",8,45,360
+1,4,"Sketch kits, fields",12,5,60
+1,5,"Disagreement review and reporting, days",3,130,390
+2,1,"Rights and language review, adviser days",4,230,920
+2,2,"Facilitation and interpretation, team days",8,170,1360
+2,3,"Participation and travel, sessions",64,24,1536
+2,4,"Private meeting space and care, half days",8,65,520
+2,5,"Blind scoring and oral feedback, days",4,145,580
+3,1,"Observer and agronomist, team days",20,130,2600
+3,2,"Farm rain and labour diaries, farm seasons",10,65,650
+3,3,"Matched temperature loggers, pair rentals",10,75,750
+3,4,"Local circuits, vehicle days",15,60,900
+3,5,"Data checks and grower review, days",4,165,660
+4,1,"Paired observers, stop days",24,85,2040
+4,2,"Access and confidentiality planning, days",4,150,600
+4,3,"User time including travel, sessions",36,25,900
+4,4,"Local observation transport, circuits",8,90,720
+4,5,"Queue replay and group review, days",5,155,775
+5,1,"Producer and trader demonstrations, visits",24,22,528
+5,2,"Independent feed assessments, samples",24,36,864
+5,3,"Buyer cost diaries, household rounds",24,18,432
+5,4,"Local enumerators and scales, team days",12,115,1380
+5,5,"Transport and sample transfer, circuits",6,85,510
+5,6,"Specialist interpretation and review, days",3,195,585
+6,1,"Custodian and site selection, paired days",4,135,540
+6,2,"Botanical census, block visits",18,175,3150
+6,3,"User time and travel, consultations",24,20,480
+6,4,"Local transport, field days",18,65,1170
+6,5,"Photograph and belt materials, block kits",6,40,240
+6,6,"Independent cohort checks and return, days",5,165,825
+7,1,"Register and consent, team days",3,125,375
+7,2,"Three rounds, observer days",24,65,1560
+7,3,"Grower and neighbour time, sessions",32,12,384
+7,4,"Pooled transport, days",12,45,540
+7,5,"Reconciliation and feedback, days",3,145,435
+8,1,"Diary design and translation, days",2,120,240
+8,2,"Private weekly cards, farm weeks",72,7,504
+8,3,"Additional worker time, sessions",24,12,288
+8,4,"Cross checks and travel, team days",6,140,840
+8,5,"Calendar analysis, days",3,160,480
+8,6,"Return meetings, sessions",2,90,180
+9,1,"Records and permissions, days",3,100,300
+9,2,"Crew and household time, sessions",24,14,336
+9,3,"Route and work checks, team days",5,175,875
+9,4,"Independent contour review, days",2,220,440
+9,5,"Allocation replay, days",3,145,435
+9,6,"Private feedback, sessions",2,125,250
+10,1,"Image interpretation, days",4,185,740
+10,2,"Local history and translation, days",5,145,725
+10,3,"User time, sessions",36,20,720
+10,4,"Paired site review, team days",5,320,1600
+10,5,"Local transport, days",5,75,375
+10,6,"Discrepancy meetings, sequences",3,220,660
+11,1,"Permissions and files, days",3,125,375
+11,2,"Road drainage review, days",2,280,560
+11,3,"Laboratory records audit, days",3,245,735
+11,4,"Storm and volume matching, days",4,180,720
+11,5,"Community review, paid sessions",12,20,240
+11,6,"Independent decision review, day",1,340,340
+12,1,"Invoices and access checks, jobs",3,235,705
+12,2,"Separate worker accounts, sessions",18,18,324
+12,3,"Pasture record review, days",3,205,615
+12,4,"Calendar reconstruction, days",3,170,510
+12,5,"Bid and labour review, days",2,230,460
+12,6,"Schedule discussion, session",1,185,185
+13,1,"Archive permissions and event files, days",3,165,495
+13,2,"Forage survey reconciliation, days",5,205,1025
+13,3,"Private accounts, sessions",30,18,540
+13,4,"Local facilitation and travel, days",6,160,960
+13,5,"Flood and comparison review, days",4,240,960
+13,6,"Results review, groups",3,175,525
+14,1,"Road and level files, days",3,165,495
+14,2,"Image checks, arm events",12,110,1320
+14,3,"Local histories, paid sessions",18,20,360
+14,4,"Facilitation and access, days",4,145,580
+14,5,"Hydraulic interpretation, days",4,275,1100
+14,6,"Ecology and access review, days",2,230,460
+15,1,"Independent advice, days",4,240,960
+15,2,"Participants, paid sessions",28,23,644
+15,3,"Translation and facilitation, days",6,155,930
+15,4,"Private venues and travel, meetings",4,130,520
+15,5,"Mock claim processing, staff days",3,140,420
+15,6,"Cash flow and findings, days",3,185,555
+16,1,"Well and survey files, days",4,160,640
+16,2,"Hydrogeological review, days",7,295,2065
+16,3,"Independent level checks, days",2,245,490
+16,4,"Tree and pool chronology, days",3,195,585
+16,5,"Water user accounts, sessions",16,20,320
+16,6,"Local coordination, days",4,135,540
+17,1,"Archive assembly, days",5,165,825
+17,2,"Aquifer and well review, days",5,285,1425
+17,3,"Event reconstructions, episodes",5,385,1925
+17,4,"Independent prediction audit, days",3,295,885
+17,5,"Water quality review, days",3,255,765
+17,6,"Water user time, sessions",15,25,375
+17,7,"Feedback and record return, days",2,160,320
+18,1,"Notebook screening, farms",8,90,720
+18,2,"Grower review, sessions",16,22,352
+18,3,"Account reconstruction, farm seasons",48,32,1536
+18,4,"Orchard comparison, days",5,210,1050
+18,5,"Independent timing check, days",3,185,555
+18,6,"Local travel and return, days",4,125,500
+19,1,"Local agreements and debrief, team days",4,190,760
+19,2,Compensated interview sessions,30,20,600
+19,3,"Interviews and travel, local team days",6,165,990
+19,4,"Custodian records, paid post shifts",36,35,1260
+19,5,"Independent analysis and privacy review, days",4,240,960
+19,6,"Interpreting and accessible meeting, sessions",2,175,350
+20,1,"Recognition and local agreements, sessions",2,260,520
+20,2,"Seasonal availability, observer contracts",4,180,720
+20,3,"Census and return visits, reach days",24,135,3240
+20,4,"Herders reviewing local evidence, sessions",12,25,300
+20,5,"Independent record checks, days",3,180,540
+20,6,"Analysis and cohort report, days",4,215,860
+21,1,"Institutional permissions and selection, days",3,260,780
+21,2,"Two independent register readers, staff days",12,170,2040
+21,3,"Curator handover interviews, half days",4,145,580
+21,4,"Indexing and controlled copies, staff days",5,185,925
+21,5,"Conservation identity review, days",3,310,930
+21,6,"Local archive supplies, site allowances",2,180,360
+22,1,"Local coordination and consent, days",3,140,420
+22,2,Compensated driver and resident sessions,24,25,600
+22,3,"Surface checks with custodian, team days",4,230,920
+22,4,"Archive comparison, reader days",4,175,700
+22,5,"Local transport, vehicle days",4,85,340
+22,6,Accessible route review meetings,2,240,480
+23,1,"Depot records and costing, staff days",4,150,600
+23,2,"Household accounts, paid sessions",16,20,320
+23,3,"Image checks by two readers, days",6,190,1140
+23,4,"Frontage observations, weekly rounds",10,130,1300
+23,5,"Surveyor review of image scale, days",2,275,550
+23,6,Public works decision session,1,260,260
+24,1,"Custodian screening and permissions, days",6,220,1320
+24,2,"Operator records and patrol review, days",4,210,840
+24,3,"Paired footage review, reader days",12,155,1860
+24,4,Compensated pastoral and resident sessions,16,30,480
+24,5,"Wildlife and road safety assessment, specialist days",5,320,1600
+24,6,"Restricted reporting and local review, days",3,190,570
+25,1,"Recruitment and matching, adviser days",4,200,800
+25,2,"Grower records, garden intervals",72,18,1296
+25,3,"Paired checks and local travel, team visits",24,105,2520
+25,4,"Delivery and storage reconciliation, days",5,180,900
+25,5,"Harvest valuation, market rounds",4,95,380
+25,6,"Joint account review, sessions",2,270,540
+26,1,"Senior teaching and case design, paid days",10,220,2200
+26,2,"Apprentice practice and assessment, learner days",24,85,2040
+26,3,"Recipient case reviews, paid sessions",16,35,560
+26,4,"Language support and recording, days",4,140,560
+26,5,"Second marking and reconciliation, days",3,200,600
+26,6,"Local room and travel, sessions",6,95,570
+27,1,"Independent local recruitment, days",4,145,580
+27,2,Paid household sessions,24,35,840
+27,3,"Private interviews and interpretation, team days",8,210,1680
+27,4,"Existing level records review, surveyor days",4,240,960
+27,5,"Municipal coordination and costing, days",3,205,615
+27,6,"Family review and local travel, visits",12,60,720
+28,1,"Selection and grower agreement, days",4,180,720
+28,2,"Grower records, plot rounds",60,18,1080
+28,3,"Field service and local travel, team days",10,255,2550
+28,4,"Laboratory and quality checks, determinations",66,32,2112
+28,5,"Independent map comparison, days",4,225,900
+28,6,"Drain and outlet records review, engineer days",3,270,810
+29,1,"Eligibility and safeguards opinion, legal days",4,360,1440
+29,2,"Protected extraction and linkage, custodian days",6,225,1350
+29,3,"Independent forecasting and replay, days",9,290,2610
+29,4,"Hydrogeological review, specialist days",4,320,1280
+29,5,"Tenant and grower consultations, sessions",24,35,840
+29,6,"Facilitation and confidential reporting, days",5,185,925
+30,1,"Garden records and weighing time, lot fees",24,45,1080
+30,2,"Independent buyer assessments, lot reviews",48,20,960
+30,3,"Harvest and payment follow-up, coordinator days",12,155,1860
+30,4,"Local travel and scale checks, rounds",8,85,680
+30,5,"Accounts and comparison, analyst days",4,220,880
+30,6,"Grower review and interpretation, meetings",2,230,460
+31,1,"Health and environmental scoping, specialist days",3,340,1020
+31,2,"Two operators' record checks, staff days",8,180,1440
+31,3,"Contractor and receiver sessions, paid hours",18,32,576
+31,4,"Materials and water reconciliation, analyst days",6,255,1530
+31,5,"Independent comparison review, days",2,295,590
+31,6,"Local travel and reporting, visits",4,135,540
+32,1,"Main pair counts, observer shifts",72,38,2736
+32,2,"Comparison pair counts, observer shifts",24,38,912
+32,3,"Adult user accounts, paid conversations",32,18,576
+32,4,"Shade and accessible path checks, days",4,220,880
+32,5,"Irrigation ledger review, technician days",2,180,360
+32,6,"Evening travel and facilitated review, sessions",4,170,680
+33,1,"Operator archive assessment, days",3,195,585
+33,2,"Independent time and flow checks, days",5,235,1175
+33,3,"Treatment specialist review, days",4,320,1280
+33,4,"Comparison train reconciliation, staff days",4,175,700
+33,5,"Regulatory and worker review, half days",3,170,510
+33,6,"Decision record and costing, days",2,240,480
+34,1,"Facilities records and source review, days",3,235,705
+34,2,"Nursery and internal demand ledgers, days",4,145,580
+34,3,"Independent building health opinion, days",2,345,690
+34,4,"Simulated delivery and billing, days",4,205,820
+34,5,Local access and review meetings,2,165,330
+35,1,"Site and occupational review, specialist days",3,335,1005
+35,2,"Matched service logs, crew shifts",24,55,1320
+35,3,"Weather and air records audit, days",5,245,1225
+35,4,"Authorised equipment and operator, weekly packages",6,470,2820
+35,5,"Worker and neighbour accounts, paid sessions",18,30,540
+35,6,"Independent comparison and review, days",3,270,810
+36,1,"Tree inventory and care review, days",4,240,960
+36,2,"Scenario preparation and anonymisation, days",3,270,810
+36,3,"Two shifts and handover, paid staff half days",24,95,2280
+36,4,"Affected service users, compensated sessions",12,35,420
+36,5,"Independent exercise observers, days",4,215,860
+36,6,"Decision log and repeat scoring, days",3,205,615
+37,1,"Removable screens and gauges, sets",4,310,1240
+37,2,"Scheduled observer rounds, crew half-days",24,65,1560
+37,3,"Water user review, participant sessions",16,24,384
+37,4,"Approved service and transport, visits",4,255,1020
+37,5,"Data reconciliation and report, days",5,230,1150
+38,1,"Batch register work, staff days",6,115,690
+38,2,"Delivery histories, participant sessions",24,30,720
+38,3,"Paired site checks, crew visits",12,165,1980
+38,4,"Cost and survival analysis, days",6,240,1440
+39,1,"Roof and blank assemblies, pairs",6,68,408
+39,2,"Balance and reference set, rental",1,120,120
+39,3,"Scheduled readings, nights",42,30,1260
+39,4,"Independent repeat rounds, visits",6,45,270
+39,5,"Balance and reporting, days",2,165,330
+40,1,"Cargo history and terms, days",3,170,510
+40,2,"Insured transport, return consignment",1,620,620
+40,3,"Balance and energy logging, month",1,420,420
+40,4,"Caretaker observations, days",31,38,1178
+40,5,"Independent reconciliation, days",4,250,1000
+41,1,"Plant records, staff days",6,260,1560
+41,2,"Thermal engineer, days",8,415,3320
+41,3,"Environmental permit review, days",3,450,1350
+41,4,"Nursery and utility sessions, half-days",6,155,930
+41,5,"Calendar analysis and reporting, days",8,275,2200
+42,1,"Source verification, reader days",4,185,740
+42,2,"Weather and bill replay, days",5,245,1225
+42,3,"Utility tariff check, days",2,280,560
+42,4,"Public spreadsheet review, days",2,155,310
+43,1,"Indoor air monitoring, station rentals",9,280,2520
+43,2,"Outdoor reference and checks, set",1,760,760
+43,3,"Extra grower logs, house-weeks",24,85,2040
+43,4,"Harvest and residue checks, team visits",12,195,2340
+43,5,"Climate and sales analysis, days",9,295,2655
+44,1,"Stock use and tracking, plants",480,4,1920
+44,2,"Water and light logging, bench pairs",6,335,2010
+44,3,"Additional nursery work, weeks",16,140,2240
+44,4,"Blind inspections, grader half-days",8,135,1080
+44,5,"Power and labour audit, days",6,250,1500
+44,6,"Paired outcome analysis, days",4,225,900
+45,1,"Farm and utility records, staff days",8,165,1320
+45,2,"Independent laboratory file checks, weeks sampled",10,180,1800
+45,3,"Worker and buyer interviews, sessions",16,35,560
+45,4,"Containment and compliance review, days",5,380,1900
+45,5,"Flow and harvest reconciliation, days",9,255,2295
+46,1,"Tide and archive alignment, days",8,240,1920
+46,2,"Local histories, participant sessions",32,35,1120
+46,3,"Facilitated travel and meetings, group days",6,260,1560
+46,4,"Independent habitat review, days",7,315,2205
+46,5,"Rights and translation review, days",5,260,1300
+47,1,"House records, site staff days",9,155,1395
+47,2,"Independent energy review, days",6,340,2040
+47,3,"Water quality file checks, days",4,295,1180
+47,4,"Market returns analysis, days",5,245,1225
+47,5,"Crew review, participant half-days",12,58,696
+48,1,"Farm records, paid participant sessions",36,85,3060
+48,2,"Independent enrolment and checks, days",14,185,2590
+48,3,"Other water users, participant sessions",24,50,1200
+48,4,"Meter and tenure reconciliation, days",12,250,3000
+48,5,"Hydrogeological review, days",6,395,2370
+48,6,"Financial and equity review, days",6,295,1770
+49,1,"Supplier files, records packages",4,540,2160
+49,2,"Drainage histories, site packages",3,650,1950
+49,3,"Laboratory and mass checks, days",7,265,1855
+49,4,"Rights and discharge assessment, days",5,385,1925
+49,5,"Downstream review, participant sessions",18,45,810
+49,6,"Contract comparison, days",4,280,1120
+50,1,"Departure reconstruction, stop files",8,235,1880
+50,2,"Accessible rider meetings, sessions",48,35,1680
+50,3,"Independent access review, stops",8,210,1680
+50,4,"Utility calendar checks, paired reports",4,385,1540
+50,5,"Scheduling and analysis, days",7,205,1435
+51,1,"District extraction, utility staff days",9,175,1575
+51,2,"Anonymous billing review, records",30,45,1350
+51,3,"Water balance engineer, days",8,320,2560
+51,4,"Service user review, sessions",18,40,720
+51,5,"Reuse and energy analysis, days",6,245,1470
+52,1,"Archival reconciliation, staff days",6,180,1080
+52,2,"First hydrogeological reading, days",8,390,3120
+52,3,"Independent protective limits review, days",8,410,3280
+52,4,"Surface storage account, days",5,275,1375
+52,5,"Existing user review, sessions",20,40,800
+52,6,"Comparison and dispute review, days",4,295,1180
+53,1,"Local preparation, town returns",100,160,16000
+53,2,"Detailed file audit, towns",40,430,17200
+53,3,"Community cross-check, town sessions",40,105,4200
+53,4,"Disputed files and definitions, days",12,330,3960
+53,5,"Sampling and results, days",9,280,2520
+54,1,"Independent extraction, reader days",12,185,2220
+54,2,"Hydrogeological interpretation, days",5,395,1975
+54,3,"Domestic service history, days",4,205,820
+54,4,"Reproduction and public note, days",4,235,940
+55,1,"Pots including rejects, pieces",24,5,120
+55,2,"Irrigation and checks, worker-days",18,55,990
+55,3,"Route and data review, days",4,85,340
+55,4,"Measuring and removal kit, lot",1,135,135
+55,5,"Weekend duty supplements, weekends",4,65,260
+56,1,"Pruning and use interviews, paid sessions",12,24,288
+56,2,"Local ledger and consent work, days",5,95,475
+56,3,"Fence inspections and photographs, worker-days",6,55,330
+56,4,"Shared local transport, trips",2,70,140
+56,5,"Reusable surface scales, sets",6,14,84
+56,6,"Results and access review, days",2,95,190
+57,1,"Grower and custodian time, sessions",8,28,224
+57,2,"Rain register access and copying, days",3,80,240
+57,3,"Timeline analysis, days",5,105,525
+57,4,"Independent replay, days",2,85,170
+57,5,"Translation and results meeting, session",1,90,90
+58,1,"Probe loans and checks, units",6,28,168
+58,2,"Reference sample and laboratory time, pairs",240,4,960
+58,3,"Independent irrigation judgement, rounds",4,85,340
+58,4,"Probe rotation and recording, days",5,75,375
+58,5,"Blind scoring and crew review, days",3,125,375
+59,1,"College printer and technician, machine-hours",6,72,432
+59,2,"Former and craft labour, workshop-days",2,100,200
+59,3,"Bed survey and shadow scoring, days",2,85,170
+59,4,"Approved clay and recovery, batch",1,110,110
+59,5,"Independent fabrication review, day",1,140,140
+60,1,"Register and inventory audit, days",6,70,420
+60,2,"Shift reconstruction, paid sessions",4,38,152
+60,3,"Cohort matching and sensitivity checks, days",3,110,330
+60,4,"Time study of scheduled moves, days",2,65,130
+60,5,"Results meeting and translation, session",1,90,90
+61,1,"Arabic and English document audit, days",3,170,510
+61,2,"Independent groundwater review, days",4,260,1040
+61,3,"Salt account replication, days",2,190,380
+61,4,"Public interest and land use review, days",2,135,270
+61,5,"Document access allowance, lot",1,95,95
+62,1,"Source basin records, analyst-days",8,135,1080
+62,2,"Receiving basin records, analyst-days",8,135,1080
+62,3,"Monthly account and replication, days",5,210,1050
+62,4,"Independent rights review, days",4,180,720
+62,5,"Translation and accessible summaries, days",3,120,360
+62,6,"Archive and data fees, allowance",1,320,320
+63,1,"First reader and curve extraction, days",3,150,450
+63,2,"Independent extraction, days",3,150,450
+63,3,"Water and heat balance review, days",3,225,675
+63,4,"Coastal supply comparison, days",2,170,340
+63,5,"Data and figure access, lot",1,130,130
+64,1,"Station records and permissions, days",4,145,580
+64,2,"Wind and weather matching, days",5,185,925
+64,3,"Rainfall and catchment checks, days",4,170,680
+64,4,"Independent weather review, days",2,215,430
+64,5,"Downstream dependence review, days",2,135,270
+64,6,"Existing archive fees, allowance",1,280,280
+65,1,"Local archive and rights analysis, days",7,145,1015
+65,2,"Existing water map interpretation, days",8,160,1280
+65,3,"Flood model and paired simulations, days",10,240,2400
+65,4,"Independent recession checks, days",3,190,570
+65,5,"Accessible summaries, languages",2,110,220
+65,6,"Model computing and data, allowance",1,450,450
+66,1,"Supply register and quality matching, days",5,155,775
+66,2,"Species and soil evidence review, days",5,220,1100
+66,3,"Mixture and monthly allocation audit, days",4,180,720
+66,4,"Independent economic review, days",3,190,570
+66,5,"Existing user claims review, days",2,135,270
+66,6,"Archive licence and translation, lot",1,250,250
+67,1,"Station history and rights review, days",5,140,700
+67,2,"Gauge quality assessment, days",6,165,990
+67,3,"Product matching and scoring, days",8,190,1520
+67,4,"Independent storm analysis, days",3,205,615
+67,5,"Local interpretation and reporting, days",2,125,250
+67,6,"Archive and storage fees, allowance",1,390,390
+68,1,"Archive owner aggregation, days",4,230,920
+68,2,"Independent weather classification, days",5,175,875
+68,3,"Coverage and bias analysis, days",4,210,840
+68,4,"Existing simulation check, days",3,240,720
+68,5,"Safeguards and release review, days",2,130,260
+68,6,"Secure data handling, allowance",1,200,200
+69,1,"Image and prehistory screening, days",6,165,990
+69,2,"Seasonal comparisons, days",8,185,1480
+69,3,"Power and radiation accounting, days",4,220,880
+69,4,"Independent edge and cloud checks, days",3,200,600
+69,5,"Neighbourhood impact review, days",2,150,300
+69,6,"Archive processing, allowance",1,310,310
+70,1,"Moroccan archive and translation, days",4,155,620
+70,2,"Statistical review and exclusions, days",5,210,1050
+70,3,"Reservoir and user account review, days",3,170,510
+70,4,"Independent verification, days",2,225,450
+70,5,"Accessible public note, edition",1,120,120
+71,1,"Synthetic histories and hidden answers, days",6,230,1380
+71,2,"Blind water balance analysis, days",6,240,1440
+71,3,"Vegetation and recruitment review, days",4,195,780
+71,4,"Published model configuration audit, days",3,210,630
+71,5,"Independent reproducibility review, days",2,160,320
+71,6,"Computing and archive, lot",1,140,140
+72,1,"Equal area designs and overlap checks, days",5,185,925
+72,2,"Model input processing, days",7,215,1505
+72,3,"Water and routing audit, days",4,180,720
+72,4,"Rights and habitat map review, days",3,150,450
+72,5,"Independent grid alignment tests, days",3,200,600
+72,6,"Processing and archive, allowance",1,250,250

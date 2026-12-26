@@ -1,0 +1,50 @@
+cutoff_pct,year,alerts,stations,unmet_if_two_slots,unmet_if_three_slots,unmet_if_four_slots
+70,2018,0,,0,0,0
+70,2019,0,,0,0,0
+70,2020,0,,0,0,0
+70,2021,2,Agadez | Tillabéri,0,0,0
+70,2022,1,Niamey,0,0,0
+70,2023,0,,0,0,0
+70,2024,0,,0,0,0
+75,2018,0,,0,0,0
+75,2019,0,,0,0,0
+75,2020,0,,0,0,0
+75,2021,2,Agadez | Tillabéri,0,0,0
+75,2022,1,Niamey,0,0,0
+75,2023,1,Niamey,0,0,0
+75,2024,0,,0,0,0
+80,2018,1,Niamey,0,0,0
+80,2019,1,Birni N'Konni,0,0,0
+80,2020,0,,0,0,0
+80,2021,4,Agadez | Birni N'Konni | Niamey | Tillabéri,2,1,0
+80,2022,1,Niamey,0,0,0
+80,2023,2,Agadez | Niamey,0,0,0
+80,2024,0,,0,0,0
+85,2018,1,Niamey,0,0,0
+85,2019,4,Birni N'Konni | Niamey | Tahoua | Tillabéri,2,1,0
+85,2020,0,,0,0,0
+85,2021,5,Agadez | Birni N'Konni | Gaya | Niamey | Tillabéri,3,2,1
+85,2022,2,Niamey | Tillabéri,0,0,0
+85,2023,3,Agadez | Niamey | Tillabéri,1,0,0
+85,2024,0,,0,0,0
+90,2018,1,Niamey,0,0,0
+90,2019,4,Birni N'Konni | Niamey | Tahoua | Tillabéri,2,1,0
+90,2020,0,,0,0,0
+90,2021,5,Agadez | Birni N'Konni | Gaya | Niamey | Tillabéri,3,2,1
+90,2022,3,Birni N'Konni | Niamey | Tillabéri,1,0,0
+90,2023,3,Agadez | Niamey | Tillabéri,1,0,0
+90,2024,0,,0,0,0
+95,2018,2,Agadez | Niamey,0,0,0
+95,2019,4,Birni N'Konni | Niamey | Tahoua | Tillabéri,2,1,0
+95,2020,1,Bilma,0,0,0
+95,2021,6,Agadez | Birni N'Konni | Gaya | Niamey | Tillabéri | Zinder,4,3,2
+95,2022,4,Birni N'Konni | N'Guigmi | Niamey | Tillabéri,2,1,0
+95,2023,6,Agadez | Birni N'Konni | Mainé Soroa | Niamey | Tillabéri | Zinder,4,3,2
+95,2024,0,,0,0,0
+100,2018,2,Agadez | Niamey,0,0,0
+100,2019,4,Birni N'Konni | Niamey | Tahoua | Tillabéri,2,1,0
+100,2020,1,Bilma,0,0,0
+100,2021,7,Agadez | Birni N'Konni | Gaya | Maradi aéroport | Niamey | Tillabéri | Zinder,5,4,3
+100,2022,4,Birni N'Konni | N'Guigmi | Niamey | Tillabéri,2,1,0
+100,2023,7,Agadez | Birni N'Konni | Mainé Soroa | Niamey | Tahoua | Tillabéri | Zinder,5,4,3
+100,2024,0,,0,0,0

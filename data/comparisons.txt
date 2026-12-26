@@ -1,0 +1,36 @@
+1 6|Are there enough living roots to avoid planting?
+2 4|Who can protect regrowth while keeping grazing possible?
+3 5|Which resource is most valuable in a difficult season?
+7 8|Does the field lack runoff capture, organic matter or both?
+9 10|Is a porous line enough, or does the valley need its terraces?
+11 12|Can existing works redirect water more cheaply than new earthworks?
+13 14|Should the next flood spread over pasture or enter a former channel?
+15 17|Who can make a defensible claim on one flood?
+16 18|Will the valley store water, or must the crop tolerate missed seasons?
+19 24|Which matters most in drought, a refuge or a route to it?
+20 21|Can the next generation survive at the original site?
+22 23|Where would leaving the surface alone avoid more damage?
+25 30|Does the oasis need a new canopy or greater crop diversity?
+26 29|Should the next investment protect water shares or retire extraction?
+27 28|Does the root zone need a higher water table or a lower one?
+31 33|Is reliable treatment already available at the site?
+32 35|Where would shade or wind protection serve the most people?
+34 36|Can a small new supply cover a critical shortage?
+37 38|Is the ridge ready to supply a nursery?
+39 40|Which small atmospheric collector deserves a field test?
+41 42|Does waste heat change the cost of extracting water from air?
+43 47|Can the same greenhouse recover more water than it uses?
+44 48|Where could solar power relieve pressure on the aquifer?
+45 46|Is the right coastal project production or habitat repair?
+49 53|Would connected groves be more reliable than separate town projects?
+50 54|Would a narrow chain of sites meet the need for a regional forest?
+51 52|When does storage save more than a second lift?
+55 56|Does a young plant need water at the root or shelter above?
+57 58|Would better timing beat more precise planting?
+59 60|How long should a shade structure have to last?
+61 65|Which basin would retain water without an unacceptable salt burden?
+62 63|What claims travel with a long-distance water transfer?
+64 66|What physical quantity first rules out the megaproject?
+67 70|What evidence separates cloud observation from rainfall attribution?
+68 69|How would a wind or solar installation change the surface climate?
+71 72|How could a regional vegetation feedback be tested without relying on it?

@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import io
+import json
 from math import ceil
 import sys
 from html import escape
@@ -21,7 +22,7 @@ from reportlab.platypus import (
 
 import figures
 
-from manuscript import ASSETS, BOLD, CITE, PDF, YEAR, Book, ideas
+from manuscript import ROOT, ASSETS, BOLD, CITE, PDF, YEAR, Book, ideas
 
 W, H = A4
 L = 59
@@ -68,7 +69,11 @@ ref_url = style("refurl", "Mono", 8.15, 10.1, RUST, spaceAfter=3, splitLongWords
 toc_style = style("toc", "Serif", 14.2, 16.8, SEA)
 
 
+_translations = json.loads((ROOT/'data/print-translations.json').read_text(encoding='utf-8'))
 def print_text(source):
+    if not source.isascii():
+        for key in sorted(_translations, key=len, reverse=True):
+            source=source.replace(key,_translations[key])
     return source.translate(str.maketrans("ʿ₀₁₂₃₄₅₆₇₈₉","’0123456789"))
 
 
@@ -93,7 +98,7 @@ def anchor(obj, key, label=None, depth=0, running=None):
 def txt(c, x, y, string, face="Body", size=11, color=INK, right=False):
     c.setFont(face, size)
     c.setFillColor(hexcolor(color))
-    (c.drawRightString if right else c.drawString)(x, y, string)
+    (c.drawRightString if right else c.drawString)(x, y, print_text(string))
 
 
 class FigureCard(Flowable):
@@ -278,9 +283,12 @@ def story(book, pages):
         num = ch.num
         # Vary paragraph spacing a little to keep the last section together.
         chapter_body = body.clone("chapter-" + num)
-        if num in {"04", "24"}:
+        if num in {"03", "24", "63"}:
             chapter_body.leading = 15.18
             chapter_body.spaceAfter = 7.3
+        elif num == "04":
+            chapter_body.leading = 14.72
+            chapter_body.spaceAfter = 6.55
         elif num == "20":
             chapter_body.leading = 15.05
             chapter_body.spaceAfter = 7.1
@@ -318,7 +326,7 @@ def story(book, pages):
     yield Paragraph(f"The {len(book.refs):,} entries below use {len(set(r['url'] for r in book.refs.values())):,} different URLs. "
                     "A study can appear in more than one chapter or under more than one key. "
                     "These counts measure the size of the reading list, not independent replications. "
-                    "Choose a title or web address to open the source. Chapter numbers lead back to the text.", body)
+                    "Arabic titles are translated here. See the web edition for original titles. Choose a title or address to open the source. Chapter numbers lead back to the text.", body)
     for rid, r in book.refs.items():
         name = f"<font name=\"Mono\" color=\"{RUST}\">{rid}</font>   " + link(r["url"], r["title"])
         back = "  ".join(link("#" + ch.anchor, ch.num) for ch in book.used[rid])

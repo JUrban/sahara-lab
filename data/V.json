@@ -1,0 +1,162 @@
+[
+  {
+    "id": "V01",
+    "author": "Direction Générale de la Météorologie",
+    "year": "2024",
+    "title": "Maroc, état du climat 2024",
+    "note": "National indicators and English summary on Iriqui",
+    "url": "https://www.marocmeteo.ma/sites/default/files/climat_report/pdfs/Maroc_Etat_Climat_2024.pdf"
+  },
+  {
+    "id": "V02",
+    "author": "World Weather Attribution",
+    "year": "2024",
+    "title": "Extreme Sahel heatwave at the end of Ramadan",
+    "note": "Main findings and regional event definitions",
+    "url": "https://www.worldweatherattribution.org/extreme-sahel-heatwave-that-hit-highly-vulnerable-population-at-the-end-of-ramadan-would-not-have-occurred-without-climate-change/"
+  },
+  {
+    "id": "V03",
+    "author": "Almazroui et al.",
+    "year": "2020",
+    "title": "Projected Change in Temperature and Precipitation Over Africa from CMIP6",
+    "note": "Abstract, Figure 5 and seasonal changes",
+    "url": "https://link.springer.com/article/10.1007/s41748-020-00161-x"
+  },
+  {
+    "id": "V04",
+    "author": "IPCC",
+    "year": "2021",
+    "title": "Regional fact sheet Africa",
+    "note": "Heavy precipitation and temperature",
+    "url": "https://www.ipcc.ch/report/ar6/wg1/downloads/factsheets/IPCC_AR6_WGI_Regional_Fact_Sheet_Africa.pdf?hidemenu=true"
+  },
+  {
+    "id": "V05",
+    "author": "Lahnik et al.",
+    "year": "2025",
+    "title": "Future water resources and droughts in the Atlas Mountains of Morocco under a high-emission climate scenario",
+    "note": "Figures 6–8, snow and discharge results",
+    "url": "https://www.sciencedirect.com/science/article/pii/S221458182500196X"
+  },
+  {
+    "id": "V06",
+    "author": "Nature Reviews Earth & Environment",
+    "year": "2021",
+    "title": "Multifaceted characteristics of dryland aridity changes in a warming world",
+    "note": "Abstract on divergent aridity metrics",
+    "url": "https://www.nature.com/articles/s43017-021-00144-0"
+  },
+  {
+    "id": "V07",
+    "author": "IPCC",
+    "year": "2022",
+    "title": "Chapter 9 Africa",
+    "note": "Section 9.5.2 North Africa",
+    "url": "https://www.ipcc.ch/report/ar6/wg2/chapter/chapter-9/"
+  },
+  {
+    "id": "V21",
+    "author": "LISA",
+    "year": "undated",
+    "title": "Sahelian Dust Transect",
+    "note": "Station overview",
+    "url": "https://lisa.u-pec.fr/en/cycle-de-laerosol-desertique/89-activites-cycle-aerosol-desertique/85-sahelien-dust-transect.html"
+  },
+  {
+    "id": "V22",
+    "author": "Marticorena et al.",
+    "year": "2017",
+    "title": "Mineral dust over west and central Sahel: Seasonal patterns of dry and wet deposition fluxes from a pluriannual sampling (2006-2012)",
+    "note": "2006–2012 collectors, annual comparisons and wet fraction",
+    "url": "https://www.academia.edu/73550050/Mineral_dust_over_west_and_central_Sahel_Seasonal_patterns_of_dry_and_wet_deposition_fluxes_from_a_pluriannual_sampling_2006_2012_"
+  },
+  {
+    "id": "V23",
+    "author": "Nigeria Civil Aviation Authority",
+    "year": "2019",
+    "title": "Harmattan haze advisory",
+    "note": "November, effects on visibility",
+    "url": "https://www.ncaa.gov.ng/media/news/ncaa-cautions-pilots-operators-on-harmattan-haze/"
+  },
+  {
+    "id": "V24",
+    "author": "Abraim et al.",
+    "year": "2022",
+    "title": "Comparative study of soiling effect on CSP and PV technologies under semi-arid climate in Morocco",
+    "note": "Year of sensor comparisons and red rain",
+    "url": "https://www.sciencedirect.com/science/article/pii/S2667113122000092"
+  },
+  {
+    "id": "V25",
+    "author": "Heft-Neal et al.",
+    "year": "2019",
+    "title": "Air Pollution and Infant Mortality: Evidence from Saharan Dust",
+    "note": "Working paper 26107, identification strategy",
+    "url": "https://www.nber.org/papers/w26107"
+  },
+  {
+    "id": "V26",
+    "author": "Heft-Neal et al.",
+    "year": "2018",
+    "title": "Robust relationship between air quality and infant mortality in Africa",
+    "note": "Nature, association and confidence interval",
+    "url": "https://web.stanford.edu/~samhn/papers/Heft-Neal%20et%20al%202018%20-%20Nature.pdf"
+  },
+  {
+    "id": "V27",
+    "author": "Sterk et al.",
+    "year": "1996",
+    "title": "Wind-blown nutrient transport and soil productivity changes in southwest Niger",
+    "note": "Abstract, two storm estimates",
+    "url": "https://research-portal.uu.nl/en/publications/wind-blown-nutrient-transport-and-soil-productivity-changes-in-so/"
+  },
+  {
+    "id": "V28",
+    "author": "Michels et al.",
+    "year": "1998",
+    "title": "Effects of windbreak species and mulching on wind erosion and millet yield in the Sahel",
+    "note": "Abstract, field comparison",
+    "url": "https://www.cambridge.org/core/journals/experimental-agriculture/article/abs/effects-of-windbreak-species-and-mulching-on-wind-erosion-and-millet-yield-in-the-sahel/413C7585B22228B2BD1F64E1EC36DC78"
+  },
+  {
+    "id": "V41",
+    "author": "Alan Condron",
+    "year": "2023",
+    "title": "Towing icebergs to arid regions to reduce water scarcity",
+    "note": "Scientific Reports 13, 365. Abstract versus Cape Town results",
+    "url": "https://www.nature.com/articles/s41598-022-26952-y.pdf"
+  },
+  {
+    "id": "V42",
+    "author": "Schwarz and Xydis",
+    "year": "undated",
+    "title": "Evaporation reduction from floating photovoltaics: the hydropower-solar nexus",
+    "note": "El Atazar study abstract",
+    "url": "https://pure.au.dk/portal/en/publications/evaporation-reduction-from-floating-photovoltaics-the-hydropower-/"
+  },
+  {
+    "id": "V43",
+    "author": "Nature Portfolio",
+    "year": "2026",
+    "title": "Techno-economic feasibility analysis of floating photovoltaic systems on 58 Moroccan dams: energy potential, economic viability, and water evaporation",
+    "note": "Study scope, Moroccan dams",
+    "url": "https://www.nature.com/articles/s44406-026-00025-9"
+  },
+  {
+    "id": "V44",
+    "author": "Pouran et al.",
+    "year": "2022",
+    "title": "Environmental and technical impacts of floating photovoltaic plants as an emerging clean energy technology",
+    "note": "Review of water and ecological issues",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9587316/"
+  },
+  {
+    "id": "V45",
+    "author": "dos Santos et al.",
+    "year": "2022",
+    "title": "Effects of a Floating Photovoltaic System on the Water Evaporation Rate in the Passaúna Reservoir, Brazil",
+    "note": "Energies 15, 6274, methods and coverage cases",
+    "url": "https://psecommunity.org/wp-content/plugins/wpor/includes/file/2302/LAPSE-2023.10047-1v1.pdf"
+  }
+]

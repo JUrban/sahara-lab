@@ -1,0 +1,73 @@
+﻿proposal,title,stage,study,illustrative_study_usd,chapter,study_anchor,reference_keys
+1,Find the hidden woodland,Start,Would the same shoots survive without a grant?,2074,37,study-01,O01 A02 A03
+2,Give the tree a keeper,Start,Will a keeper keep somebody else out?,4916,37,study-02,O02 A04
+3,Grow shade on a seasonal clock,Start,Does shade save a second sowing?,5560,37,study-03,O03 A06
+4,Move the resting area each year,Start,Where would the missing herd wait?,5035,37,study-04,O04 A08
+5,Pay for a dry-season fodder reserve,Trial,What could a buyer actually collect on Tuesday?,4299,37,study-05,O05 A10
+6,Plant small islands for seed dispersal,Trial,Is the island already a hollow?,6405,37,study-06,O06 A11 A13
+7,Dig half-moons on sealed fields,Start,Did the poorest crescents disappear from the count?,3294,38,study-07,A14 A16 O07
+8,Feed a planting pit,Start,Can a farm finish its pits before the cart leaves?,2532,38,study-08,O08 A18
+9,Lay porous stone lines,Start,Whose field gets the last stones?,2636,38,study-09,O09 A19 A20
+10,Rebuild the jessour terraces,Start,Has a terrace been abandoned or planted to grain?,4820,38,study-10,O10 A22
+11,Turn a road drain into a grove,Trial,How many storms did the laboratory actually see?,2970,38,study-11,O11 A23 A25
+12,Rent a contour plough by the day,Trial,Which crew runs out of daylight first?,2799,38,study-12,A26 O12
+13,Spread a short flood across pasture,Start,How much new pasture can a herd actually reach?,4505,39,study-13,O13 A28
+14,Reconnect an old side channel,Start,Did a channel keep a pool wet or empty it early?,4315,39,study-14,O14 A29 A30
+15,Lease the occasional flood,Trial,What does a late payment cost a grower?,4029,39,study-15,O15 A31 A32
+16,Store the pulse under gravel,Trial,Which way does the buried river run in the dry months?,4640,39,study-16,O16 A33
+17,Bank only verified recharge,Trial,Does finding dam water in a well prove a deposit?,6520,39,study-17,O17 A35 A36 A37
+18,Grow an orchard that skips a year,Trial,How often was skipping the crop the better harvest?,4713,39,study-18,O18 A38 A39 A40
+19,Guard the permanent pools,Start,Who would lose access to the second pool?,4920,40,study-19,P01 B02
+20,Rescue the next generation of acacias,Start,How many seedlings could a guard possibly save?,6180,40,study-20,P02 B06
+21,Create a backup for relict trees,Trial,Can the collection survive the loss of its curator?,5615,40,study-21,P03 B08
+22,Keep tyres off living crusts,Start,Which shortcut is carrying the emergencies?,3460,40,study-22,P04 B09
+23,Anchor just the dune that threatens homes,Start,Is the dune moving or is the wall catching sand?,4170,40,study-23,P05 B11
+24,Reopen a wildlife passage,Trial,What would count as an uneventful crossing?,6670,40,study-24,P06
+25,Restore three storeys of shade,Start,What happens on the day before the next water turn?,6436,41,study-25,P07 B15
+26,Apprentice the water measurers,Start,Can an apprentice recognise a question nobody has the right to answer alone?,6530,41,study-26,P08 B18
+27,Save a sunken palm garden,Trial,Would the family still maintain the hollow?,5395,41,study-27,P09 B20
+28,Build the drain before the orchard,Start,Can yesterday's salt map pick tomorrow's drain repair?,8172,41,study-28,P10 B21 B22
+29,"Buy back pumping, permanently",Trial,Would an auction buy a reduction already under way?,8445,41,study-29,P11 B27
+30,Keep a living library of date palms,Trial,Does the second buyer want the other dates?,5920,41,study-30,P12 B28
+31,Grow a grove beside the treatment plant,Start,Where will the fallen leaves go?,5696,42,study-31,P13 B32
+32,Replace a lawn with a school route,Trial,Is the empty lawn empty in the evening?,6144,42,study-32,P14
+33,Let a wetland polish the last fraction,Trial,Which hour of incoming water produced this outlet sample?,4730,42,study-33,P15 B39
+34,Collect the water from cooling coils,Trial,Does the nursery need water when the hotel makes it?,3125,42,study-34,P16 B41 B42
+35,Grow wind protection in strips,Trial,Who works in the gap between the trees?,7720,42,study-35,B43 P17
+36,Give trees a drought priority list,Trial,Will the priority list survive a change of shift?,5945,42,study-36,P18 B46
+37,Prospect for fog before buying mesh,Start,Would the winning ridge still win with the other net?,5354,43,study-37,Q01 C02
+38,Grow a nursery below the cloud line,Trial,Did the nursery send the right trees?,4830,43,study-38,Q02
+39,Give one seedling a dew roof,Trial,When is a wet roof a dry well?,2388,43,study-39,Q03 C05
+40,Use a water-absorbing cartridge,Trial,How heavy is a litre from air?,3728,43,study-40,Q04
+41,Turn waste heat into nursery water,Trial,Did the heat and the cold arrive together?,9360,43,study-41,Q05 C08 C13
+42,Run a forest on dehumidifiers,Reject,The month that sold the forest,2835,43,study-42,C09 Q07 Q06
+43,Build a wind-cooled seawater greenhouse,Trial,Can a pad cool better and serve fewer plants?,10315,44,study-43,Q08 C15 C16
+44,Grow trees under solar panels,Trial,Which plants still pass inspection in daylight?,9650,44,study-44,Q09 Q10
+45,Pair fish tanks with salt-tolerant crops,Trial,A filter that passes its busiest week,7875,44,study-45,Q11 C19
+46,Restore a tidal fringe,Trial,What stood here when the tide was out?,8105,44,study-46,Q12 Q13 C21
+47,Collect the greenhouse transpiration,Trial,The condensate that earns its keep twice,6536,44,study-47,Q14 C23 C11
+48,Replace pumping with coastal freshwater,Trial,Which well lost a customer?,13990,44,study-48,Q15 C24 Q16
+49,Link treatment plants to several groves,Trial,Three groves and a fourth client,9820,45,study-49,Q17 C31
+50,Build a chain of station oases,Trial,When the coach leaves from another bay,8215,45,study-50,Q18 C32
+51,Send water uphill only once,Trial,How much of the missing water is missing?,7675,45,study-51,Q19 C33
+52,Store winter water below ground,Trial,What if the stored water has to stay there?,10835,45,study-52,Q20 Q21 C36
+53,Build a hundred independent green towns,Trial,Audit the towns with perfect paperwork too,43880,45,study-53,Q22
+54,Pump a permanent inland forest,Reject,The well that vanishes from the average,5955,45,study-54,Q23 Q24 C40 C41 C42
+55,Bury an unglazed water pot,Trial,How many pots would miss the round?,1845,46,study-55,R01 D03
+56,Weave a nursery from palm waste,Trial,Is the frond really available?,1507,46,study-56,R02
+57,Sow only when the second storm arrives,Trial,How many seasons would the seed stay in the store?,1249,46,study-57,R03 D06
+58,Send a robot to individual roots,Trial,Would the cart go to the wrong tree?,2218,46,study-58,R04 D08
+59,Print shade with local earth,Trial,What shape actually comes out of the printer?,1052,46,study-59,R05 D10
+60,Test a movable strip of shade,Trial,Which strip should keep the shade?,1122,46,study-60,R06 D49
+61,Refill the Qattara Depression from the sea,Reject,Does a reassuring model answer the question Egypt asked?,2295,47,study-61,R07 D14 R08 D13
+62,Import a river across watersheds,Reject,What share of the donor river was promised twice?,4610,47,study-62,D16 D17 R09 D15
+63,Pipe seawater to inland glass cities,Reject,Can a peak hourly yield keep a glass city watered?,2045,47,study-63,R10 D18
+64,Build a mountain to catch the Atlantic,Reject,Which side of the mountain receives the invoice?,3165,47,study-64,R11 D23
+65,Build a chain of shallow seasonal lakes,Model,What if a month disappears from the wetland?,5935,47,study-65,R12 D24
+66,Buy a one-percent forest,Reject,How much forest water would still qualify at the root?,3685,47,study-66,R13
+67,Run a cloud observatory over restored land,Trial,Can the observatory tell a wet cloud from a wet field?,4465,48,study-67,R14 D32 D35
+68,Use wind farms to change air mixing,Model,Are the missing wind records all rainy?,3815,48,study-68,R15 D38 D37
+69,Make the desert darker with solar power,Model,Does a cooler panel field disagree with a warmer Sahara?,4560,48,study-69,R16 D40 D37
+70,Seed enough clouds for a regional forest,Reject,Where did the missing cases go?,2750,48,study-70,R17 R18 D41 D42 D43
+71,Irrigate until the monsoon takes over,Model,How long can a false equilibrium last?,4690,48,study-71,R19 D45
+72,Change the shape of the green belt,Model,Does the model see three landscapes or just one?,4450,48,study-72,R20 R21 D46 D47

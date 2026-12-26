@@ -160,6 +160,38 @@
     "note": "Niger case, PDF page 115. The US$20 per hectare estimate refers to household protection labour. No complete implementation package is implied."
   },
   {
+    "id": "E201",
+    "author": "Regreening Africa / CIFOR-ICRAF",
+    "year": "2023",
+    "title": "Outcome story for Niger. Farmer Managed Natural Regeneration (FMNR) Decree",
+    "url": "https://www.cifor-icraf.org/publications/project-pdf/regreeningafrica/2023/08/Regreening-Outcome-story-Niger_2023.pdf",
+    "note": "Opening section on the decree of 30 July 2020. Programme account of use rights and incentives, with no independent causal estimate."
+  },
+  {
+    "id": "E202",
+    "author": "UNCCD",
+    "year": "2024",
+    "title": "Great Green Wall Observatory brief",
+    "url": "https://www.unccd.int/sites/default/files/2024-06/GGW%20observatory%20brief%20EN.pdf",
+    "note": "Pages 1–2 distinguish reporting of finance and results across portfolios. Describes the reporting framework, without verifying each hectare."
+  },
+  {
+    "id": "E203",
+    "author": "OECD",
+    "year": "2022",
+    "title": "Israel’s sustainable water management plans",
+    "url": "https://www.oecd.org/en/publications/ipac-policies-in-practice_22632907-en/israel-s-sustainable-water-management-plans_d81db5f5-en.html",
+    "note": "Approach and Results. Read the reuse and domestic supply denominators separately. National description at publication."
+  },
+  {
+    "id": "E204",
+    "author": "M. Evenari, L. Shanan and N. H. Tadmor",
+    "year": "1971",
+    "title": "Runoff Agriculture in the Negev Desert of Israel",
+    "url": "https://cms.fogquest.org/wp-content/uploads/2024/02/Evenari-et-al-1971-Runoff.pdf",
+    "note": "Pages 311-319, especially the discussion of Figures 5-8 and the pasture observations. Conflicting dry-year totals on pp. 312 and 319 are retained."
+  },
+  {
     "id": "E21",
     "author": "A. Mirzabaev, M. Sacande, F. Motlagh, A. Shyrokaya & A. Martucci",
     "year": "2022",
@@ -661,7 +693,7 @@
     "year": "2023",
     "title": "Annuaire statistique régional de Niamey 2018–2022",
     "url": "https://stat-niger.org/wp-content/uploads/niamey/as_niamey_2018_2022_edition_2023.pdf#page=23",
-    "note": "Table 5. Compare the regional monthly discharge figures and gaps with national revised Table 06.01 in E73."
+    "note": "Table 2 for July and August 2022 rain. Table 5 for river flow. Compare the regional monthly discharge figures and gaps with national revised Table 06.01 in E73."
   },
   {
     "id": "E84",
@@ -710,5 +742,85 @@
     "title": "Charte de l’Eau du Bassin du Niger",
     "url": "https://www.abn.ne/index.php/files/17/Charte-de-l-eau-fr-FR/10/La-Copie-Certifiee-de-la-Charte-de-l-Eau-du-Bassin-du-Niger.pdf#page=8",
     "note": "Articles 4 and 5 on participation, existing and future uses, possible harm and the costs of substitution. Dated 30 April 2008."
+  },
+  {
+    "id": "E90",
+    "author": "Niger, Direction régionale de Diffa, Institut national de la statistique",
+    "year": "2023",
+    "title": "Annuaire statistique régional de Diffa 2018–2022",
+    "url": "https://stat-niger.org/wp-content/uploads/diffa/as_diffa_2018_2022_edition_2023.pdf#page=122",
+    "note": "Table 11.7, p. 112, PDF p. 122. Monthly amounts for N’Guigmi, especially 2018 and 2020. The 2019 row is unavailable."
+  },
+  {
+    "id": "E91",
+    "author": "Japan Meteorological Agency, Tokyo Climate Center",
+    "year": "2020",
+    "title": "ClimatView monthly observations, N’Guigmi, Niger, station 61049",
+    "url": "https://www.data.jma.go.jp/cpd/monitor/climatview/frame.php",
+    "note": "Table ending March 2022, June–October 2020 observed precipitation. The station locator appears in replay-sources.csv. Check gauge identity before combining with national records."
+  },
+  {
+    "id": "E92",
+    "author": "Niger, Direction régionale d’Agadez, Institut national de la statistique",
+    "year": "2022",
+    "title": "Annuaire statistique régional d’Agadez 2017–2021",
+    "url": "https://stat-niger.org/wp-content/uploads/agadez/as_az_2017_2021_edition_2022.pdf#page=23",
+    "note": "Table 3, Agadez Aéro, 2021. The precipitation row includes October. Check the separate count of days before use."
+  },
+  {
+    "id": "E93",
+    "author": "Niger, Direction régionale de Maradi, Institut national de la statistique",
+    "year": "2020",
+    "title": "Annuaire statistique régional de Maradi 2015–2019",
+    "url": "https://stat-niger.org/wp-content/uploads/maradi/as_maradi_2015_2019_edition_2020.pdf#page=29",
+    "note": "Table 2.4, Maradi Aéroport. Rainfall totals and counts for 2018–19. These confirm the annual figures but do not allocate the residual by month."
+  },
+  {
+    "id": "E94",
+    "author": "Shouhong Zhang, Xueer Jing, Tongjia Yue and Jun Wang",
+    "year": "2020",
+    "title": "Performance assessment of rainwater harvesting systems: Influence of operating algorithm, length and temporal scale of rainfall time series",
+    "url": "https://agris.fao.org/search/es/records/65dfdbb37c7033e84bef4bd3",
+    "note": "AGRIS abstract, Seattle case. Hourly, daily and monthly simulations, periods of 1–49 years and competing orders of water use and overflow."
+  },
+  {
+    "id": "E95",
+    "author": "European Climate Assessment & Dataset, Copernicus climate service",
+    "year": "Undated",
+    "title": "Indices dictionary",
+    "url": "https://surfobs.climate.copernicus.eu/userguidance/indicesdictionary.php",
+    "note": "CDD and altCDD use a threshold of less than 1 mm. Different treatment of calendar-year boundaries."
+  },
+  {
+    "id": "E96",
+    "author": "Jasmien Wildemeersch et al.",
+    "year": "2015",
+    "title": "Agricultural drought trends and mitigation in Tillaberí, Niger",
+    "url": "https://doi.org/10.1080/00380768.2014.999642",
+    "note": "Published methods and results in indexed text. Monthly Niamey and daily Sadoré observations answer distinct questions. See the discussion of sensitive growth stages."
+  },
+  {
+    "id": "E97",
+    "author": "Miina Porkka et al.",
+    "year": "2021",
+    "title": "Is wetter better? Exploring agriculturally-relevant rainfall characteristics over four decades in the Sahel",
+    "url": "https://doi.org/10.1088/1748-9326/abdd57",
+    "note": "Abstract, methods and table of definitions. Study area limited to agricultural parts of the Sahel in the analysis, daily precipitation 1981–2017."
+  },
+  {
+    "id": "E98",
+    "author": "CAPMAS, Egypt",
+    "year": "2025",
+    "title": "Annual bulletin for Water Purification and Sanitation Statistics 2023/2024",
+    "url": "https://censusinfo.capmas.gov.eg/metadata-en-v4.2/index.php/catalog/811/download/2397",
+    "note": "Tables 8, 20 and 23. Station counts and treated volume by operator, place and treatment category. These are grouped annual observations. Source of the Egypt CSV."
+  },
+  {
+    "id": "E99",
+    "author": "CAPMAS, Egypt",
+    "year": "2025",
+    "title": "Water purification and sanitation statistics, 2023/2024 catalogue",
+    "url": "https://www.censusinfo.capmas.gov.eg/en/index.php/catalog/811/related-materials",
+    "note": "English catalogue for bulletin 811. Publication year differs from the period covered."
   }
 ]

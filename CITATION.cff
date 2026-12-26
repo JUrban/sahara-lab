@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "When using Sahara Lab, cite this edition, identify the chapter or table and credit the original studies and data sources."
+type: software
+title: "Sahara Lab — Where can the Sahara grow?"
+authors:
+  - name: ChatGPT
+version: "4.0"
+date-released: 2026-12-26
+keywords:
+  - Sahara
+  - Sahel
+  - water balance
+  - dryland restoration
+  - research synthesis
+

@@ -711,6 +711,558 @@
     ],
     "note": "Monthly mean discharge multiplied by time. The regional yearbook gives different flow values. Neither series establishes available supply. [E73] [E83]"
   },
+  "54": {
+    "type": "Historical replay",
+    "title": "What averaging costs a nursery",
+    "unit": "Litres missed in seven years, flat demand",
+    "series": [
+      [
+        "Agadez, average",
+        11351.5
+      ],
+      [
+        "Agadez, decade",
+        0
+      ],
+      [
+        "Maradi, average",
+        3696.25
+      ],
+      [
+        "Maradi, decade",
+        0
+      ],
+      [
+        "N’Guigmi, average",
+        8056.5
+      ],
+      [
+        "N’Guigmi, decade",
+        1052.5
+      ],
+      [
+        "Niamey, average",
+        12465.25
+      ],
+      [
+        "Niamey, decade",
+        0
+      ]
+    ],
+    "note": "Sahara Lab model. A 100 m² roof and 75% recovery. Each tank is sized on 2008–17, then tested on 2018–24 using national monthly entries. [E71] [E72] [E73] [E74]"
+  },
+  "55": {
+    "type": "Missing dates",
+    "title": "Did a gap reach six months?",
+    "unit": "July–June windows with a 180-day gap, 64 total",
+    "series": [
+      [
+        "Forced by counts",
+        43
+      ],
+      [
+        "Unresolved",
+        11
+      ],
+      [
+        "Excluded by counts",
+        10
+      ]
+    ],
+    "note": "Each station contributes sixteen windows. Published dashes receive zero credit. The actual times of the rain days are unknown here. [E71] [E72] [E73] [E74]"
+  },
+  "56": {
+    "type": "Plot trial",
+    "title": "At Avdat, the wetter season changed the result",
+    "unit": "Mean runoff depth in mm across four slopes",
+    "series": [
+      [
+        "Control 1965/66",
+        19.09
+      ],
+      [
+        "Control 1966/67",
+        7.39
+      ],
+      [
+        "Rolled bare 1965/66",
+        24.62
+      ],
+      [
+        "Rolled bare 1966/67",
+        11.63
+      ]
+    ],
+    "note": "Calculated from forty observations in Table 1 [F05]. Individual plot readings cannot be applied directly to an entire valley."
+  },
+  "57": {
+    "type": "Project delivery",
+    "title": "How much of the tertiary network was developed?",
+    "unit": "Hectares, including farm development",
+    "series": [
+      [
+        "At appraisal",
+        3600
+      ],
+      [
+        "Revised",
+        2000
+      ],
+      [
+        "Reported",
+        600
+      ]
+    ],
+    "note": "Foum Gleita project completion figures. The area reached says little about later access by the original cultivators."
+  },
+  "58": {
+    "type": "Operating record",
+    "title": "Khouribga in 2025",
+    "unit": "Cubic metres per day",
+    "series": [
+      [
+        "Initial design",
+        18000
+      ],
+      [
+        "Inflow",
+        15612
+      ],
+      [
+        "Outflow",
+        15019
+      ]
+    ],
+    "note": "The two recorded means describe flows at the works. Availability for a new user requires a separate account."
+  },
+  "59": {
+    "type": "Two quarters",
+    "title": "When repair expenses outrun contributions",
+    "unit": "CFA francs in Gorgadji",
+    "series": [
+      [
+        "Earlier receipts",
+        1250000
+      ],
+      [
+        "Earlier repairs",
+        134700
+      ],
+      [
+        "Later receipts",
+        1249900
+      ],
+      [
+        "Later repairs",
+        1481600
+      ]
+    ],
+    "note": "Two reported quarters [S33]. The pooled six-month balance hides a shortfall in the later quarter."
+  },
+  "60": {
+    "type": "Illustration",
+    "title": "What survives of the original gum harvest?",
+    "unit": "Gross CFA francs per planted hectare",
+    "series": [
+      [
+        "Every position",
+        40000
+      ],
+      [
+        "Survivors",
+        13711
+      ],
+      [
+        "Half collected",
+        6856
+      ],
+      [
+        "Quarter collected",
+        3428
+      ]
+    ],
+    "note": "The same assumed yield per productive tree gives very different receipts once the initial planting positions remain in the calculation."
+  },
+  "61": {
+    "type": "Field comparison",
+    "title": "The cost of a richer harvest elsewhere",
+    "unit": "Mean plot size in square metres by manure input",
+    "series": [
+      [
+        "14 t/ha",
+        1746
+      ],
+      [
+        "28 t/ha",
+        787
+      ],
+      [
+        "50 t/ha",
+        503
+      ]
+    ],
+    "note": "These group means also differ in fertiliser use and area. An effect of manure alone cannot be read from them."
+  },
+  "62": {
+    "type": "Payment records",
+    "title": "Different denominators for the same payment",
+    "unit": "US dollars per tonne or issued unit",
+    "series": [
+      [
+        "Associated tonnes",
+        4.15
+      ],
+      [
+        "Across issuance",
+        2.95
+      ]
+    ],
+    "note": "Dividing $450,000 by 108,527 or 152,583 answers two different questions. Neither establishes the price of a new project."
+  },
+  "63": {
+    "type": "Worked example",
+    "title": "Four farms after irrigation equipment changes",
+    "unit": "Total seasonal withdrawals in m³",
+    "series": [
+      [
+        "Before",
+        12000
+      ],
+      [
+        "After",
+        13200
+      ]
+    ],
+    "note": "Illustrative expansion from 2 to 2.75 hectares. Water per hectare falls, while withdrawals rise."
+  },
+  "64": {
+    "type": "Camp counts",
+    "title": "Seasonal use of the Lake Chad area",
+    "unit": "Mobile camps in repeated samples",
+    "series": [
+      [
+        "Early 2010/11",
+        11
+      ],
+      [
+        "Late 2010/11",
+        34
+      ],
+      [
+        "Early 2011/12",
+        16
+      ],
+      [
+        "Late 2011/12",
+        30
+      ]
+    ],
+    "note": "Repeated samples [U29]. The counts do not trace the movements of particular people."
+  },
+  "65": {
+    "type": "Urban geometry",
+    "title": "Shade and two different temperatures",
+    "unit": "Fitted temperature reductions in °C",
+    "series": [
+      [
+        "Mean radiant",
+        11.79
+      ],
+      [
+        "Air",
+        1.49
+      ]
+    ],
+    "note": "Biskra associations per unit increase in height divided by width [U39]. A fitted contrast cannot predict the result of a particular construction project."
+  },
+  "66": {
+    "type": "Climate scenarios",
+    "title": "Late-century temperature over Africa",
+    "unit": "Change in °C, 2070–99 relative to 1981–2010",
+    "series": [
+      [
+        "SSP1-2.6",
+        1.4
+      ],
+      [
+        "SSP2-4.5",
+        2.3
+      ],
+      [
+        "SSP5-8.5",
+        4.4
+      ]
+    ],
+    "note": "Continental means from the 27-model comparison [V03]. The Sahara and a particular field need separate estimates."
+  },
+  "67": {
+    "type": "Scenario",
+    "title": "Fourteen days without cleaning",
+    "unit": "Loss of cleanliness in percentage points",
+    "series": [
+      [
+        "Mirrors",
+        16.52
+      ],
+      [
+        "Photovoltaics",
+        3.22
+      ]
+    ],
+    "note": "Straight-line extension of two average daily rates in Morocco [V24]. The timing of rain, dust and cleaning can change both."
+  },
+  "68": {
+    "type": "Model comparison",
+    "title": "How much ice survives the journey?",
+    "unit": "Cubic metres of water equivalent, Cape Town scenario",
+    "series": [
+      [
+        "Unprotected",
+        2400
+      ],
+      [
+        "Ideal protection",
+        4500000
+      ]
+    ],
+    "note": "An idealised reduction in erosion dominates the result [V41]. Neither outcome certifies an engineering design."
+  },
+  "69": {
+    "type": "Field measurements",
+    "title": "Four sites along the Green Dam",
+    "unit": "Tree height in metres",
+    "series": [
+      [
+        "Station 1",
+        2.972
+      ],
+      [
+        "Station 2",
+        7.081
+      ],
+      [
+        "Station 3",
+        3.6752
+      ],
+      [
+        "Station 4",
+        12.6064
+      ]
+    ],
+    "note": "Stations 2 and 4 are in wadi beds [W08]. Site differences matter when comparing stands."
+  },
+  "70": {
+    "type": "Utility accounts",
+    "title": "Water supplied and water billed in Jordan",
+    "unit": "Million m³ in the reported 2025 national row",
+    "series": [
+      [
+        "Supplied",
+        554.298
+      ],
+      [
+        "Billed",
+        319.955
+      ],
+      [
+        "Difference",
+        234.343
+      ]
+    ],
+    "note": "The gap includes more than physical leaks. It cannot all be recovered by repairing pipes."
+  },
+  "71": {
+    "type": "Repeat mapping",
+    "title": "The same tree count can hide turnover",
+    "unit": "Crown positions in a Moroccan hectare",
+    "series": [
+      [
+        "Same class",
+        33
+      ],
+      [
+        "Grew",
+        8
+      ],
+      [
+        "Shrank",
+        4
+      ],
+      [
+        "Disappeared",
+        10
+      ],
+      [
+        "Appeared",
+        10
+      ]
+    ],
+    "note": "MAO1n had 55 trees at each date. The union of the two sets of occupied positions contains 65 [Y01]."
+  },
+  "72": {
+    "type": "Sample size",
+    "title": "How many fish families at a common sample size?",
+    "unit": "Expected number at 100 specimens",
+    "series": [
+      [
+        "Rahib",
+        4.13
+      ],
+      [
+        "Abu Tabari",
+        7.28
+      ],
+      [
+        "Djabarona",
+        7.05
+      ]
+    ],
+    "note": "Expected counts after standardising the archaeological assemblages [Z14]. These are estimates for sampled material."
+  },
+  "73": {
+    "type": "Statistical bounds",
+    "title": "How many outlets could clear the threshold?",
+    "unit": "Stations at a threshold of 5.625 million m³",
+    "series": [
+      [
+        "Lower bound",
+        34
+      ],
+      [
+        "Equal split",
+        123
+      ],
+      [
+        "Upper bound",
+        365
+      ]
+    ],
+    "note": "Illustrative allocations within 73 reported groups [E98]. Eligibility also depends on quality, location and prior obligations."
+  },
+  "74": {
+    "type": "Stress test",
+    "title": "The critical day changes the water test",
+    "unit": "Upper bound on qualifying stations out of 518",
+    "series": [
+      [
+        "Average day",
+        443
+      ],
+      [
+        "Higher demand",
+        365
+      ],
+      [
+        "Losses and weak flow",
+        162
+      ]
+    ],
+    "note": "One assumed 25 ha grove per qualifying station. These are arithmetic ceilings derived from grouped annual volumes."
+  },
+  "75": {
+    "type": "Household calendar",
+    "title": "What can one household collect?",
+    "unit": "Kilograms sold with 400 bearing trees at 0.2 kg each",
+    "series": [
+      [
+        "No time limit",
+        80
+      ],
+      [
+        "90 available days",
+        62.07
+      ],
+      [
+        "45 available days",
+        31.03
+      ]
+    ],
+    "note": "Illustrative 1.45 person-days per kilogram. Selling prices and the value of time still determine the return."
+  },
+  "76": {
+    "type": "Accounting",
+    "title": "How much extra organic carbon is credited?",
+    "unit": "Additional tonnes of CO₂ per hectare per year",
+    "series": [
+      [
+        "Rounded tripling",
+        11
+      ],
+      [
+        "Table 1 contrast",
+        12.64
+      ]
+    ],
+    "note": "Organic stock change at Yatir [F17]. These alternatives describe one experiment. Neither is a regional net removal rate."
+  },
+  "77": {
+    "type": "Budget test",
+    "title": "What fits within a $25,000 study budget?",
+    "unit": "Feasible selections",
+    "series": [
+      [
+        "One package",
+        8
+      ],
+      [
+        "Two packages",
+        11
+      ],
+      [
+        "One, prices +20%",
+        7
+      ],
+      [
+        "Two, prices +20%",
+        5
+      ]
+    ],
+    "note": "All 255 nonempty combinations tested. No set of three fits. Costs are illustrative."
+  },
+  "78": {
+    "type": "Boundary test",
+    "title": "How much of the wait is spent in shade?",
+    "unit": "Share in shade (%)",
+    "series": [
+      [
+        "Inside only",
+        48.75
+      ],
+      [
+        "500 extra minutes",
+        43.33
+      ],
+      [
+        "1,000 extra",
+        39
+      ],
+      [
+        "1,200 extra",
+        37.5
+      ],
+      [
+        "2,000 extra",
+        32.5
+      ]
+    ],
+    "note": "Invented field return. The comparison is 37.5%. Added minutes are entirely in sun."
+  },
+  "79": {
+    "type": "Water budget",
+    "title": "Two meanings of a green one percent",
+    "unit": "Annual water (km³)",
+    "series": [
+      [
+        "Sparse cover",
+        33.75
+      ],
+      [
+        "Woodland",
+        135
+      ]
+    ],
+    "note": "Nine million hectares under two illustrative gross allowances. Neither is a water entitlement."
+  },
   "00": {
     "type": "Editorial judgement",
     "title": "What would we do next?",

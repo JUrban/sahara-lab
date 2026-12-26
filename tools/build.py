@@ -1,17 +1,19 @@
 """Rebuild all tracked publications. Run from any working directory."""
-from pathlib import Path
 import subprocess
 import sys
 import os
 
 from manuscript import Book, ROOT
+import experiments
 import economics
 import reliability
 import roof
 import niger
 import rainpanel
+import replay
 import research_pdf
 import website
+import portable
 
 
 def run():
@@ -25,8 +27,11 @@ def run():
     roof.build()
     niger.build()
     rainpanel.build()
+    replay.build()
+    experiments.build(book)
     research_pdf.build(book)
     website.build(book)
+    portable.portable('explorer.html', portable.DOCS, 'Sahara-Explorer.html')
 
 
 if __name__=="__main__":

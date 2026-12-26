@@ -1,0 +1,613 @@
+station,city,country,review,month,monthly_mean_c,precipitation_mm,source,normal_base
+40190,Beer Sheva City,Israel,,1,12.0,57.0,"Japan Meteorological Agency, ClimatView",1991-2020
+40190,Beer Sheva City,Israel,,2,13.6,44.9,"Japan Meteorological Agency, ClimatView",1991-2020
+40190,Beer Sheva City,Israel,,3,16.2,26.1,"Japan Meteorological Agency, ClimatView",1991-2020
+40190,Beer Sheva City,Israel,,4,19.7,6.3,"Japan Meteorological Agency, ClimatView",1991-2020
+40190,Beer Sheva City,Israel,,5,23.4,4.9,"Japan Meteorological Agency, ClimatView",1991-2020
+40190,Beer Sheva City,Israel,,6,26.0,0.2,"Japan Meteorological Agency, ClimatView",1991-2020
+40190,Beer Sheva City,Israel,,7,27.8,0.0,"Japan Meteorological Agency, ClimatView",1991-2020
+40190,Beer Sheva City,Israel,,8,27.9,0.0,"Japan Meteorological Agency, ClimatView",1991-2020
+40190,Beer Sheva City,Israel,,9,26.3,0.0,"Japan Meteorological Agency, ClimatView",1991-2020
+40190,Beer Sheva City,Israel,,10,23.2,6.0,"Japan Meteorological Agency, ClimatView",1991-2020
+40190,Beer Sheva City,Israel,,11,18.3,15.4,"Japan Meteorological Agency, ClimatView",1991-2020
+40190,Beer Sheva City,Israel,,12,14.0,27.0,"Japan Meteorological Agency, ClimatView",1991-2020
+40199,Eilat,Israel,,1,15.8,3.5,"Japan Meteorological Agency, ClimatView",1991-2020
+40199,Eilat,Israel,,2,17.5,4.2,"Japan Meteorological Agency, ClimatView",1991-2020
+40199,Eilat,Israel,,3,20.9,1.6,"Japan Meteorological Agency, ClimatView",1991-2020
+40199,Eilat,Israel,,4,25.0,1.7,"Japan Meteorological Agency, ClimatView",1991-2020
+40199,Eilat,Israel,,5,29.3,0.9,"Japan Meteorological Agency, ClimatView",1991-2020
+40199,Eilat,Israel,,6,32.6,0.0,"Japan Meteorological Agency, ClimatView",1991-2020
+40199,Eilat,Israel,,7,34.1,0.0,"Japan Meteorological Agency, ClimatView",1991-2020
+40199,Eilat,Israel,,8,34.1,0.0,"Japan Meteorological Agency, ClimatView",1991-2020
+40199,Eilat,Israel,,9,31.6,0.0,"Japan Meteorological Agency, ClimatView",1991-2020
+40199,Eilat,Israel,,10,27.8,3.5,"Japan Meteorological Agency, ClimatView",1991-2020
+40199,Eilat,Israel,,11,22.1,1.8,"Japan Meteorological Agency, ClimatView",1991-2020
+40199,Eilat,Israel,,12,17.3,3.5,"Japan Meteorological Agency, ClimatView",1991-2020
+60101,Tangier aerodrome,Morocco,,1,12.3,92.7,"Japan Meteorological Agency, ClimatView",1991-2020
+60101,Tangier aerodrome,Morocco,,2,12.7,65.3,"Japan Meteorological Agency, ClimatView",1991-2020
+60101,Tangier aerodrome,Morocco,,3,14.4,73.4,"Japan Meteorological Agency, ClimatView",1991-2020
+60101,Tangier aerodrome,Morocco,,4,16.0,58.2,"Japan Meteorological Agency, ClimatView",1991-2020
+60101,Tangier aerodrome,Morocco,,5,18.7,37.5,"Japan Meteorological Agency, ClimatView",1991-2020
+60101,Tangier aerodrome,Morocco,,6,21.9,7.9,"Japan Meteorological Agency, ClimatView",1991-2020
+60101,Tangier aerodrome,Morocco,,7,24.1,1.1,"Japan Meteorological Agency, ClimatView",1991-2020
+60101,Tangier aerodrome,Morocco,,8,24.8,1.2,"Japan Meteorological Agency, ClimatView",1991-2020
+60101,Tangier aerodrome,Morocco,,9,22.8,24.2,"Japan Meteorological Agency, ClimatView",1991-2020
+60101,Tangier aerodrome,Morocco,,10,20.0,83.8,"Japan Meteorological Agency, ClimatView",1991-2020
+60101,Tangier aerodrome,Morocco,,11,15.9,111.2,"Japan Meteorological Agency, ClimatView",1991-2020
+60101,Tangier aerodrome,Morocco,,12,13.6,116.8,"Japan Meteorological Agency, ClimatView",1991-2020
+60135,Rabat–Salé,Morocco,,1,11.9,84.7,"Japan Meteorological Agency, ClimatView",1991-2020
+60135,Rabat–Salé,Morocco,,2,12.8,62.5,"Japan Meteorological Agency, ClimatView",1991-2020
+60135,Rabat–Salé,Morocco,,3,14.6,64.4,"Japan Meteorological Agency, ClimatView",1991-2020
+60135,Rabat–Salé,Morocco,,4,15.9,42.7,"Japan Meteorological Agency, ClimatView",1991-2020
+60135,Rabat–Salé,Morocco,,5,18.5,16.8,"Japan Meteorological Agency, ClimatView",1991-2020
+60135,Rabat–Salé,Morocco,,6,20.8,3.4,"Japan Meteorological Agency, ClimatView",1991-2020
+60135,Rabat–Salé,Morocco,,7,22.5,0.6,"Japan Meteorological Agency, ClimatView",1991-2020
+60135,Rabat–Salé,Morocco,,8,23.0,0.8,"Japan Meteorological Agency, ClimatView",1991-2020
+60135,Rabat–Salé,Morocco,,9,21.5,12.8,"Japan Meteorological Agency, ClimatView",1991-2020
+60135,Rabat–Salé,Morocco,,10,19.2,53.6,"Japan Meteorological Agency, ClimatView",1991-2020
+60135,Rabat–Salé,Morocco,,11,15.4,91.0,"Japan Meteorological Agency, ClimatView",1991-2020
+60135,Rabat–Salé,Morocco,,12,13.3,90.4,"Japan Meteorological Agency, ClimatView",1991-2020
+60155,Casablanca,Morocco,,1,13.0,65.9,"Japan Meteorological Agency, ClimatView",1991-2020
+60155,Casablanca,Morocco,,2,14.0,44.0,"Japan Meteorological Agency, ClimatView",1991-2020
+60155,Casablanca,Morocco,,3,15.6,41.1,"Japan Meteorological Agency, ClimatView",1991-2020
+60155,Casablanca,Morocco,,4,17.1,33.2,"Japan Meteorological Agency, ClimatView",1991-2020
+60155,Casablanca,Morocco,,5,19.3,16.3,"Japan Meteorological Agency, ClimatView",1991-2020
+60155,Casablanca,Morocco,,6,21.4,3.0,"Japan Meteorological Agency, ClimatView",1991-2020
+60155,Casablanca,Morocco,,7,23.0,0.6,"Japan Meteorological Agency, ClimatView",1991-2020
+60155,Casablanca,Morocco,,8,23.5,0.1,"Japan Meteorological Agency, ClimatView",1991-2020
+60155,Casablanca,Morocco,,9,22.4,12.0,"Japan Meteorological Agency, ClimatView",1991-2020
+60155,Casablanca,Morocco,,10,20.3,46.3,"Japan Meteorological Agency, ClimatView",1991-2020
+60155,Casablanca,Morocco,,11,16.7,71.2,"Japan Meteorological Agency, ClimatView",1991-2020
+60155,Casablanca,Morocco,,12,14.5,69.8,"Japan Meteorological Agency, ClimatView",1991-2020
+60195,Midelt,Morocco,,1,6.7,14.3,"Japan Meteorological Agency, ClimatView",1991-2020
+60195,Midelt,Morocco,,2,8.0,13.5,"Japan Meteorological Agency, ClimatView",1991-2020
+60195,Midelt,Morocco,,3,10.7,17.6,"Japan Meteorological Agency, ClimatView",1991-2020
+60195,Midelt,Morocco,,4,13.6,14.0,"Japan Meteorological Agency, ClimatView",1991-2020
+60195,Midelt,Morocco,,5,17.3,27.2,"Japan Meteorological Agency, ClimatView",1991-2020
+60195,Midelt,Morocco,,6,22.1,9.9,"Japan Meteorological Agency, ClimatView",1991-2020
+60195,Midelt,Morocco,,7,26.1,6.9,"Japan Meteorological Agency, ClimatView",1991-2020
+60195,Midelt,Morocco,,8,25.5,17.4,"Japan Meteorological Agency, ClimatView",1991-2020
+60195,Midelt,Morocco,,9,20.6,17.3,"Japan Meteorological Agency, ClimatView",1991-2020
+60195,Midelt,Morocco,,10,16.2,20.4,"Japan Meteorological Agency, ClimatView",1991-2020
+60195,Midelt,Morocco,,11,10.7,14.3,"Japan Meteorological Agency, ClimatView",1991-2020
+60195,Midelt,Morocco,,12,7.7,10.2,"Japan Meteorological Agency, ClimatView",1991-2020
+60230,Marrakech,Morocco,,1,12.1,25.1,"Japan Meteorological Agency, ClimatView",1991-2020
+60230,Marrakech,Morocco,,2,13.9,21.9,"Japan Meteorological Agency, ClimatView",1991-2020
+60230,Marrakech,Morocco,,3,16.7,33.6,"Japan Meteorological Agency, ClimatView",1991-2020
+60230,Marrakech,Morocco,,4,18.7,23.3,"Japan Meteorological Agency, ClimatView",1991-2020
+60230,Marrakech,Morocco,,5,21.6,11.3,"Japan Meteorological Agency, ClimatView",1991-2020
+60230,Marrakech,Morocco,,6,25.3,3.4,"Japan Meteorological Agency, ClimatView",1991-2020
+60230,Marrakech,Morocco,,7,28.7,1.4,"Japan Meteorological Agency, ClimatView",1991-2020
+60230,Marrakech,Morocco,,8,28.8,3.5,"Japan Meteorological Agency, ClimatView",1991-2020
+60230,Marrakech,Morocco,,9,25.1,18.1,"Japan Meteorological Agency, ClimatView",1991-2020
+60230,Marrakech,Morocco,,10,21.8,17.7,"Japan Meteorological Agency, ClimatView",1991-2020
+60230,Marrakech,Morocco,,11,16.6,29.4,"Japan Meteorological Agency, ClimatView",1991-2020
+60230,Marrakech,Morocco,,12,13.3,23.8,"Japan Meteorological Agency, ClimatView",1991-2020
+60265,Ouarzazate,Morocco,,1,9.4,5.8,"Japan Meteorological Agency, ClimatView",1991-2020
+60265,Ouarzazate,Morocco,,2,11.7,12.2,"Japan Meteorological Agency, ClimatView",1991-2020
+60265,Ouarzazate,Morocco,,3,15.6,16.7,"Japan Meteorological Agency, ClimatView",1991-2020
+60265,Ouarzazate,Morocco,,4,19.5,2.7,"Japan Meteorological Agency, ClimatView",1991-2020
+60265,Ouarzazate,Morocco,,5,23.3,4.6,"Japan Meteorological Agency, ClimatView",1991-2020
+60265,Ouarzazate,Morocco,,6,27.9,5.5,"Japan Meteorological Agency, ClimatView",1991-2020
+60265,Ouarzazate,Morocco,,7,31.2,2.7,"Japan Meteorological Agency, ClimatView",1991-2020
+60265,Ouarzazate,Morocco,,8,29.9,11.7,"Japan Meteorological Agency, ClimatView",1991-2020
+60265,Ouarzazate,Morocco,,9,25.8,12.6,"Japan Meteorological Agency, ClimatView",1991-2020
+60265,Ouarzazate,Morocco,,10,20.4,16.1,"Japan Meteorological Agency, ClimatView",1991-2020
+60265,Ouarzazate,Morocco,,11,14.4,9.1,"Japan Meteorological Agency, ClimatView",1991-2020
+60265,Ouarzazate,Morocco,,12,10.1,8.1,"Japan Meteorological Agency, ClimatView",1991-2020
+60318,Tétouan,Morocco,,1,13.4,107.0,"Japan Meteorological Agency, ClimatView",1991-2020
+60318,Tétouan,Morocco,,2,14.0,86.0,"Japan Meteorological Agency, ClimatView",1991-2020
+60318,Tétouan,Morocco,,3,15.3,61.3,"Japan Meteorological Agency, ClimatView",1991-2020
+60318,Tétouan,Morocco,,4,16.7,57.7,"Japan Meteorological Agency, ClimatView",1991-2020
+60318,Tétouan,Morocco,,5,19.4,39.2,"Japan Meteorological Agency, ClimatView",1991-2020
+60318,Tétouan,Morocco,,6,22.7,14.5,"Japan Meteorological Agency, ClimatView",1991-2020
+60318,Tétouan,Morocco,,7,25.2,0.3,"Japan Meteorological Agency, ClimatView",1991-2020
+60318,Tétouan,Morocco,,8,25.8,3.0,"Japan Meteorological Agency, ClimatView",1991-2020
+60318,Tétouan,Morocco,,9,23.5,35.7,"Japan Meteorological Agency, ClimatView",1991-2020
+60318,Tétouan,Morocco,,10,20.2,87.5,"Japan Meteorological Agency, ClimatView",1991-2020
+60318,Tétouan,Morocco,,11,16.6,78.8,"Japan Meteorological Agency, ClimatView",1991-2020
+60318,Tétouan,Morocco,,12,14.3,157.1,"Japan Meteorological Agency, ClimatView",1991-2020
+60390,Dar El Beïda,Algeria,,1,10.8,90.5,"Japan Meteorological Agency, ClimatView",1991-2020
+60390,Dar El Beïda,Algeria,,2,11.3,72.0,"Japan Meteorological Agency, ClimatView",1991-2020
+60390,Dar El Beïda,Algeria,,3,13.5,60.5,"Japan Meteorological Agency, ClimatView",1991-2020
+60390,Dar El Beïda,Algeria,,4,15.5,57.9,"Japan Meteorological Agency, ClimatView",1991-2020
+60390,Dar El Beïda,Algeria,,5,18.8,39.6,"Japan Meteorological Agency, ClimatView",1991-2020
+60390,Dar El Beïda,Algeria,,6,22.7,9.0,"Japan Meteorological Agency, ClimatView",1991-2020
+60390,Dar El Beïda,Algeria,,7,25.7,2.2,"Japan Meteorological Agency, ClimatView",1991-2020
+60390,Dar El Beïda,Algeria,,8,26.5,9.0,"Japan Meteorological Agency, ClimatView",1991-2020
+60390,Dar El Beïda,Algeria,,9,23.5,26.6,"Japan Meteorological Agency, ClimatView",1991-2020
+60390,Dar El Beïda,Algeria,,10,19.9,51.3,"Japan Meteorological Agency, ClimatView",1991-2020
+60390,Dar El Beïda,Algeria,,11,15.2,100.1,"Japan Meteorological Agency, ClimatView",1991-2020
+60390,Dar El Beïda,Algeria,,12,12.0,85.1,"Japan Meteorological Agency, ClimatView",1991-2020
+60525,Biskra,Algeria,,1,11.7,16.3,"Japan Meteorological Agency, ClimatView",1991-2020
+60525,Biskra,Algeria,,2,13.4,8.4,"Japan Meteorological Agency, ClimatView",1991-2020
+60525,Biskra,Algeria,,3,17.3,15.0,"Japan Meteorological Agency, ClimatView",1991-2020
+60525,Biskra,Algeria,,4,21.1,16.6,"Japan Meteorological Agency, ClimatView",1991-2020
+60525,Biskra,Algeria,,5,26.1,9.8,"Japan Meteorological Agency, ClimatView",1991-2020
+60525,Biskra,Algeria,,6,31.4,3.6,"Japan Meteorological Agency, ClimatView",1991-2020
+60525,Biskra,Algeria,,7,34.7,1.2,"Japan Meteorological Agency, ClimatView",1991-2020
+60525,Biskra,Algeria,,8,34.1,2.4,"Japan Meteorological Agency, ClimatView",1991-2020
+60525,Biskra,Algeria,,9,29.0,17.7,"Japan Meteorological Agency, ClimatView",1991-2020
+60525,Biskra,Algeria,,10,23.4,14.6,"Japan Meteorological Agency, ClimatView",1991-2020
+60525,Biskra,Algeria,,11,16.8,14.6,"Japan Meteorological Agency, ClimatView",1991-2020
+60525,Biskra,Algeria,,12,12.6,9.4,"Japan Meteorological Agency, ClimatView",1991-2020
+60555,Touggourt,Algeria,,1,10.6,11.9,"Japan Meteorological Agency, ClimatView",1991-2020
+60555,Touggourt,Algeria,,2,12.7,3.6,"Japan Meteorological Agency, ClimatView",1991-2020
+60555,Touggourt,Algeria,,3,17.0,8.3,"Japan Meteorological Agency, ClimatView",1991-2020
+60555,Touggourt,Algeria,,4,21.4,7.1,"Japan Meteorological Agency, ClimatView",1991-2020
+60555,Touggourt,Algeria,,5,26.5,2.8,"Japan Meteorological Agency, ClimatView",1991-2020
+60555,Touggourt,Algeria,,6,31.3,0.7,"Japan Meteorological Agency, ClimatView",1991-2020
+60555,Touggourt,Algeria,,7,34.4,0.6,"Japan Meteorological Agency, ClimatView",1991-2020
+60555,Touggourt,Algeria,,8,33.8,2.2,"Japan Meteorological Agency, ClimatView",1991-2020
+60555,Touggourt,Algeria,,9,29.0,6.7,"Japan Meteorological Agency, ClimatView",1991-2020
+60555,Touggourt,Algeria,,10,23.2,5.6,"Japan Meteorological Agency, ClimatView",1991-2020
+60555,Touggourt,Algeria,,11,15.9,5.4,"Japan Meteorological Agency, ClimatView",1991-2020
+60555,Touggourt,Algeria,,12,11.5,4.9,"Japan Meteorological Agency, ClimatView",1991-2020
+60566,Ghardaïa,Algeria,,1,11.1,7.5,"Japan Meteorological Agency, ClimatView",1991-2020
+60566,Ghardaïa,Algeria,,2,13.0,3.1,"Japan Meteorological Agency, ClimatView",1991-2020
+60566,Ghardaïa,Algeria,,3,16.9,8.9,"Japan Meteorological Agency, ClimatView",1991-2020
+60566,Ghardaïa,Algeria,,4,21.0,5.8,"Japan Meteorological Agency, ClimatView",1991-2020
+60566,Ghardaïa,Algeria,,5,26.2,2.7,"Japan Meteorological Agency, ClimatView",1991-2020
+60566,Ghardaïa,Algeria,,6,31.2,2.0,"Japan Meteorological Agency, ClimatView",1991-2020
+60566,Ghardaïa,Algeria,,7,35.0,1.0,"Japan Meteorological Agency, ClimatView",1991-2020
+60566,Ghardaïa,Algeria,,8,33.9,3.0,"Japan Meteorological Agency, ClimatView",1991-2020
+60566,Ghardaïa,Algeria,,9,28.9,11.6,"Japan Meteorological Agency, ClimatView",1991-2020
+60566,Ghardaïa,Algeria,,10,23.0,5.8,"Japan Meteorological Agency, ClimatView",1991-2020
+60566,Ghardaïa,Algeria,,11,16.2,6.5,"Japan Meteorological Agency, ClimatView",1991-2020
+60566,Ghardaïa,Algeria,,12,12.0,4.5,"Japan Meteorological Agency, ClimatView",1991-2020
+60571,Béchar,Algeria,,1,9.7,5.1,"Japan Meteorological Agency, ClimatView",1991-2020
+60571,Béchar,Algeria,,2,12.4,9.9,"Japan Meteorological Agency, ClimatView",1991-2020
+60571,Béchar,Algeria,,3,16.6,10.7,"Japan Meteorological Agency, ClimatView",1991-2020
+60571,Béchar,Algeria,,4,20.8,6.1,"Japan Meteorological Agency, ClimatView",1991-2020
+60571,Béchar,Algeria,,5,25.6,5.4,"Japan Meteorological Agency, ClimatView",1991-2020
+60571,Béchar,Algeria,,6,30.9,4.9,"Japan Meteorological Agency, ClimatView",1991-2020
+60571,Béchar,Algeria,,7,34.7,2.1,"Japan Meteorological Agency, ClimatView",1991-2020
+60571,Béchar,Algeria,,8,33.7,3.0,"Japan Meteorological Agency, ClimatView",1991-2020
+60571,Béchar,Algeria,,9,28.4,10.1,"Japan Meteorological Agency, ClimatView",1991-2020
+60571,Béchar,Algeria,,10,22.1,16.7,"Japan Meteorological Agency, ClimatView",1991-2020
+60571,Béchar,Algeria,,11,15.2,18.1,"Japan Meteorological Agency, ClimatView",1991-2020
+60571,Béchar,Algeria,,12,10.7,7.3,"Japan Meteorological Agency, ClimatView",1991-2020
+60611,In Amenas,Algeria,,1,10.6,1.8,"Japan Meteorological Agency, ClimatView",1991-2020
+60611,In Amenas,Algeria,,2,13.2,1.2,"Japan Meteorological Agency, ClimatView",1991-2020
+60611,In Amenas,Algeria,,3,18.1,4.5,"Japan Meteorological Agency, ClimatView",1991-2020
+60611,In Amenas,Algeria,,4,23.7,3.0,"Japan Meteorological Agency, ClimatView",1991-2020
+60611,In Amenas,Algeria,,5,28.7,2.1,"Japan Meteorological Agency, ClimatView",1991-2020
+60611,In Amenas,Algeria,,6,32.4,0.8,"Japan Meteorological Agency, ClimatView",1991-2020
+60611,In Amenas,Algeria,,7,33.2,0.0,"Japan Meteorological Agency, ClimatView",1991-2020
+60611,In Amenas,Algeria,,8,32.8,0.3,"Japan Meteorological Agency, ClimatView",1991-2020
+60611,In Amenas,Algeria,,9,30.5,1.3,"Japan Meteorological Agency, ClimatView",1991-2020
+60611,In Amenas,Algeria,,10,24.5,4.0,"Japan Meteorological Agency, ClimatView",1991-2020
+60611,In Amenas,Algeria,,11,17.2,0.6,"Japan Meteorological Agency, ClimatView",1991-2020
+60611,In Amenas,Algeria,,12,11.9,1.0,"Japan Meteorological Agency, ClimatView",1991-2020
+60620,Adrar,Algeria,,1,12.9,3.1,"Japan Meteorological Agency, ClimatView",1991-2020
+60620,Adrar,Algeria,,2,16.1,1.4,"Japan Meteorological Agency, ClimatView",1991-2020
+60620,Adrar,Algeria,,3,20.7,1.2,"Japan Meteorological Agency, ClimatView",1991-2020
+60620,Adrar,Algeria,,4,25.7,2.7,"Japan Meteorological Agency, ClimatView",1991-2020
+60620,Adrar,Algeria,,5,30.5,0.5,"Japan Meteorological Agency, ClimatView",1991-2020
+60620,Adrar,Algeria,,6,35.2,0.2,"Japan Meteorological Agency, ClimatView",1991-2020
+60620,Adrar,Algeria,,7,38.3,0.0,"Japan Meteorological Agency, ClimatView",1991-2020
+60620,Adrar,Algeria,,8,37.2,0.6,"Japan Meteorological Agency, ClimatView",1991-2020
+60620,Adrar,Algeria,,9,33.4,3.5,"Japan Meteorological Agency, ClimatView",1991-2020
+60620,Adrar,Algeria,,10,26.8,0.5,"Japan Meteorological Agency, ClimatView",1991-2020
+60620,Adrar,Algeria,,11,18.8,0.6,"Japan Meteorological Agency, ClimatView",1991-2020
+60620,Adrar,Algeria,,12,13.9,0.7,"Japan Meteorological Agency, ClimatView",1991-2020
+60630,In Salah,Algeria,,1,14.2,3.0,"Japan Meteorological Agency, ClimatView",1991-2020
+60630,In Salah,Algeria,,2,17.1,0.9,"Japan Meteorological Agency, ClimatView",1991-2020
+60630,In Salah,Algeria,,3,21.7,0.9,"Japan Meteorological Agency, ClimatView",1991-2020
+60630,In Salah,Algeria,,4,26.5,1.1,"Japan Meteorological Agency, ClimatView",1991-2020
+60630,In Salah,Algeria,,5,31.6,0.5,"Japan Meteorological Agency, ClimatView",1991-2020
+60630,In Salah,Algeria,,6,36.2,0.2,"Japan Meteorological Agency, ClimatView",1991-2020
+60630,In Salah,Algeria,,7,38.5,0.1,"Japan Meteorological Agency, ClimatView",1991-2020
+60630,In Salah,Algeria,,8,37.6,0.6,"Japan Meteorological Agency, ClimatView",1991-2020
+60630,In Salah,Algeria,,9,34.4,1.3,"Japan Meteorological Agency, ClimatView",1991-2020
+60630,In Salah,Algeria,,10,28.0,1.1,"Japan Meteorological Agency, ClimatView",1991-2020
+60630,In Salah,Algeria,,11,20.2,1.0,"Japan Meteorological Agency, ClimatView",1991-2020
+60630,In Salah,Algeria,,12,15.5,0.5,"Japan Meteorological Agency, ClimatView",1991-2020
+60656,Tindouf,Algeria,,1,13.4,2.8,"Japan Meteorological Agency, ClimatView",1991-2020
+60656,Tindouf,Algeria,,2,16.0,6.7,"Japan Meteorological Agency, ClimatView",1991-2020
+60656,Tindouf,Algeria,,3,19.8,3.3,"Japan Meteorological Agency, ClimatView",1991-2020
+60656,Tindouf,Algeria,,4,23.0,1.1,"Japan Meteorological Agency, ClimatView",1991-2020
+60656,Tindouf,Algeria,,5,26.1,1.0,"Japan Meteorological Agency, ClimatView",1991-2020
+60656,Tindouf,Algeria,,6,29.8,1.2,"Japan Meteorological Agency, ClimatView",1991-2020
+60656,Tindouf,Algeria,,7,35.2,0.7,"Japan Meteorological Agency, ClimatView",1991-2020
+60656,Tindouf,Algeria,,8,34.7,5.0,"Japan Meteorological Agency, ClimatView",1991-2020
+60656,Tindouf,Algeria,,9,29.9,11.2,"Japan Meteorological Agency, ClimatView",1991-2020
+60656,Tindouf,Algeria,,10,24.6,18.8,"Japan Meteorological Agency, ClimatView",1991-2020
+60656,Tindouf,Algeria,,11,18.6,4.9,"Japan Meteorological Agency, ClimatView",1991-2020
+60656,Tindouf,Algeria,,12,14.3,4.4,"Japan Meteorological Agency, ClimatView",1991-2020
+60670,Djanet,Algeria,,1,11.8,0.6,"Japan Meteorological Agency, ClimatView",1991-2020
+60670,Djanet,Algeria,,2,15.3,1.1,"Japan Meteorological Agency, ClimatView",1991-2020
+60670,Djanet,Algeria,,3,20.1,1.0,"Japan Meteorological Agency, ClimatView",1991-2020
+60670,Djanet,Algeria,,4,25.9,0.4,"Japan Meteorological Agency, ClimatView",1991-2020
+60670,Djanet,Algeria,,5,30.0,1.0,"Japan Meteorological Agency, ClimatView",1991-2020
+60670,Djanet,Algeria,,6,32.2,3.3,"Japan Meteorological Agency, ClimatView",1991-2020
+60670,Djanet,Algeria,,7,32.2,0.7,"Japan Meteorological Agency, ClimatView",1991-2020
+60670,Djanet,Algeria,,8,31.8,0.8,"Japan Meteorological Agency, ClimatView",1991-2020
+60670,Djanet,Algeria,,9,30.0,2.4,"Japan Meteorological Agency, ClimatView",1991-2020
+60670,Djanet,Algeria,,10,25.0,1.7,"Japan Meteorological Agency, ClimatView",1991-2020
+60670,Djanet,Algeria,,11,18.6,0.0,"Japan Meteorological Agency, ClimatView",1991-2020
+60670,Djanet,Algeria,,12,13.7,0.0,"Japan Meteorological Agency, ClimatView",1991-2020
+60680,Tamanrasset,Algeria,,1,12.8,1.1,"Japan Meteorological Agency, ClimatView",1991-2020
+60680,Tamanrasset,Algeria,,2,15.3,0.9,"Japan Meteorological Agency, ClimatView",1991-2020
+60680,Tamanrasset,Algeria,,3,19.2,5.2,"Japan Meteorological Agency, ClimatView",1991-2020
+60680,Tamanrasset,Algeria,,4,23.8,0.1,"Japan Meteorological Agency, ClimatView",1991-2020
+60680,Tamanrasset,Algeria,,5,27.7,1.5,"Japan Meteorological Agency, ClimatView",1991-2020
+60680,Tamanrasset,Algeria,,6,30.0,5.7,"Japan Meteorological Agency, ClimatView",1991-2020
+60680,Tamanrasset,Algeria,,7,30.1,7.5,"Japan Meteorological Agency, ClimatView",1991-2020
+60680,Tamanrasset,Algeria,,8,29.1,18.5,"Japan Meteorological Agency, ClimatView",1991-2020
+60680,Tamanrasset,Algeria,,9,27.9,6.5,"Japan Meteorological Agency, ClimatView",1991-2020
+60680,Tamanrasset,Algeria,,10,23.8,8.2,"Japan Meteorological Agency, ClimatView",1991-2020
+60680,Tamanrasset,Algeria,,11,18.2,0.4,"Japan Meteorological Agency, ClimatView",1991-2020
+60680,Tamanrasset,Algeria,,12,14.4,0.6,"Japan Meteorological Agency, ClimatView",1991-2020
+60715,Tunis–Carthage,Tunisia,,1,12.3,59.0,"Japan Meteorological Agency, ClimatView",1991-2020
+60715,Tunis–Carthage,Tunisia,,2,12.5,56.3,"Japan Meteorological Agency, ClimatView",1991-2020
+60715,Tunis–Carthage,Tunisia,,3,14.6,47.5,"Japan Meteorological Agency, ClimatView",1991-2020
+60715,Tunis–Carthage,Tunisia,,4,17.2,37.5,"Japan Meteorological Agency, ClimatView",1991-2020
+60715,Tunis–Carthage,Tunisia,,5,20.9,23.0,"Japan Meteorological Agency, ClimatView",1991-2020
+60715,Tunis–Carthage,Tunisia,,6,25.0,11.8,"Japan Meteorological Agency, ClimatView",1991-2020
+60715,Tunis–Carthage,Tunisia,,7,28.1,4.1,"Japan Meteorological Agency, ClimatView",1991-2020
+60715,Tunis–Carthage,Tunisia,,8,28.7,13.8,"Japan Meteorological Agency, ClimatView",1991-2020
+60715,Tunis–Carthage,Tunisia,,9,25.7,46.0,"Japan Meteorological Agency, ClimatView",1991-2020
+60715,Tunis–Carthage,Tunisia,,10,22.0,56.6,"Japan Meteorological Agency, ClimatView",1991-2020
+60715,Tunis–Carthage,Tunisia,,11,17.1,53.6,"Japan Meteorological Agency, ClimatView",1991-2020
+60715,Tunis–Carthage,Tunisia,,12,13.5,63.0,"Japan Meteorological Agency, ClimatView",1991-2020
+60735,Kairouan,Tunisia,,1,12.6,25.9,"Japan Meteorological Agency, ClimatView",1991-2020
+60735,Kairouan,Tunisia,,2,13.2,18.5,"Japan Meteorological Agency, ClimatView",1991-2020
+60735,Kairouan,Tunisia,,3,15.7,34.1,"Japan Meteorological Agency, ClimatView",1991-2020
+60735,Kairouan,Tunisia,,4,18.7,28.1,"Japan Meteorological Agency, ClimatView",1991-2020
+60735,Kairouan,Tunisia,,5,22.9,24.0,"Japan Meteorological Agency, ClimatView",1991-2020
+60735,Kairouan,Tunisia,,6,27.3,10.2,"Japan Meteorological Agency, ClimatView",1991-2020
+60735,Kairouan,Tunisia,,7,30.5,4.5,"Japan Meteorological Agency, ClimatView",1991-2020
+60735,Kairouan,Tunisia,,8,30.7,13.6,"Japan Meteorological Agency, ClimatView",1991-2020
+60735,Kairouan,Tunisia,,9,26.8,54.2,"Japan Meteorological Agency, ClimatView",1991-2020
+60735,Kairouan,Tunisia,,10,22.7,38.4,"Japan Meteorological Agency, ClimatView",1991-2020
+60735,Kairouan,Tunisia,,11,17.5,22.2,"Japan Meteorological Agency, ClimatView",1991-2020
+60735,Kairouan,Tunisia,,12,13.8,27.8,"Japan Meteorological Agency, ClimatView",1991-2020
+60745,Gafsa,Tunisia,,1,10.1,16.5,"Japan Meteorological Agency, ClimatView",1991-2020
+60745,Gafsa,Tunisia,,2,11.3,10.5,"Japan Meteorological Agency, ClimatView",1991-2020
+60745,Gafsa,Tunisia,,3,15.0,15.5,"Japan Meteorological Agency, ClimatView",1991-2020
+60745,Gafsa,Tunisia,,4,18.6,18.2,"Japan Meteorological Agency, ClimatView",1991-2020
+60745,Gafsa,Tunisia,,5,23.2,12.6,"Japan Meteorological Agency, ClimatView",1991-2020
+60745,Gafsa,Tunisia,,6,27.8,3.4,"Japan Meteorological Agency, ClimatView",1991-2020
+60745,Gafsa,Tunisia,,7,30.7,2.6,"Japan Meteorological Agency, ClimatView",1991-2020
+60745,Gafsa,Tunisia,,8,30.5,6.0,"Japan Meteorological Agency, ClimatView",1991-2020
+60745,Gafsa,Tunisia,,9,26.5,18.1,"Japan Meteorological Agency, ClimatView",1991-2020
+60745,Gafsa,Tunisia,,10,21.7,18.7,"Japan Meteorological Agency, ClimatView",1991-2020
+60745,Gafsa,Tunisia,,11,15.4,15.6,"Japan Meteorological Agency, ClimatView",1991-2020
+60745,Gafsa,Tunisia,,12,11.1,13.1,"Japan Meteorological Agency, ClimatView",1991-2020
+60765,Gabès,Tunisia,,1,12.2,23.2,"Japan Meteorological Agency, ClimatView",1991-2020
+60765,Gabès,Tunisia,,2,13.2,12.5,"Japan Meteorological Agency, ClimatView",1991-2020
+60765,Gabès,Tunisia,,3,15.9,17.6,"Japan Meteorological Agency, ClimatView",1991-2020
+60765,Gabès,Tunisia,,4,18.6,17.2,"Japan Meteorological Agency, ClimatView",1991-2020
+60765,Gabès,Tunisia,,5,22.0,7.8,"Japan Meteorological Agency, ClimatView",1991-2020
+60765,Gabès,Tunisia,,6,25.4,1.9,"Japan Meteorological Agency, ClimatView",1991-2020
+60765,Gabès,Tunisia,,7,28.1,1.0,"Japan Meteorological Agency, ClimatView",1991-2020
+60765,Gabès,Tunisia,,8,28.9,2.2,"Japan Meteorological Agency, ClimatView",1991-2020
+60765,Gabès,Tunisia,,9,26.8,23.6,"Japan Meteorological Agency, ClimatView",1991-2020
+60765,Gabès,Tunisia,,10,23.2,22.5,"Japan Meteorological Agency, ClimatView",1991-2020
+60765,Gabès,Tunisia,,11,17.7,18.0,"Japan Meteorological Agency, ClimatView",1991-2020
+60765,Gabès,Tunisia,,12,13.4,21.0,"Japan Meteorological Agency, ClimatView",1991-2020
+61017,Bilma,Niger,,1,17.1,0.0,"Japan Meteorological Agency, ClimatView",1991-2020
+61017,Bilma,Niger,,2,20.3,0.0,"Japan Meteorological Agency, ClimatView",1991-2020
+61017,Bilma,Niger,,3,25.4,0.2,"Japan Meteorological Agency, ClimatView",1991-2020
+61017,Bilma,Niger,,4,30.3,1.8,"Japan Meteorological Agency, ClimatView",1991-2020
+61017,Bilma,Niger,,5,33.2,0.8,"Japan Meteorological Agency, ClimatView",1991-2020
+61017,Bilma,Niger,,6,34.6,0.3,"Japan Meteorological Agency, ClimatView",1991-2020
+61017,Bilma,Niger,,7,34.6,1.7,"Japan Meteorological Agency, ClimatView",1991-2020
+61017,Bilma,Niger,,8,34.1,8.7,"Japan Meteorological Agency, ClimatView",1991-2020
+61017,Bilma,Niger,,9,32.5,1.0,"Japan Meteorological Agency, ClimatView",1991-2020
+61017,Bilma,Niger,,10,28.5,0.2,"Japan Meteorological Agency, ClimatView",1991-2020
+61017,Bilma,Niger,,11,22.4,0.0,"Japan Meteorological Agency, ClimatView",1991-2020
+61017,Bilma,Niger,,12,17.8,0.3,"Japan Meteorological Agency, ClimatView",1991-2020
+61024,Agadez,Niger,,1,20.8,0.0,"Japan Meteorological Agency, ClimatView",1991-2020
+61024,Agadez,Niger,,2,24.1,0.0,"Japan Meteorological Agency, ClimatView",1991-2020
+61024,Agadez,Niger,,3,28.5,0.7,"Japan Meteorological Agency, ClimatView",1991-2020
+61024,Agadez,Niger,,4,33.0,0.2,"Japan Meteorological Agency, ClimatView",1991-2020
+61024,Agadez,Niger,,5,35.2,5.4,"Japan Meteorological Agency, ClimatView",1991-2020
+61024,Agadez,Niger,,6,34.9,9.9,"Japan Meteorological Agency, ClimatView",1991-2020
+61024,Agadez,Niger,,7,32.3,55.3,"Japan Meteorological Agency, ClimatView",1991-2020
+61024,Agadez,Niger,,8,30.9,69.9,"Japan Meteorological Agency, ClimatView",1991-2020
+61024,Agadez,Niger,,9,32.5,23.1,"Japan Meteorological Agency, ClimatView",1991-2020
+61024,Agadez,Niger,,10,31.3,0.1,"Japan Meteorological Agency, ClimatView",1991-2020
+61024,Agadez,Niger,,11,26.1,0.0,"Japan Meteorological Agency, ClimatView",1991-2020
+61024,Agadez,Niger,,12,22.0,0.0,"Japan Meteorological Agency, ClimatView",1991-2020
+61052,Niamey airport,Niger,,1,24.6,0.0,"Japan Meteorological Agency, ClimatView",1991-2020
+61052,Niamey airport,Niger,,2,27.8,0.0,"Japan Meteorological Agency, ClimatView",1991-2020
+61052,Niamey airport,Niger,,3,31.8,0.5,"Japan Meteorological Agency, ClimatView",1991-2020
+61052,Niamey airport,Niger,,4,34.7,11.6,"Japan Meteorological Agency, ClimatView",1991-2020
+61052,Niamey airport,Niger,,5,34.5,24.9,"Japan Meteorological Agency, ClimatView",1991-2020
+61052,Niamey airport,Niger,,6,32.2,81.2,"Japan Meteorological Agency, ClimatView",1991-2020
+61052,Niamey airport,Niger,,7,29.5,141.7,"Japan Meteorological Agency, ClimatView",1991-2020
+61052,Niamey airport,Niger,,8,28.1,192.3,"Japan Meteorological Agency, ClimatView",1991-2020
+61052,Niamey airport,Niger,,9,29.6,85.8,"Japan Meteorological Agency, ClimatView",1991-2020
+61052,Niamey airport,Niger,,10,31.3,18.2,"Japan Meteorological Agency, ClimatView",1991-2020
+61052,Niamey airport,Niger,,11,29.0,0.0,"Japan Meteorological Agency, ClimatView",1991-2020
+61052,Niamey airport,Niger,,12,25.6,0.0,"Japan Meteorological Agency, ClimatView",1991-2020
+61080,Maradi,Niger,,1,22.2,0.0,"Japan Meteorological Agency, ClimatView",1991-2020
+61080,Maradi,Niger,,2,25.6,0.0,"Japan Meteorological Agency, ClimatView",1991-2020
+61080,Maradi,Niger,,3,29.8,0.1,"Japan Meteorological Agency, ClimatView",1991-2020
+61080,Maradi,Niger,,4,32.9,3.1,"Japan Meteorological Agency, ClimatView",1991-2020
+61080,Maradi,Niger,,5,33.1,22.0,"Japan Meteorological Agency, ClimatView",1991-2020
+61080,Maradi,Niger,,6,31.3,60.3,"Japan Meteorological Agency, ClimatView",1991-2020
+61080,Maradi,Niger,,7,28.5,145.9,"Japan Meteorological Agency, ClimatView",1991-2020
+61080,Maradi,Niger,,8,26.9,194.6,"Japan Meteorological Agency, ClimatView",1991-2020
+61080,Maradi,Niger,,9,28.1,90.3,"Japan Meteorological Agency, ClimatView",1991-2020
+61080,Maradi,Niger,,10,29.2,6.5,"Japan Meteorological Agency, ClimatView",1991-2020
+61080,Maradi,Niger,,11,26.3,0.2,"Japan Meteorological Agency, ClimatView",1991-2020
+61080,Maradi,Niger,,12,22.8,0.0,"Japan Meteorological Agency, ClimatView",1991-2020
+61090,Zinder,Niger,,1,22.3,0.0,"Japan Meteorological Agency, ClimatView",1991-2020
+61090,Zinder,Niger,,2,25.4,0.3,"Japan Meteorological Agency, ClimatView",1991-2020
+61090,Zinder,Niger,,3,29.9,0.0,"Japan Meteorological Agency, ClimatView",1991-2020
+61090,Zinder,Niger,,4,33.3,1.1,"Japan Meteorological Agency, ClimatView",1991-2020
+61090,Zinder,Niger,,5,34.0,16.8,"Japan Meteorological Agency, ClimatView",1991-2020
+61090,Zinder,Niger,,6,32.3,44.2,"Japan Meteorological Agency, ClimatView",1991-2020
+61090,Zinder,Niger,,7,29.2,123.5,"Japan Meteorological Agency, ClimatView",1991-2020
+61090,Zinder,Niger,,8,27.7,165.8,"Japan Meteorological Agency, ClimatView",1991-2020
+61090,Zinder,Niger,,9,29.2,64.5,"Japan Meteorological Agency, ClimatView",1991-2020
+61090,Zinder,Niger,,10,30.4,8.5,"Japan Meteorological Agency, ClimatView",1991-2020
+61090,Zinder,Niger,,11,27.3,0.0,"Japan Meteorological Agency, ClimatView",1991-2020
+61090,Zinder,Niger,,12,23.1,0.2,"Japan Meteorological Agency, ClimatView",1991-2020
+61223,Timbuktu,Mali,,1,21.7,0.5,"Japan Meteorological Agency, ClimatView",1991-2020
+61223,Timbuktu,Mali,,2,24.2,0.2,"Japan Meteorological Agency, ClimatView",1991-2020
+61223,Timbuktu,Mali,,3,28.7,0.0,"Japan Meteorological Agency, ClimatView",1991-2020
+61223,Timbuktu,Mali,,4,32.6,1.0,"Japan Meteorological Agency, ClimatView",1991-2020
+61223,Timbuktu,Mali,,5,34.8,3.2,"Japan Meteorological Agency, ClimatView",1991-2020
+61223,Timbuktu,Mali,,6,35.2,13.3,"Japan Meteorological Agency, ClimatView",1991-2020
+61223,Timbuktu,Mali,,7,32.7,47.7,"Japan Meteorological Agency, ClimatView",1991-2020
+61223,Timbuktu,Mali,,8,31.2,74.1,"Japan Meteorological Agency, ClimatView",1991-2020
+61223,Timbuktu,Mali,,9,31.9,37.5,"Japan Meteorological Agency, ClimatView",1991-2020
+61223,Timbuktu,Mali,,10,31.3,8.9,"Japan Meteorological Agency, ClimatView",1991-2020
+61223,Timbuktu,Mali,,11,26.8,0.1,"Japan Meteorological Agency, ClimatView",1991-2020
+61223,Timbuktu,Mali,,12,22.7,0.1,"Japan Meteorological Agency, ClimatView",1991-2020
+61291,Bamako / Sénou,Mali,,1,25.0,0.4,"Japan Meteorological Agency, ClimatView",1991-2020
+61291,Bamako / Sénou,Mali,,2,28.1,0.0,"Japan Meteorological Agency, ClimatView",1991-2020
+61291,Bamako / Sénou,Mali,,3,30.9,5.4,"Japan Meteorological Agency, ClimatView",1991-2020
+61291,Bamako / Sénou,Mali,,4,32.4,14.8,"Japan Meteorological Agency, ClimatView",1991-2020
+61291,Bamako / Sénou,Mali,,5,31.4,72.3,"Japan Meteorological Agency, ClimatView",1991-2020
+61291,Bamako / Sénou,Mali,,6,28.8,116.5,"Japan Meteorological Agency, ClimatView",1991-2020
+61291,Bamako / Sénou,Mali,,7,26.4,239.3,"Japan Meteorological Agency, ClimatView",1991-2020
+61291,Bamako / Sénou,Mali,,8,25.6,270.3,"Japan Meteorological Agency, ClimatView",1991-2020
+61291,Bamako / Sénou,Mali,,9,26.1,176.1,"Japan Meteorological Agency, ClimatView",1991-2020
+61291,Bamako / Sénou,Mali,,10,27.2,54.3,"Japan Meteorological Agency, ClimatView",1991-2020
+61291,Bamako / Sénou,Mali,,11,26.8,1.9,"Japan Meteorological Agency, ClimatView",1991-2020
+61291,Bamako / Sénou,Mali,,12,25.2,0.0,"Japan Meteorological Agency, ClimatView",1991-2020
+61404,Zouérate,Mauritania,,1,17.6,3.4,"Japan Meteorological Agency, ClimatView",1991-2020
+61404,Zouérate,Mauritania,,2,19.5,0.9,"Japan Meteorological Agency, ClimatView",1991-2020
+61404,Zouérate,Mauritania,,3,22.9,0.8,"Japan Meteorological Agency, ClimatView",1991-2020
+61404,Zouérate,Mauritania,,4,25.2,0.3,"Japan Meteorological Agency, ClimatView",1991-2020
+61404,Zouérate,Mauritania,,5,27.8,0.3,"Japan Meteorological Agency, ClimatView",1991-2020
+61404,Zouérate,Mauritania,,6,30.7,7.6,"Japan Meteorological Agency, ClimatView",1991-2020
+61404,Zouérate,Mauritania,,7,34.1,0.4,"Japan Meteorological Agency, ClimatView",1991-2020
+61404,Zouérate,Mauritania,,8,33.9,5.9,"Japan Meteorological Agency, ClimatView",1991-2020
+61404,Zouérate,Mauritania,,9,31.7,17.7,"Japan Meteorological Agency, ClimatView",1991-2020
+61404,Zouérate,Mauritania,,10,27.8,11.8,"Japan Meteorological Agency, ClimatView",1991-2020
+61404,Zouérate,Mauritania,,11,23.0,1.4,"Japan Meteorological Agency, ClimatView",1991-2020
+61404,Zouérate,Mauritania,,12,19.2,1.6,"Japan Meteorological Agency, ClimatView",1991-2020
+61415,Nouadhibou,Mauritania,,1,19.2,5.1,"Japan Meteorological Agency, ClimatView",1991-2020
+61415,Nouadhibou,Mauritania,,2,19.8,1.5,"Japan Meteorological Agency, ClimatView",1991-2020
+61415,Nouadhibou,Mauritania,,3,20.1,2.2,"Japan Meteorological Agency, ClimatView",1991-2020
+61415,Nouadhibou,Mauritania,,4,20.4,0.8,"Japan Meteorological Agency, ClimatView",1991-2020
+61415,Nouadhibou,Mauritania,,5,21.0,0.4,"Japan Meteorological Agency, ClimatView",1991-2020
+61415,Nouadhibou,Mauritania,,6,22.3,0.1,"Japan Meteorological Agency, ClimatView",1991-2020
+61415,Nouadhibou,Mauritania,,7,22.8,0.0,"Japan Meteorological Agency, ClimatView",1991-2020
+61415,Nouadhibou,Mauritania,,8,24.0,2.6,"Japan Meteorological Agency, ClimatView",1991-2020
+61415,Nouadhibou,Mauritania,,9,25.0,4.6,"Japan Meteorological Agency, ClimatView",1991-2020
+61415,Nouadhibou,Mauritania,,10,23.9,4.9,"Japan Meteorological Agency, ClimatView",1991-2020
+61415,Nouadhibou,Mauritania,,11,21.9,0.6,"Japan Meteorological Agency, ClimatView",1991-2020
+61415,Nouadhibou,Mauritania,,12,20.3,0.8,"Japan Meteorological Agency, ClimatView",1991-2020
+61442,Nouakchott,Mauritania,,1,21.6,1.0,"Japan Meteorological Agency, ClimatView",1991-2020
+61442,Nouakchott,Mauritania,,2,23.3,0.1,"Japan Meteorological Agency, ClimatView",1991-2020
+61442,Nouakchott,Mauritania,,3,24.4,0.7,"Japan Meteorological Agency, ClimatView",1991-2020
+61442,Nouakchott,Mauritania,,4,24.6,0.0,"Japan Meteorological Agency, ClimatView",1991-2020
+61442,Nouakchott,Mauritania,,5,25.7,0.0,"Japan Meteorological Agency, ClimatView",1991-2020
+61442,Nouakchott,Mauritania,,6,26.9,3.6,"Japan Meteorological Agency, ClimatView",1991-2020
+61442,Nouakchott,Mauritania,,7,27.4,10.2,"Japan Meteorological Agency, ClimatView",1991-2020
+61442,Nouakchott,Mauritania,,8,28.7,46.4,"Japan Meteorological Agency, ClimatView",1991-2020
+61442,Nouakchott,Mauritania,,9,29.6,51.3,"Japan Meteorological Agency, ClimatView",1991-2020
+61442,Nouakchott,Mauritania,,10,29.2,7.9,"Japan Meteorological Agency, ClimatView",1991-2020
+61442,Nouakchott,Mauritania,,11,25.9,1.7,"Japan Meteorological Agency, ClimatView",1991-2020
+61442,Nouakchott,Mauritania,,12,22.9,8.8,"Japan Meteorological Agency, ClimatView",1991-2020
+61497,Néma,Mauritania,,1,23.7,0.2,"Japan Meteorological Agency, ClimatView",1991-2020
+61497,Néma,Mauritania,,2,26.4,0.4,"Japan Meteorological Agency, ClimatView",1991-2020
+61497,Néma,Mauritania,,3,30.8,0.7,"Japan Meteorological Agency, ClimatView",1991-2020
+61497,Néma,Mauritania,,4,34.7,2.4,"Japan Meteorological Agency, ClimatView",1991-2020
+61497,Néma,Mauritania,,5,36.7,1.5,"Japan Meteorological Agency, ClimatView",1991-2020
+61497,Néma,Mauritania,,6,35.9,19.2,"Japan Meteorological Agency, ClimatView",1991-2020
+61497,Néma,Mauritania,,7,33.3,59.1,"Japan Meteorological Agency, ClimatView",1991-2020
+61497,Néma,Mauritania,,8,30.8,86.1,"Japan Meteorological Agency, ClimatView",1991-2020
+61497,Néma,Mauritania,,9,32.1,60.0,"Japan Meteorological Agency, ClimatView",1991-2020
+61497,Néma,Mauritania,,10,33.1,15.5,"Japan Meteorological Agency, ClimatView",1991-2020
+61497,Néma,Mauritania,,11,29.5,0.0,"Japan Meteorological Agency, ClimatView",1991-2020
+61497,Néma,Mauritania,,12,25.3,0.6,"Japan Meteorological Agency, ClimatView",1991-2020
+61630,Matam,Senegal,,1,25.0,0.2,"Japan Meteorological Agency, ClimatView",1991-2020
+61630,Matam,Senegal,,2,27.7,1.3,"Japan Meteorological Agency, ClimatView",1991-2020
+61630,Matam,Senegal,,3,30.8,0.1,"Japan Meteorological Agency, ClimatView",1991-2020
+61630,Matam,Senegal,,4,33.9,0.0,"Japan Meteorological Agency, ClimatView",1991-2020
+61630,Matam,Senegal,,5,35.8,1.8,"Japan Meteorological Agency, ClimatView",1991-2020
+61630,Matam,Senegal,,6,34.8,28.3,"Japan Meteorological Agency, ClimatView",1991-2020
+61630,Matam,Senegal,,7,31.9,90.0,"Japan Meteorological Agency, ClimatView",1991-2020
+61630,Matam,Senegal,,8,30.3,141.8,"Japan Meteorological Agency, ClimatView",1991-2020
+61630,Matam,Senegal,,9,30.2,101.8,"Japan Meteorological Agency, ClimatView",1991-2020
+61630,Matam,Senegal,,10,31.9,17.6,"Japan Meteorological Agency, ClimatView",1991-2020
+61630,Matam,Senegal,,11,29.4,0.4,"Japan Meteorological Agency, ClimatView",1991-2020
+61630,Matam,Senegal,,12,26.1,0.3,"Japan Meteorological Agency, ClimatView",1991-2020
+61641,Dakar / Yoff,Senegal,,1,21.5,0.0,"Japan Meteorological Agency, ClimatView",1991-2020
+61641,Dakar / Yoff,Senegal,,2,20.9,0.7,"Japan Meteorological Agency, ClimatView",1991-2020
+61641,Dakar / Yoff,Senegal,,3,21.2,0.1,"Japan Meteorological Agency, ClimatView",1991-2020
+61641,Dakar / Yoff,Senegal,,4,21.6,0.0,"Japan Meteorological Agency, ClimatView",1991-2020
+61641,Dakar / Yoff,Senegal,,5,23.1,0.3,"Japan Meteorological Agency, ClimatView",1991-2020
+61641,Dakar / Yoff,Senegal,,6,25.8,8.7,"Japan Meteorological Agency, ClimatView",1991-2020
+61641,Dakar / Yoff,Senegal,,7,27.4,55.3,"Japan Meteorological Agency, ClimatView",1991-2020
+61641,Dakar / Yoff,Senegal,,8,27.8,166.9,"Japan Meteorological Agency, ClimatView",1991-2020
+61641,Dakar / Yoff,Senegal,,9,27.9,140.4,"Japan Meteorological Agency, ClimatView",1991-2020
+61641,Dakar / Yoff,Senegal,,10,28.1,27.1,"Japan Meteorological Agency, ClimatView",1991-2020
+61641,Dakar / Yoff,Senegal,,11,26.4,0.8,"Japan Meteorological Agency, ClimatView",1991-2020
+61641,Dakar / Yoff,Senegal,,12,23.8,1.0,"Japan Meteorological Agency, ClimatView",1991-2020
+62019,Sirte,Libya,,1,14.4,35.2,"Japan Meteorological Agency, ClimatView",1991-2020
+62019,Sirte,Libya,,2,15.0,28.3,"Japan Meteorological Agency, ClimatView",1991-2020
+62019,Sirte,Libya,,3,17.4,11.4,"Japan Meteorological Agency, ClimatView",1991-2020
+62019,Sirte,Libya,,4,19.5,3.1,"Japan Meteorological Agency, ClimatView",1991-2020
+62019,Sirte,Libya,,5,22.1,4.9,"Japan Meteorological Agency, ClimatView",1991-2020
+62019,Sirte,Libya,,6,24.9,1.1,"Japan Meteorological Agency, ClimatView",1991-2020
+62019,Sirte,Libya,,7,27.0,0.0,"Japan Meteorological Agency, ClimatView",1991-2020
+62019,Sirte,Libya,,8,27.6,0.5,"Japan Meteorological Agency, ClimatView",1991-2020
+62019,Sirte,Libya,,9,27.1,7.5,"Japan Meteorological Agency, ClimatView",1991-2020
+62019,Sirte,Libya,,10,24.8,19.0,"Japan Meteorological Agency, ClimatView",1991-2020
+62019,Sirte,Libya,,11,20.2,19.2,"Japan Meteorological Agency, ClimatView",1991-2020
+62019,Sirte,Libya,,12,15.9,48.2,"Japan Meteorological Agency, ClimatView",1991-2020
+62271,Kufra,Libya,,1,13.9,0.0,"Japan Meteorological Agency, ClimatView",1991-2020
+62271,Kufra,Libya,,2,16.2,0.0,"Japan Meteorological Agency, ClimatView",1991-2020
+62271,Kufra,Libya,,3,20.5,0.4,"Japan Meteorological Agency, ClimatView",1991-2020
+62271,Kufra,Libya,,4,26.1,0.3,"Japan Meteorological Agency, ClimatView",1991-2020
+62271,Kufra,Libya,,5,30.0,0.0,"Japan Meteorological Agency, ClimatView",1991-2020
+62271,Kufra,Libya,,6,32.4,0.0,"Japan Meteorological Agency, ClimatView",1991-2020
+62271,Kufra,Libya,,7,32.7,0.4,"Japan Meteorological Agency, ClimatView",1991-2020
+62271,Kufra,Libya,,8,32.9,0.0,"Japan Meteorological Agency, ClimatView",1991-2020
+62271,Kufra,Libya,,9,30.7,0.0,"Japan Meteorological Agency, ClimatView",1991-2020
+62271,Kufra,Libya,,10,26.2,0.1,"Japan Meteorological Agency, ClimatView",1991-2020
+62271,Kufra,Libya,,11,20.0,0.5,"Japan Meteorological Agency, ClimatView",1991-2020
+62271,Kufra,Libya,,12,15.1,0.1,"Japan Meteorological Agency, ClimatView",1991-2020
+62306,Mersa Matruh,Egypt,,1,13.6,36.7,"Japan Meteorological Agency, ClimatView",1991-2020
+62306,Mersa Matruh,Egypt,,2,14.0,18.5,"Japan Meteorological Agency, ClimatView",1991-2020
+62306,Mersa Matruh,Egypt,,3,15.8,10.4,"Japan Meteorological Agency, ClimatView",1991-2020
+62306,Mersa Matruh,Egypt,,4,18.0,3.3,"Japan Meteorological Agency, ClimatView",1991-2020
+62306,Mersa Matruh,Egypt,,5,20.8,1.4,"Japan Meteorological Agency, ClimatView",1991-2020
+62306,Mersa Matruh,Egypt,,6,24.0,0.0,"Japan Meteorological Agency, ClimatView",1991-2020
+62306,Mersa Matruh,Egypt,,7,26.0,0.0,"Japan Meteorological Agency, ClimatView",1991-2020
+62306,Mersa Matruh,Egypt,,8,26.7,0.0,"Japan Meteorological Agency, ClimatView",1991-2020
+62306,Mersa Matruh,Egypt,,9,25.6,0.6,"Japan Meteorological Agency, ClimatView",1991-2020
+62306,Mersa Matruh,Egypt,,10,23.0,10.2,"Japan Meteorological Agency, ClimatView",1991-2020
+62306,Mersa Matruh,Egypt,,11,18.9,22.9,"Japan Meteorological Agency, ClimatView",1991-2020
+62306,Mersa Matruh,Egypt,,12,15.2,29.6,"Japan Meteorological Agency, ClimatView",1991-2020
+62378,Helwan,Egypt,,1,13.9,6.0,"Japan Meteorological Agency, ClimatView",1991-2020
+62378,Helwan,Egypt,,2,15.2,3.2,"Japan Meteorological Agency, ClimatView",1991-2020
+62378,Helwan,Egypt,,3,17.9,8.9,"Japan Meteorological Agency, ClimatView",1991-2020
+62378,Helwan,Egypt,,4,21.8,0.9,"Japan Meteorological Agency, ClimatView",1991-2020
+62378,Helwan,Egypt,,5,25.3,0.0,"Japan Meteorological Agency, ClimatView",1991-2020
+62378,Helwan,Egypt,,6,27.9,0.0,"Japan Meteorological Agency, ClimatView",1991-2020
+62378,Helwan,Egypt,,7,29.2,0.0,"Japan Meteorological Agency, ClimatView",1991-2020
+62378,Helwan,Egypt,,8,29.0,0.0,"Japan Meteorological Agency, ClimatView",1991-2020
+62378,Helwan,Egypt,,9,27.5,0.2,"Japan Meteorological Agency, ClimatView",1991-2020
+62378,Helwan,Egypt,,10,24.6,1.2,"Japan Meteorological Agency, ClimatView",1991-2020
+62378,Helwan,Egypt,,11,20.0,1.2,"Japan Meteorological Agency, ClimatView",1991-2020
+62378,Helwan,Egypt,,12,15.7,8.1,"Japan Meteorological Agency, ClimatView",1991-2020
+62414,Aswan,Egypt,,1,16.3,0.2,"Japan Meteorological Agency, ClimatView",1991-2020
+62414,Aswan,Egypt,,2,18.6,0.0,"Japan Meteorological Agency, ClimatView",1991-2020
+62414,Aswan,Egypt,,3,22.9,1.6,"Japan Meteorological Agency, ClimatView",1991-2020
+62414,Aswan,Egypt,,4,27.8,0.3,"Japan Meteorological Agency, ClimatView",1991-2020
+62414,Aswan,Egypt,,5,32.3,0.3,"Japan Meteorological Agency, ClimatView",1991-2020
+62414,Aswan,Egypt,,6,34.4,0.0,"Japan Meteorological Agency, ClimatView",1991-2020
+62414,Aswan,Egypt,,7,35.1,0.0,"Japan Meteorological Agency, ClimatView",1991-2020
+62414,Aswan,Egypt,,8,35.1,0.0,"Japan Meteorological Agency, ClimatView",1991-2020
+62414,Aswan,Egypt,,9,32.8,0.3,"Japan Meteorological Agency, ClimatView",1991-2020
+62414,Aswan,Egypt,,10,29.3,0.7,"Japan Meteorological Agency, ClimatView",1991-2020
+62414,Aswan,Egypt,,11,22.7,0.1,"Japan Meteorological Agency, ClimatView",1991-2020
+62414,Aswan,Egypt,,12,17.7,0.1,"Japan Meteorological Agency, ClimatView",1991-2020
+62417,Siwa,Egypt,,1,13.0,0.2,"Japan Meteorological Agency, ClimatView",1991-2020
+62417,Siwa,Egypt,,2,14.5,2.4,"Japan Meteorological Agency, ClimatView",1991-2020
+62417,Siwa,Egypt,,3,18.7,0.5,"Japan Meteorological Agency, ClimatView",1991-2020
+62417,Siwa,Egypt,,4,22.4,0.2,"Japan Meteorological Agency, ClimatView",1991-2020
+62417,Siwa,Egypt,,5,26.8,0.2,"Japan Meteorological Agency, ClimatView",1991-2020
+62417,Siwa,Egypt,,6,30.0,0.0,"Japan Meteorological Agency, ClimatView",1991-2020
+62417,Siwa,Egypt,,7,31.3,0.0,"Japan Meteorological Agency, ClimatView",1991-2020
+62417,Siwa,Egypt,,8,31.2,0.0,"Japan Meteorological Agency, ClimatView",1991-2020
+62417,Siwa,Egypt,,9,29.0,0.0,"Japan Meteorological Agency, ClimatView",1991-2020
+62417,Siwa,Egypt,,10,24.0,0.0,"Japan Meteorological Agency, ClimatView",1991-2020
+62417,Siwa,Egypt,,11,18.3,0.3,"Japan Meteorological Agency, ClimatView",1991-2020
+62417,Siwa,Egypt,,12,14.2,0.2,"Japan Meteorological Agency, ClimatView",1991-2020
+62435,Kharga Agrimet,Egypt,,1,14.7,0.0,"Japan Meteorological Agency, ClimatView",1991-2020
+62435,Kharga Agrimet,Egypt,,2,16.7,0.0,"Japan Meteorological Agency, ClimatView",1991-2020
+62435,Kharga Agrimet,Egypt,,3,20.9,0.1,"Japan Meteorological Agency, ClimatView",1991-2020
+62435,Kharga Agrimet,Egypt,,4,25.8,0.1,"Japan Meteorological Agency, ClimatView",1991-2020
+62435,Kharga Agrimet,Egypt,,5,30.1,0.2,"Japan Meteorological Agency, ClimatView",1991-2020
+62435,Kharga Agrimet,Egypt,,6,32.8,0.0,"Japan Meteorological Agency, ClimatView",1991-2020
+62435,Kharga Agrimet,Egypt,,7,33.6,0.0,"Japan Meteorological Agency, ClimatView",1991-2020
+62435,Kharga Agrimet,Egypt,,8,33.5,0.0,"Japan Meteorological Agency, ClimatView",1991-2020
+62435,Kharga Agrimet,Egypt,,9,31.2,0.0,"Japan Meteorological Agency, ClimatView",1991-2020
+62435,Kharga Agrimet,Egypt,,10,27.4,0.0,"Japan Meteorological Agency, ClimatView",1991-2020
+62435,Kharga Agrimet,Egypt,,11,21.1,0.2,"Japan Meteorological Agency, ClimatView",1991-2020
+62435,Kharga Agrimet,Egypt,,12,16.0,0.0,"Japan Meteorological Agency, ClimatView",1991-2020
+62641,Port Sudan,Sudan,,1,23.4,0.9,"Japan Meteorological Agency, ClimatView",1991-2020
+62641,Port Sudan,Sudan,,2,23.7,0.2,"Japan Meteorological Agency, ClimatView",1991-2020
+62641,Port Sudan,Sudan,,3,24.9,0.4,"Japan Meteorological Agency, ClimatView",1991-2020
+62641,Port Sudan,Sudan,,4,27.5,1.9,"Japan Meteorological Agency, ClimatView",1991-2020
+62641,Port Sudan,Sudan,,5,30.8,1.4,"Japan Meteorological Agency, ClimatView",1991-2020
+62641,Port Sudan,Sudan,,6,33.8,0.3,"Japan Meteorological Agency, ClimatView",1991-2020
+62641,Port Sudan,Sudan,,7,35.9,3.6,"Japan Meteorological Agency, ClimatView",1991-2020
+62641,Port Sudan,Sudan,,8,36.6,2.6,"Japan Meteorological Agency, ClimatView",1991-2020
+62641,Port Sudan,Sudan,,9,33.2,0.0,"Japan Meteorological Agency, ClimatView",1991-2020
+62641,Port Sudan,Sudan,,10,30.3,15.3,"Japan Meteorological Agency, ClimatView",1991-2020
+62641,Port Sudan,Sudan,,11,27.7,23.9,"Japan Meteorological Agency, ClimatView",1991-2020
+62641,Port Sudan,Sudan,,12,25.4,11.0,"Japan Meteorological Agency, ClimatView",1991-2020
+62650,Dongola,Sudan,,1,18.3,0.0,"Japan Meteorological Agency, ClimatView",1991-2020
+62650,Dongola,Sudan,,2,21.1,0.0,"Japan Meteorological Agency, ClimatView",1991-2020
+62650,Dongola,Sudan,,3,25.2,0.0,"Japan Meteorological Agency, ClimatView",1991-2020
+62650,Dongola,Sudan,,4,30.0,0.0,"Japan Meteorological Agency, ClimatView",1991-2020
+62650,Dongola,Sudan,,5,33.7,0.3,"Japan Meteorological Agency, ClimatView",1991-2020
+62650,Dongola,Sudan,,6,35.3,0.1,"Japan Meteorological Agency, ClimatView",1991-2020
+62650,Dongola,Sudan,,7,35.7,2.5,"Japan Meteorological Agency, ClimatView",1991-2020
+62650,Dongola,Sudan,,8,36.1,6.4,"Japan Meteorological Agency, ClimatView",1991-2020
+62650,Dongola,Sudan,,9,34.8,1.0,"Japan Meteorological Agency, ClimatView",1991-2020
+62650,Dongola,Sudan,,10,31.5,0.3,"Japan Meteorological Agency, ClimatView",1991-2020
+62650,Dongola,Sudan,,11,24.7,0.0,"Japan Meteorological Agency, ClimatView",1991-2020
+62650,Dongola,Sudan,,12,19.8,0.0,"Japan Meteorological Agency, ClimatView",1991-2020
+62680,Atbara,Sudan,"Verify May before use. See chapter 49, sources E48 and E55–57.",1,22.7,0.0,"Japan Meteorological Agency, ClimatView",1991-2020
+62680,Atbara,Sudan,"Verify May before use. See chapter 49, sources E48 and E55–57.",2,24.7,0.0,"Japan Meteorological Agency, ClimatView",1991-2020
+62680,Atbara,Sudan,"Verify May before use. See chapter 49, sources E48 and E55–57.",3,27.8,0.0,"Japan Meteorological Agency, ClimatView",1991-2020
+62680,Atbara,Sudan,"Verify May before use. See chapter 49, sources E48 and E55–57.",4,31.8,0.3,"Japan Meteorological Agency, ClimatView",1991-2020
+62680,Atbara,Sudan,"Verify May before use. See chapter 49, sources E48 and E55–57.",5,35.0,111.3,"Japan Meteorological Agency, ClimatView",1991-2020
+62680,Atbara,Sudan,"Verify May before use. See chapter 49, sources E48 and E55–57.",6,36.2,0.5,"Japan Meteorological Agency, ClimatView",1991-2020
+62680,Atbara,Sudan,"Verify May before use. See chapter 49, sources E48 and E55–57.",7,35.0,8.3,"Japan Meteorological Agency, ClimatView",1991-2020
+62680,Atbara,Sudan,"Verify May before use. See chapter 49, sources E48 and E55–57.",8,34.2,33.2,"Japan Meteorological Agency, ClimatView",1991-2020
+62680,Atbara,Sudan,"Verify May before use. See chapter 49, sources E48 and E55–57.",9,35.0,6.2,"Japan Meteorological Agency, ClimatView",1991-2020
+62680,Atbara,Sudan,"Verify May before use. See chapter 49, sources E48 and E55–57.",10,33.0,10.8,"Japan Meteorological Agency, ClimatView",1991-2020
+62680,Atbara,Sudan,"Verify May before use. See chapter 49, sources E48 and E55–57.",11,28.4,0.0,"Japan Meteorological Agency, ClimatView",1991-2020
+62680,Atbara,Sudan,"Verify May before use. See chapter 49, sources E48 and E55–57.",12,24.5,0.0,"Japan Meteorological Agency, ClimatView",1991-2020
+62721,Khartoum,Sudan,,1,23.4,0.0,"Japan Meteorological Agency, ClimatView",1991-2020
+62721,Khartoum,Sudan,,2,26.3,0.0,"Japan Meteorological Agency, ClimatView",1991-2020
+62721,Khartoum,Sudan,,3,29.2,0.0,"Japan Meteorological Agency, ClimatView",1991-2020
+62721,Khartoum,Sudan,,4,33.1,0.0,"Japan Meteorological Agency, ClimatView",1991-2020
+62721,Khartoum,Sudan,,5,35.4,3.4,"Japan Meteorological Agency, ClimatView",1991-2020
+62721,Khartoum,Sudan,,6,35.1,2.8,"Japan Meteorological Agency, ClimatView",1991-2020
+62721,Khartoum,Sudan,,7,32.8,23.8,"Japan Meteorological Agency, ClimatView",1991-2020
+62721,Khartoum,Sudan,,8,31.2,62.7,"Japan Meteorological Agency, ClimatView",1991-2020
+62721,Khartoum,Sudan,,9,32.8,48.6,"Japan Meteorological Agency, ClimatView",1991-2020
+62721,Khartoum,Sudan,,10,33.0,9.9,"Japan Meteorological Agency, ClimatView",1991-2020
+62721,Khartoum,Sudan,,11,28.8,0.0,"Japan Meteorological Agency, ClimatView",1991-2020
+62721,Khartoum,Sudan,,12,25.1,0.0,"Japan Meteorological Agency, ClimatView",1991-2020
+64700,N’Djamena,Chad,,1,23.6,0.0,"Japan Meteorological Agency, ClimatView",1991-2020
+64700,N’Djamena,Chad,,2,26.9,0.0,"Japan Meteorological Agency, ClimatView",1991-2020
+64700,N’Djamena,Chad,,3,31.0,0.3,"Japan Meteorological Agency, ClimatView",1991-2020
+64700,N’Djamena,Chad,,4,34.0,2.5,"Japan Meteorological Agency, ClimatView",1991-2020
+64700,N’Djamena,Chad,,5,33.6,30.1,"Japan Meteorological Agency, ClimatView",1991-2020
+64700,N’Djamena,Chad,,6,31.2,55.6,"Japan Meteorological Agency, ClimatView",1991-2020
+64700,N’Djamena,Chad,,7,28.2,178.2,"Japan Meteorological Agency, ClimatView",1991-2020
+64700,N’Djamena,Chad,,8,26.7,196.0,"Japan Meteorological Agency, ClimatView",1991-2020
+64700,N’Djamena,Chad,,9,27.9,89.0,"Japan Meteorological Agency, ClimatView",1991-2020
+64700,N’Djamena,Chad,,10,29.4,21.9,"Japan Meteorological Agency, ClimatView",1991-2020
+64700,N’Djamena,Chad,,11,27.5,0.0,"Japan Meteorological Agency, ClimatView",1991-2020
+64700,N’Djamena,Chad,,12,24.1,0.0,"Japan Meteorological Agency, ClimatView",1991-2020
+65503,Ouagadougou,Burkina Faso,,1,25.0,0.1,"Japan Meteorological Agency, ClimatView",1991-2020
+65503,Ouagadougou,Burkina Faso,,2,28.1,0.6,"Japan Meteorological Agency, ClimatView",1991-2020
+65503,Ouagadougou,Burkina Faso,,3,31.9,3.0,"Japan Meteorological Agency, ClimatView",1991-2020
+65503,Ouagadougou,Burkina Faso,,4,33.5,23.2,"Japan Meteorological Agency, ClimatView",1991-2020
+65503,Ouagadougou,Burkina Faso,,5,32.3,53.6,"Japan Meteorological Agency, ClimatView",1991-2020
+65503,Ouagadougou,Burkina Faso,,6,30.1,85.3,"Japan Meteorological Agency, ClimatView",1991-2020
+65503,Ouagadougou,Burkina Faso,,7,27.7,201.5,"Japan Meteorological Agency, ClimatView",1991-2020
+65503,Ouagadougou,Burkina Faso,,8,26.7,219.1,"Japan Meteorological Agency, ClimatView",1991-2020
+65503,Ouagadougou,Burkina Faso,,9,27.5,141.7,"Japan Meteorological Agency, ClimatView",1991-2020
+65503,Ouagadougou,Burkina Faso,,10,29.4,35.0,"Japan Meteorological Agency, ClimatView",1991-2020
+65503,Ouagadougou,Burkina Faso,,11,28.3,0.5,"Japan Meteorological Agency, ClimatView",1991-2020
+65503,Ouagadougou,Burkina Faso,,12,25.7,0.0,"Japan Meteorological Agency, ClimatView",1991-2020
+65510,Bobo-Dioulasso,Burkina Faso,,1,25.9,0.8,"Japan Meteorological Agency, ClimatView",1991-2020
+65510,Bobo-Dioulasso,Burkina Faso,,2,28.8,0.3,"Japan Meteorological Agency, ClimatView",1991-2020
+65510,Bobo-Dioulasso,Burkina Faso,,3,31.2,16.8,"Japan Meteorological Agency, ClimatView",1991-2020
+65510,Bobo-Dioulasso,Burkina Faso,,4,30.9,51.3,"Japan Meteorological Agency, ClimatView",1991-2020
+65510,Bobo-Dioulasso,Burkina Faso,,5,29.4,93.9,"Japan Meteorological Agency, ClimatView",1991-2020
+65510,Bobo-Dioulasso,Burkina Faso,,6,27.3,138.5,"Japan Meteorological Agency, ClimatView",1991-2020
+65510,Bobo-Dioulasso,Burkina Faso,,7,25.8,208.2,"Japan Meteorological Agency, ClimatView",1991-2020
+65510,Bobo-Dioulasso,Burkina Faso,,8,25.0,270.4,"Japan Meteorological Agency, ClimatView",1991-2020
+65510,Bobo-Dioulasso,Burkina Faso,,9,25.6,188.3,"Japan Meteorological Agency, ClimatView",1991-2020
+65510,Bobo-Dioulasso,Burkina Faso,,10,27.2,71.2,"Japan Meteorological Agency, ClimatView",1991-2020
+65510,Bobo-Dioulasso,Burkina Faso,,11,28.0,9.1,"Japan Meteorological Agency, ClimatView",1991-2020
+65510,Bobo-Dioulasso,Burkina Faso,,12,26.4,0.5,"Japan Meteorological Agency, ClimatView",1991-2020

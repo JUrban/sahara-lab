@@ -72,7 +72,10 @@ def validate_web():
             assert unquote(loc.fragment) in targets[p],(path,u)
         if loc.query:
             params=parse_qs(loc.query)
-            assert p.name=='explorer.html' and params['calc'][0] in codes,(p,u)
+            if p.name=='field.html':
+                assert params=={'idea':[path.stem]} and path.stem in book.studies,(p,u)
+            else:
+                assert p.name=='explorer.html' and params['calc'][0] in codes,(p,u)
         count+=1
     for p,d in docs.items():
         for u in d.xpath('//a/@href'):
@@ -169,7 +172,7 @@ def validate_pdf():
             assert '�' not in v and '\x00' not in v,(i+1,v)
             if y>45 and b<800:
                 page_text.append(v)
-            if i>=top[-1] and re.fullmatch(r"[A-Z]\d{2,3}",v) and "Mono" in s["font"]:
+            if i>=top[-1] and abs(s['size']-10.6)<.05 and re.fullmatch(r"[A-Z]\d{2,3}",v) and "Mono" in s["font"]:
                 assert v not in keys and v in book.refs,(i+1,v)
                 keys[v]=i
             if top[2]<=i<top[-1] and "Mono" in s["font"]:

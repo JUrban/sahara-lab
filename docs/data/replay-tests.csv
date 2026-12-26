@@ -1,0 +1,397 @@
+station,area_m2,profile,order,design,capacity_l,opening_2018_l,met_months,unmet_l,spilled_l,end_l
+Agadez,50,flat,net,5000L,5000.0,0.0,39,39292.5,0.0,986.25
+Agadez,50,flat,net,10000L,10000.0,0.0,39,39292.5,0.0,986.25
+Agadez,50,flat,rain_first,5000L,5000.0,0.0,38,40780.0,1487.5,986.25
+Agadez,50,flat,rain_first,10000L,10000.0,0.0,39,39292.5,0.0,986.25
+Agadez,50,flat,demand_first,5000L,5000.0,0.0,37,41780.0,1487.5,1986.25
+Agadez,50,flat,demand_first,10000L,10000.0,0.0,38,40292.5,0.0,1986.25
+Agadez,50,summer,net,5000L,5000.0,0.0,22,38306.25,0.0,0.0
+Agadez,50,summer,net,10000L,10000.0,0.0,22,38306.25,0.0,0.0
+Agadez,50,summer,rain_first,5000L,5000.0,0.0,22,38346.25,40.0,0.0
+Agadez,50,summer,rain_first,10000L,10000.0,0.0,22,38306.25,0.0,0.0
+Agadez,50,summer,demand_first,5000L,5000.0,0.0,37,39832.5,40.0,1486.25
+Agadez,50,summer,demand_first,10000L,10000.0,0.0,37,39792.5,0.0,1486.25
+Agadez,50,winter,net,5000L,5000.0,0.0,39,41780.0,2973.75,500.0
+Agadez,50,winter,net,10000L,10000.0,0.0,40,39292.5,0.0,986.25
+Agadez,50,winter,rain_first,5000L,5000.0,0.0,39,42997.5,4691.25,0.0
+Agadez,50,winter,rain_first,10000L,10000.0,0.0,40,39292.5,0.0,986.25
+Agadez,50,winter,demand_first,5000L,5000.0,0.0,33,43497.5,4691.25,500.0
+Agadez,50,winter,demand_first,10000L,10000.0,0.0,35,39792.5,0.0,1486.25
+Agadez,100,flat,net,mean,7489.5,2180.0,66,11351.5,16429.5,4489.5
+Agadez,100,flat,net,decade,13847.5,8477.5,84,0.0,7282.5,8582.5
+Agadez,100,flat,net,5000L,5000.0,1487.5,54,23650.0,30525.0,2000.0
+Agadez,100,flat,net,10000L,10000.0,4630.0,76,3932.5,8950.0,7000.0
+Agadez,100,flat,rain_first,mean,8489.5,2180.0,66,11351.5,16429.5,4489.5
+Agadez,100,flat,rain_first,decade,14847.5,8477.5,84,0.0,7282.5,8582.5
+Agadez,100,flat,rain_first,5000L,5000.0,487.5,47,30650.0,37525.0,1000.0
+Agadez,100,flat,rain_first,10000L,10000.0,3630.0,72,6367.5,11385.0,6000.0
+Agadez,100,flat,demand_first,mean,8489.5,3180.0,66,11351.5,16429.5,5489.5
+Agadez,100,flat,demand_first,decade,14847.5,9477.5,84,0.0,7282.5,9582.5
+Agadez,100,flat,demand_first,5000L,5000.0,1487.5,47,30650.0,37525.0,2000.0
+Agadez,100,flat,demand_first,10000L,10000.0,4630.0,72,6367.5,11385.0,7000.0
+Agadez,100,summer,net,mean,5046.5,369.0,66,11389.0,15599.0,3546.5
+Agadez,100,summer,net,decade,11847.5,7170.0,84,0.0,6475.0,8082.5
+Agadez,100,summer,net,5000L,5000.0,322.5,66,11575.0,15785.0,3500.0
+Agadez,100,summer,net,10000L,10000.0,5322.5,83,237.5,6475.0,6472.5
+Agadez,100,summer,rain_first,mean,7046.5,369.0,66,11389.0,15599.0,3546.5
+Agadez,100,summer,rain_first,decade,13847.5,7170.0,84,0.0,6475.0,8082.5
+Agadez,100,summer,rain_first,5000L,5000.0,0.0,51,21135.0,27022.5,1500.0
+Agadez,100,summer,rain_first,10000L,10000.0,3322.5,80,2740.0,6977.5,6472.5
+Agadez,100,summer,demand_first,mean,7046.5,2369.0,72,11389.0,15599.0,5546.5
+Agadez,100,summer,demand_first,decade,13847.5,9170.0,84,0.0,6475.0,10082.5
+Agadez,100,summer,demand_first,5000L,5000.0,1987.5,66,21047.5,26922.5,3500.0
+Agadez,100,summer,demand_first,10000L,10000.0,5322.5,80,2740.0,6977.5,8472.5
+Agadez,100,winter,net,mean,9431.75,2680.0,64,10167.25,15303.0,4931.75
+Agadez,100,winter,net,decade,14847.5,7977.5,84,0.0,7282.5,8082.5
+Agadez,100,winter,net,5000L,5000.0,487.5,48,33950.0,41325.0,500.0
+Agadez,100,winter,net,10000L,10000.0,3130.0,68,8510.0,13527.5,5500.0
+Agadez,100,winter,rain_first,mean,9931.75,2680.0,64,10167.25,15303.0,4931.75
+Agadez,100,winter,rain_first,decade,15347.5,7977.5,84,0.0,7282.5,8082.5
+Agadez,100,winter,rain_first,5000L,5000.0,0.0,48,37437.5,44825.0,0.0
+Agadez,100,winter,rain_first,10000L,10000.0,2680.0,66,9962.5,15030.0,5000.0
+Agadez,100,winter,demand_first,mean,9931.75,3180.0,62,10167.25,15303.0,5431.75
+Agadez,100,winter,demand_first,decade,15347.5,8477.5,84,0.0,7282.5,8582.5
+Agadez,100,winter,demand_first,5000L,5000.0,487.5,41,37450.0,44825.0,500.0
+Agadez,100,winter,demand_first,10000L,10000.0,3180.0,64,9962.5,15030.0,5500.0
+Agadez,200,flat,net,mean,6863.5,3838.5,71,6719.0,105469.0,3863.5
+Agadez,200,flat,net,decade,8670.0,5645.0,84,0.0,98750.0,5670.0
+Agadez,200,flat,net,5000L,5000.0,1975.0,62,18900.0,117650.0,2000.0
+Agadez,200,flat,net,10000L,10000.0,6975.0,84,0.0,98750.0,7000.0
+Agadez,200,flat,rain_first,mean,7863.5,3838.5,71,6719.0,105469.0,3863.5
+Agadez,200,flat,rain_first,decade,9670.0,5645.0,84,0.0,98750.0,5670.0
+Agadez,200,flat,rain_first,5000L,5000.0,975.0,55,25900.0,124650.0,1000.0
+Agadez,200,flat,rain_first,10000L,10000.0,5975.0,84,0.0,98750.0,6000.0
+Agadez,200,flat,demand_first,mean,7863.5,4838.5,71,6719.0,105469.0,4863.5
+Agadez,200,flat,demand_first,decade,9670.0,6645.0,84,0.0,98750.0,6670.0
+Agadez,200,flat,demand_first,5000L,5000.0,1975.0,55,25900.0,124650.0,2000.0
+Agadez,200,flat,demand_first,10000L,10000.0,6975.0,84,0.0,98750.0,7000.0
+Agadez,200,summer,net,mean,3363.5,838.5,61,11124.0,108874.0,1863.5
+Agadez,200,summer,net,decade,6505.0,3980.0,84,0.0,97750.0,5005.0
+Agadez,200,summer,net,5000L,5000.0,2475.0,80,1835.0,99585.0,3500.0
+Agadez,200,summer,net,10000L,10000.0,7475.0,84,0.0,97750.0,8500.0
+Agadez,200,summer,rain_first,mean,5363.5,838.5,61,11124.0,108874.0,1863.5
+Agadez,200,summer,rain_first,decade,8505.0,3980.0,84,0.0,97750.0,5005.0
+Agadez,200,summer,rain_first,5000L,5000.0,475.0,59,13305.0,111055.0,1500.0
+Agadez,200,summer,rain_first,10000L,10000.0,5475.0,84,0.0,97750.0,6500.0
+Agadez,200,summer,demand_first,mean,4979.0,2454.0,71,13431.0,111181.0,3479.0
+Agadez,200,summer,demand_first,decade,8505.0,5980.0,84,0.0,97750.0,7005.0
+Agadez,200,summer,demand_first,5000L,5000.0,2475.0,71,13305.0,111055.0,3500.0
+Agadez,200,summer,demand_first,10000L,10000.0,7475.0,84,0.0,97750.0,8500.0
+Agadez,200,winter,net,mean,9363.5,4863.5,73,3217.5,101992.5,4863.5
+Agadez,200,winter,net,decade,10170.0,5670.0,84,0.0,98775.0,5670.0
+Agadez,200,winter,net,5000L,5000.0,500.0,49,33280.0,132055.0,500.0
+Agadez,200,winter,net,10000L,10000.0,5500.0,83,35.0,98810.0,5500.0
+Agadez,200,winter,rain_first,mean,9863.5,4863.5,73,3217.5,101992.5,4863.5
+Agadez,200,winter,rain_first,decade,10670.0,5670.0,84,0.0,98775.0,5670.0
+Agadez,200,winter,rain_first,5000L,5000.0,0.0,49,36780.0,135555.0,0.0
+Agadez,200,winter,rain_first,10000L,10000.0,5000.0,78,2535.0,101310.0,5000.0
+Agadez,200,winter,demand_first,mean,9863.5,5363.5,73,3217.5,101992.5,5363.5
+Agadez,200,winter,demand_first,decade,10670.0,6170.0,84,0.0,98775.0,6170.0
+Agadez,200,winter,demand_first,5000L,5000.0,500.0,42,36780.0,135555.0,500.0
+Agadez,200,winter,demand_first,10000L,10000.0,5500.0,78,2535.0,101310.0,5500.0
+Maradi aéroport,50,flat,net,mean,6687.875,3687.875,77,2369.375,86853.125,3965.375
+Maradi aéroport,50,flat,net,decade,8291.25,5291.25,84,0.0,84483.75,5568.75
+Maradi aéroport,50,flat,net,5000L,5000.0,2000.0,67,12803.75,97287.5,2277.5
+Maradi aéroport,50,flat,net,10000L,10000.0,7000.0,84,0.0,84483.75,7277.5
+Maradi aéroport,50,flat,rain_first,mean,7687.875,3687.875,77,2369.375,86853.125,3965.375
+Maradi aéroport,50,flat,rain_first,decade,9291.25,5291.25,84,0.0,84483.75,5568.75
+Maradi aéroport,50,flat,rain_first,5000L,5000.0,1000.0,60,19803.75,104287.5,1277.5
+Maradi aéroport,50,flat,rain_first,10000L,10000.0,6000.0,84,0.0,84483.75,6277.5
+Maradi aéroport,50,flat,demand_first,mean,7687.875,4687.875,77,2369.375,86853.125,4965.375
+Maradi aéroport,50,flat,demand_first,decade,9291.25,6291.25,84,0.0,84483.75,6568.75
+Maradi aéroport,50,flat,demand_first,5000L,5000.0,2000.0,60,19803.75,104287.5,2277.5
+Maradi aéroport,50,flat,demand_first,10000L,10000.0,7000.0,84,0.0,84483.75,7277.5
+Maradi aéroport,50,summer,net,mean,3048.125,1548.125,77,2123.125,86606.875,1825.625
+Maradi aéroport,50,summer,net,decade,5291.25,3791.25,84,0.0,84483.75,4068.75
+Maradi aéroport,50,summer,net,5000L,5000.0,3500.0,84,0.0,84483.75,3777.5
+Maradi aéroport,50,summer,net,10000L,10000.0,8500.0,84,0.0,84483.75,8777.5
+Maradi aéroport,50,summer,rain_first,mean,5048.125,1548.125,77,1649.375,86133.125,1825.625
+Maradi aéroport,50,summer,rain_first,decade,7291.25,3791.25,84,0.0,84483.75,4068.75
+Maradi aéroport,50,summer,rain_first,5000L,5000.0,1500.0,77,1890.0,86373.75,1777.5
+Maradi aéroport,50,summer,rain_first,10000L,10000.0,6500.0,84,0.0,84483.75,6777.5
+Maradi aéroport,50,summer,demand_first,mean,4687.875,3187.875,78,3024.75,87508.5,3465.375
+Maradi aéroport,50,summer,demand_first,decade,7291.25,5791.25,84,0.0,84483.75,6068.75
+Maradi aéroport,50,summer,demand_first,5000L,5000.0,3500.0,79,1776.25,86260.0,3777.5
+Maradi aéroport,50,summer,demand_first,10000L,10000.0,8500.0,84,0.0,84483.75,8777.5
+Maradi aéroport,50,winter,net,mean,9048.125,4548.125,78,1848.125,86331.875,4825.625
+Maradi aéroport,50,winter,net,decade,9977.5,5477.5,84,0.0,84483.75,5755.0
+Maradi aéroport,50,winter,net,5000L,5000.0,500.0,54,29923.75,114407.5,777.5
+Maradi aéroport,50,winter,net,10000L,10000.0,5500.0,84,0.0,84483.75,5777.5
+Maradi aéroport,50,winter,rain_first,mean,9548.125,4548.125,78,1848.125,86331.875,4825.625
+Maradi aéroport,50,winter,rain_first,decade,10477.5,5477.5,84,0.0,84483.75,5755.0
+Maradi aéroport,50,winter,rain_first,5000L,5000.0,0.0,54,33423.75,117907.5,277.5
+Maradi aéroport,50,winter,rain_first,10000L,10000.0,5000.0,84,0.0,84483.75,5277.5
+Maradi aéroport,50,winter,demand_first,mean,9548.125,5048.125,78,1848.125,86331.875,5325.625
+Maradi aéroport,50,winter,demand_first,decade,10477.5,5977.5,84,0.0,84483.75,6255.0
+Maradi aéroport,50,winter,demand_first,5000L,5000.0,500.0,47,33423.75,117907.5,777.5
+Maradi aéroport,50,winter,demand_first,10000L,10000.0,5500.0,84,0.0,84483.75,5777.5
+Maradi aéroport,100,flat,net,mean,6096.25,3096.25,78,3696.25,256663.75,3651.25
+Maradi aéroport,100,flat,net,decade,7955.0,4955.0,84,0.0,252967.5,5510.0
+Maradi aéroport,100,flat,net,5000L,5000.0,2000.0,71,10847.5,263815.0,2555.0
+Maradi aéroport,100,flat,net,10000L,10000.0,7000.0,84,0.0,252967.5,7555.0
+Maradi aéroport,100,flat,rain_first,mean,7096.25,3096.25,78,3696.25,256663.75,3651.25
+Maradi aéroport,100,flat,rain_first,decade,8955.0,4955.0,84,0.0,252967.5,5510.0
+Maradi aéroport,100,flat,rain_first,5000L,5000.0,1000.0,64,17847.5,270815.0,1555.0
+Maradi aéroport,100,flat,rain_first,10000L,10000.0,6000.0,84,0.0,252967.5,6555.0
+Maradi aéroport,100,flat,demand_first,mean,7096.25,4096.25,78,3696.25,256663.75,4651.25
+Maradi aéroport,100,flat,demand_first,decade,8955.0,5955.0,84,0.0,252967.5,6510.0
+Maradi aéroport,100,flat,demand_first,5000L,5000.0,2000.0,64,17847.5,270815.0,2555.0
+Maradi aéroport,100,flat,demand_first,10000L,10000.0,7000.0,84,0.0,252967.5,7555.0
+Maradi aéroport,100,summer,net,mean,2783.25,1283.25,74,2878.0,255900.5,1783.25
+Maradi aéroport,100,summer,net,decade,4582.5,3082.5,84,0.0,253022.5,3582.5
+Maradi aéroport,100,summer,net,5000L,5000.0,3500.0,84,0.0,253022.5,4000.0
+Maradi aéroport,100,summer,net,10000L,10000.0,8500.0,84,0.0,253022.5,9000.0
+Maradi aéroport,100,summer,rain_first,mean,4596.25,1096.25,77,2148.75,255116.25,1651.25
+Maradi aéroport,100,summer,rain_first,decade,6582.5,3082.5,84,0.0,252967.5,3637.5
+Maradi aéroport,100,summer,rain_first,5000L,5000.0,1500.0,81,577.5,253545.0,2055.0
+Maradi aéroport,100,summer,rain_first,10000L,10000.0,6500.0,84,0.0,252967.5,7055.0
+Maradi aéroport,100,summer,demand_first,mean,3562.75,2062.75,78,5751.25,258773.75,2562.75
+Maradi aéroport,100,summer,demand_first,decade,6582.5,5082.5,84,0.0,253022.5,5582.5
+Maradi aéroport,100,summer,demand_first,5000L,5000.0,3500.0,82,1000.0,254022.5,4000.0
+Maradi aéroport,100,summer,demand_first,10000L,10000.0,8500.0,84,0.0,253022.5,9000.0
+Maradi aéroport,100,winter,net,mean,8783.25,4283.25,74,2878.0,255900.5,4783.25
+Maradi aéroport,100,winter,net,decade,9955.0,5455.0,84,0.0,253022.5,5955.0
+Maradi aéroport,100,winter,net,5000L,5000.0,500.0,55,29247.5,282270.0,1000.0
+Maradi aéroport,100,winter,net,10000L,10000.0,5500.0,84,0.0,253022.5,6000.0
+Maradi aéroport,100,winter,rain_first,mean,9283.25,4283.25,74,2878.0,255900.5,4783.25
+Maradi aéroport,100,winter,rain_first,decade,10455.0,5455.0,84,0.0,253022.5,5955.0
+Maradi aéroport,100,winter,rain_first,5000L,5000.0,0.0,55,32747.5,285770.0,500.0
+Maradi aéroport,100,winter,rain_first,10000L,10000.0,5000.0,84,0.0,253022.5,5500.0
+Maradi aéroport,100,winter,demand_first,mean,9283.25,4783.25,74,2878.0,255900.5,5283.25
+Maradi aéroport,100,winter,demand_first,decade,10455.0,5955.0,84,0.0,253022.5,6455.0
+Maradi aéroport,100,winter,demand_first,5000L,5000.0,500.0,48,32747.5,285770.0,1000.0
+Maradi aéroport,100,winter,demand_first,10000L,10000.0,5500.0,84,0.0,253022.5,6000.0
+Maradi aéroport,200,flat,net,mean,5566.5,2566.5,74,5756.0,595801.0,3566.5
+Maradi aéroport,200,flat,net,decade,7910.0,4910.0,84,0.0,590045.0,5910.0
+Maradi aéroport,200,flat,net,5000L,5000.0,2000.0,72,9495.0,599540.0,3000.0
+Maradi aéroport,200,flat,net,10000L,10000.0,7000.0,84,0.0,590045.0,8000.0
+Maradi aéroport,200,flat,rain_first,mean,6566.5,2566.5,74,5756.0,595801.0,3566.5
+Maradi aéroport,200,flat,rain_first,decade,8910.0,4910.0,84,0.0,590045.0,5910.0
+Maradi aéroport,200,flat,rain_first,5000L,5000.0,1000.0,65,16495.0,606540.0,2000.0
+Maradi aéroport,200,flat,rain_first,10000L,10000.0,6000.0,84,0.0,590045.0,7000.0
+Maradi aéroport,200,flat,demand_first,mean,6566.5,3566.5,74,5756.0,595801.0,4566.5
+Maradi aéroport,200,flat,demand_first,decade,8910.0,5910.0,84,0.0,590045.0,6910.0
+Maradi aéroport,200,flat,demand_first,5000L,5000.0,2000.0,65,16495.0,606540.0,3000.0
+Maradi aéroport,200,flat,demand_first,10000L,10000.0,7000.0,84,0.0,590045.0,8000.0
+Maradi aéroport,200,summer,net,mean,2566.5,1066.5,75,3491.0,594036.0,1566.5
+Maradi aéroport,200,summer,net,decade,3910.0,2410.0,84,0.0,590545.0,2910.0
+Maradi aéroport,200,summer,net,5000L,5000.0,3500.0,84,0.0,590545.0,4000.0
+Maradi aéroport,200,summer,net,10000L,10000.0,8500.0,84,0.0,590545.0,9000.0
+Maradi aéroport,200,summer,rain_first,mean,3692.5,192.5,70,5075.0,595010.0,1302.5
+Maradi aéroport,200,summer,rain_first,decade,5910.0,2410.0,84,0.0,589935.0,3520.0
+Maradi aéroport,200,summer,rain_first,5000L,5000.0,1500.0,83,275.0,590210.0,2610.0
+Maradi aéroport,200,summer,rain_first,10000L,10000.0,6500.0,84,0.0,589935.0,7610.0
+Maradi aéroport,200,summer,demand_first,mean,3066.5,1566.5,75,6491.0,597036.0,2066.5
+Maradi aéroport,200,summer,demand_first,decade,5910.0,4410.0,84,0.0,590545.0,4910.0
+Maradi aéroport,200,summer,demand_first,5000L,5000.0,3500.0,82,1000.0,591545.0,4000.0
+Maradi aéroport,200,summer,demand_first,10000L,10000.0,8500.0,84,0.0,590545.0,9000.0
+Maradi aéroport,200,winter,net,mean,8566.5,4066.5,75,3491.0,594036.0,4566.5
+Maradi aéroport,200,winter,net,decade,9910.0,5410.0,84,0.0,590545.0,5910.0
+Maradi aéroport,200,winter,net,5000L,5000.0,500.0,57,28360.0,618905.0,1000.0
+Maradi aéroport,200,winter,net,10000L,10000.0,5500.0,84,0.0,590545.0,6000.0
+Maradi aéroport,200,winter,rain_first,mean,9066.5,4066.5,75,3491.0,594036.0,4566.5
+Maradi aéroport,200,winter,rain_first,decade,10410.0,5410.0,84,0.0,590545.0,5910.0
+Maradi aéroport,200,winter,rain_first,5000L,5000.0,0.0,57,31860.0,622405.0,500.0
+Maradi aéroport,200,winter,rain_first,10000L,10000.0,5000.0,84,0.0,590545.0,5500.0
+Maradi aéroport,200,winter,demand_first,mean,9066.5,4566.5,75,3491.0,594036.0,5066.5
+Maradi aéroport,200,winter,demand_first,decade,10410.0,5910.0,84,0.0,590545.0,6410.0
+Maradi aéroport,200,winter,demand_first,5000L,5000.0,500.0,50,31860.0,622405.0,1000.0
+Maradi aéroport,200,winter,demand_first,10000L,10000.0,5500.0,84,0.0,590545.0,6000.0
+N'Guigmi,50,flat,net,5000L,5000.0,1511.25,55,25212.5,29261.25,2352.5
+N'Guigmi,50,flat,net,10000L,10000.0,1511.25,69,10805.0,9853.75,7352.5
+N'Guigmi,50,flat,rain_first,5000L,5000.0,1511.25,49,31203.75,36252.5,1352.5
+N'Guigmi,50,flat,rain_first,10000L,10000.0,1511.25,68,11805.0,11853.75,6352.5
+N'Guigmi,50,flat,demand_first,5000L,5000.0,2511.25,49,31203.75,36252.5,2352.5
+N'Guigmi,50,flat,demand_first,10000L,10000.0,2511.25,68,11805.0,11853.75,7352.5
+N'Guigmi,50,summer,net,5000L,5000.0,445.0,66,13356.25,15230.0,3461.25
+N'Guigmi,50,summer,net,10000L,10000.0,445.0,73,9122.5,5996.25,8461.25
+N'Guigmi,50,summer,rain_first,5000L,5000.0,445.0,55,21332.5,25206.25,1461.25
+N'Guigmi,50,summer,rain_first,10000L,10000.0,445.0,71,9872.5,8746.25,6461.25
+N'Guigmi,50,summer,demand_first,5000L,5000.0,2445.0,69,21368.75,25242.5,3461.25
+N'Guigmi,50,summer,demand_first,10000L,10000.0,2445.0,75,9872.5,8746.25,8461.25
+N'Guigmi,50,winter,net,5000L,5000.0,1000.0,45,35711.25,40748.75,852.5
+N'Guigmi,50,winter,net,10000L,10000.0,1511.25,66,12341.25,12890.0,5852.5
+N'Guigmi,50,winter,rain_first,5000L,5000.0,500.0,45,39211.25,44248.75,352.5
+N'Guigmi,50,winter,rain_first,10000L,10000.0,1511.25,64,13596.25,14645.0,5352.5
+N'Guigmi,50,winter,demand_first,5000L,5000.0,1000.0,38,39211.25,44248.75,852.5
+N'Guigmi,50,winter,demand_first,10000L,10000.0,2011.25,62,13596.25,14645.0,5852.5
+N'Guigmi,100,flat,net,mean,7061.0,5061.0,75,8056.5,102131.5,4766.0
+N'Guigmi,100,flat,net,decade,8872.5,6872.5,82,1052.5,95127.5,6577.5
+N'Guigmi,100,flat,net,5000L,5000.0,3000.0,61,22422.5,116497.5,2705.0
+N'Guigmi,100,flat,net,10000L,10000.0,8000.0,84,0.0,94075.0,7705.0
+N'Guigmi,100,flat,rain_first,mean,8061.0,5061.0,75,8056.5,102131.5,4766.0
+N'Guigmi,100,flat,rain_first,decade,9872.5,6872.5,82,1052.5,95127.5,6577.5
+N'Guigmi,100,flat,rain_first,5000L,5000.0,2000.0,54,29422.5,123497.5,1705.0
+N'Guigmi,100,flat,rain_first,10000L,10000.0,7000.0,83,835.0,94910.0,6705.0
+N'Guigmi,100,flat,demand_first,mean,8061.0,6061.0,75,8056.5,102131.5,5766.0
+N'Guigmi,100,flat,demand_first,decade,9872.5,7872.5,82,1052.5,95127.5,7577.5
+N'Guigmi,100,flat,demand_first,5000L,5000.0,3000.0,54,29422.5,123497.5,2705.0
+N'Guigmi,100,flat,demand_first,10000L,10000.0,8000.0,83,835.0,94910.0,7705.0
+N'Guigmi,100,summer,net,mean,4098.25,3098.25,77,7548.75,101328.75,3098.25
+N'Guigmi,100,summer,net,decade,6695.0,5695.0,83,1140.0,94920.0,5695.0
+N'Guigmi,100,summer,net,5000L,5000.0,4000.0,80,3997.5,97777.5,4000.0
+N'Guigmi,100,summer,net,10000L,10000.0,9000.0,84,0.0,93780.0,9000.0
+N'Guigmi,100,summer,rain_first,mean,5889.5,4389.5,73,8093.0,103168.0,3094.5
+N'Guigmi,100,summer,rain_first,decade,8695.0,7195.0,83,1140.0,96215.0,5900.0
+N'Guigmi,100,summer,rain_first,5000L,5000.0,3500.0,67,13430.0,108505.0,2205.0
+N'Guigmi,100,summer,rain_first,10000L,10000.0,8500.0,84,0.0,95075.0,7205.0
+N'Guigmi,100,summer,demand_first,mean,6098.25,5098.25,77,7548.75,101328.75,5098.25
+N'Guigmi,100,summer,demand_first,decade,8695.0,7695.0,83,1140.0,94920.0,7695.0
+N'Guigmi,100,summer,demand_first,5000L,5000.0,4000.0,70,14502.5,108282.5,4000.0
+N'Guigmi,100,summer,demand_first,10000L,10000.0,9000.0,84,0.0,93780.0,9000.0
+N'Guigmi,100,winter,net,mean,9269.75,5269.75,69,5534.25,99314.25,5269.75
+N'Guigmi,100,winter,net,decade,10832.5,6832.5,83,2.5,93782.5,6832.5
+N'Guigmi,100,winter,net,5000L,5000.0,1000.0,45,35422.5,129202.5,1000.0
+N'Guigmi,100,winter,net,10000L,10000.0,6000.0,81,1297.5,95077.5,6000.0
+N'Guigmi,100,winter,rain_first,mean,9769.75,5269.75,69,5534.25,99314.25,5269.75
+N'Guigmi,100,winter,rain_first,decade,11332.5,6832.5,83,2.5,93782.5,6832.5
+N'Guigmi,100,winter,rain_first,5000L,5000.0,500.0,45,38922.5,132702.5,500.0
+N'Guigmi,100,winter,rain_first,10000L,10000.0,5500.0,75,3922.5,97702.5,5500.0
+N'Guigmi,100,winter,demand_first,mean,9769.75,5769.75,69,5534.25,99314.25,5769.75
+N'Guigmi,100,winter,demand_first,decade,11332.5,7332.5,83,2.5,93782.5,7332.5
+N'Guigmi,100,winter,demand_first,5000L,5000.0,1000.0,38,38922.5,132702.5,1000.0
+N'Guigmi,100,winter,demand_first,10000L,10000.0,6000.0,75,3922.5,97702.5,6000.0
+N'Guigmi,200,flat,net,mean,6539.5,4539.5,69,11068.5,282628.5,4539.5
+N'Guigmi,200,flat,net,decade,8745.0,6745.0,82,1105.0,272665.0,6745.0
+N'Guigmi,200,flat,net,5000L,5000.0,3000.0,61,21845.0,293405.0,3000.0
+N'Guigmi,200,flat,net,10000L,10000.0,8000.0,84,0.0,271560.0,8000.0
+N'Guigmi,200,flat,rain_first,mean,7539.5,4539.5,69,11068.5,282628.5,4539.5
+N'Guigmi,200,flat,rain_first,decade,9745.0,6745.0,82,1105.0,272665.0,6745.0
+N'Guigmi,200,flat,rain_first,5000L,5000.0,2000.0,54,28845.0,300405.0,2000.0
+N'Guigmi,200,flat,rain_first,10000L,10000.0,7000.0,83,670.0,272230.0,7000.0
+N'Guigmi,200,flat,demand_first,mean,7539.5,5539.5,69,11068.5,282628.5,5539.5
+N'Guigmi,200,flat,demand_first,decade,9745.0,7745.0,82,1105.0,272665.0,7745.0
+N'Guigmi,200,flat,demand_first,5000L,5000.0,3000.0,54,28845.0,300405.0,3000.0
+N'Guigmi,200,flat,demand_first,10000L,10000.0,8000.0,83,670.0,272230.0,8000.0
+N'Guigmi,200,summer,net,mean,3039.5,2039.5,69,12568.5,284128.5,2039.5
+N'Guigmi,200,summer,net,decade,5745.0,4745.0,82,2105.0,273665.0,4745.0
+N'Guigmi,200,summer,net,5000L,5000.0,4000.0,81,3595.0,275155.0,4000.0
+N'Guigmi,200,summer,net,10000L,10000.0,9000.0,84,0.0,271560.0,9000.0
+N'Guigmi,200,summer,rain_first,mean,4122.0,2622.0,60,16113.0,288263.0,2032.0
+N'Guigmi,200,summer,rain_first,decade,7745.0,6245.0,82,2105.0,274255.0,5655.0
+N'Guigmi,200,summer,rain_first,5000L,5000.0,3500.0,70,10845.0,282995.0,2910.0
+N'Guigmi,200,summer,rain_first,10000L,10000.0,8500.0,84,0.0,272150.0,7910.0
+N'Guigmi,200,summer,demand_first,mean,5039.5,4039.5,74,12568.5,284128.5,4039.5
+N'Guigmi,200,summer,demand_first,decade,7745.0,6745.0,82,2105.0,273665.0,6745.0
+N'Guigmi,200,summer,demand_first,5000L,5000.0,4000.0,73,12845.0,284405.0,4000.0
+N'Guigmi,200,summer,demand_first,10000L,10000.0,9000.0,84,0.0,271560.0,9000.0
+N'Guigmi,200,winter,net,mean,9039.5,5039.5,69,6568.5,278128.5,5039.5
+N'Guigmi,200,winter,net,decade,10245.0,6245.0,82,605.0,272165.0,6245.0
+N'Guigmi,200,winter,net,5000L,5000.0,1000.0,45,34845.0,306405.0,1000.0
+N'Guigmi,200,winter,net,10000L,10000.0,6000.0,81,1095.0,272655.0,6000.0
+N'Guigmi,200,winter,rain_first,mean,9539.5,5039.5,69,6568.5,278128.5,5039.5
+N'Guigmi,200,winter,rain_first,decade,10745.0,6245.0,82,605.0,272165.0,6245.0
+N'Guigmi,200,winter,rain_first,5000L,5000.0,500.0,45,38345.0,309905.0,500.0
+N'Guigmi,200,winter,rain_first,10000L,10000.0,5500.0,76,3445.0,275005.0,5500.0
+N'Guigmi,200,winter,demand_first,mean,9539.5,5539.5,69,6568.5,278128.5,5539.5
+N'Guigmi,200,winter,demand_first,decade,10745.0,6745.0,82,605.0,272165.0,6745.0
+N'Guigmi,200,winter,demand_first,5000L,5000.0,1000.0,38,38345.0,309905.0,1000.0
+N'Guigmi,200,winter,demand_first,10000L,10000.0,6000.0,76,3445.0,275005.0,6000.0
+Niamey,50,flat,net,mean,5474.5,2973.25,69,10009.75,56903.5,2737.0
+Niamey,50,flat,net,decade,7726.25,5225.0,84,0.0,46893.75,4988.75
+Niamey,50,flat,net,5000L,5000.0,2498.75,66,13331.25,60225.0,2262.5
+Niamey,50,flat,net,10000L,10000.0,7498.75,84,0.0,46893.75,7262.5
+Niamey,50,flat,rain_first,mean,6474.5,2973.25,69,10009.75,56903.5,2737.0
+Niamey,50,flat,rain_first,decade,8726.25,5225.0,84,0.0,46893.75,4988.75
+Niamey,50,flat,rain_first,5000L,5000.0,1498.75,59,20331.25,67225.0,1262.5
+Niamey,50,flat,rain_first,10000L,10000.0,6498.75,84,0.0,46893.75,6262.5
+Niamey,50,flat,demand_first,mean,6474.5,3973.25,69,10009.75,56903.5,3737.0
+Niamey,50,flat,demand_first,decade,8726.25,6225.0,84,0.0,46893.75,5988.75
+Niamey,50,flat,demand_first,5000L,5000.0,2498.75,59,20331.25,67225.0,2262.5
+Niamey,50,flat,demand_first,10000L,10000.0,7498.75,84,0.0,46893.75,7262.5
+Niamey,50,summer,net,mean,2313.375,1310.875,59,9253.875,56146.375,1075.875
+Niamey,50,summer,net,decade,4610.0,3607.5,83,252.5,47145.0,3372.5
+Niamey,50,summer,net,5000L,5000.0,3997.5,84,0.0,46892.5,3762.5
+Niamey,50,summer,net,10000L,10000.0,8997.5,84,0.0,46892.5,8762.5
+Niamey,50,summer,rain_first,mean,3974.5,972.0,56,11007.25,57899.75,737.0
+Niamey,50,summer,rain_first,decade,6610.0,3607.5,83,252.5,47145.0,3372.5
+Niamey,50,summer,rain_first,5000L,5000.0,1997.5,73,4608.75,51501.25,1762.5
+Niamey,50,summer,rain_first,10000L,10000.0,6997.5,84,0.0,46892.5,6762.5
+Niamey,50,summer,demand_first,mean,3670.375,2667.875,67,12297.375,59189.875,2432.875
+Niamey,50,summer,demand_first,decade,6610.0,5607.5,84,0.0,46892.5,5372.5
+Niamey,50,summer,demand_first,5000L,5000.0,3997.5,77,3911.25,50803.75,3762.5
+Niamey,50,summer,demand_first,10000L,10000.0,8997.5,84,0.0,46892.5,8762.5
+Niamey,50,winter,net,mean,8313.375,4312.125,65,6232.625,53126.375,4075.875
+Niamey,50,winter,net,decade,9726.25,5725.0,84,0.0,46893.75,5488.75
+Niamey,50,winter,net,5000L,5000.0,998.75,53,29426.25,76320.0,762.5
+Niamey,50,winter,net,10000L,10000.0,5998.75,84,0.0,46893.75,5762.5
+Niamey,50,winter,rain_first,mean,8813.375,4312.125,65,6232.625,53126.375,4075.875
+Niamey,50,winter,rain_first,decade,10226.25,5725.0,84,0.0,46893.75,5488.75
+Niamey,50,winter,rain_first,5000L,5000.0,498.75,53,32926.25,79820.0,262.5
+Niamey,50,winter,rain_first,10000L,10000.0,5498.75,82,197.5,47091.25,5262.5
+Niamey,50,winter,demand_first,mean,8813.375,4812.125,65,6232.625,53126.375,4575.875
+Niamey,50,winter,demand_first,decade,10226.25,6225.0,84,0.0,46893.75,5988.75
+Niamey,50,winter,demand_first,5000L,5000.0,998.75,46,32926.25,79820.0,762.5
+Niamey,50,winter,demand_first,10000L,10000.0,5998.75,82,197.5,47091.25,5762.5
+Niamey,100,flat,net,mean,4626.75,2624.25,65,12465.25,190252.75,2151.75
+Niamey,100,flat,net,decade,7452.5,5450.0,84,0.0,177787.5,4977.5
+Niamey,100,flat,net,5000L,5000.0,2997.5,71,9852.5,187640.0,2525.0
+Niamey,100,flat,net,10000L,10000.0,7997.5,84,0.0,177787.5,7525.0
+Niamey,100,flat,rain_first,mean,5626.75,2624.25,65,12465.25,190252.75,2151.75
+Niamey,100,flat,rain_first,decade,8452.5,5450.0,84,0.0,177787.5,4977.5
+Niamey,100,flat,rain_first,5000L,5000.0,1997.5,63,16852.5,194640.0,1525.0
+Niamey,100,flat,rain_first,10000L,10000.0,6997.5,84,0.0,177787.5,6525.0
+Niamey,100,flat,demand_first,mean,5626.75,3624.25,65,12465.25,190252.75,3151.75
+Niamey,100,flat,demand_first,decade,8452.5,6450.0,84,0.0,177787.5,5977.5
+Niamey,100,flat,demand_first,5000L,5000.0,2997.5,63,16852.5,194640.0,2525.0
+Niamey,100,flat,demand_first,10000L,10000.0,7997.5,84,0.0,177787.5,7525.0
+Niamey,100,summer,net,mean,1974.25,974.25,60,8460.25,185775.25,974.25
+Niamey,100,summer,net,decade,3452.5,2452.5,81,797.5,178112.5,2452.5
+Niamey,100,summer,net,5000L,5000.0,4000.0,84,0.0,177315.0,4000.0
+Niamey,100,summer,net,10000L,10000.0,9000.0,84,0.0,177315.0,9000.0
+Niamey,100,summer,rain_first,mean,2796.5,294.0,49,14004.0,191613.0,0.0
+Niamey,100,summer,rain_first,decade,5452.5,2950.0,82,772.5,178560.0,2477.5
+Niamey,100,summer,rain_first,5000L,5000.0,2497.5,79,1795.0,179582.5,2025.0
+Niamey,100,summer,rain_first,10000L,10000.0,7497.5,84,0.0,177787.5,7025.0
+Niamey,100,summer,demand_first,mean,2474.25,1474.25,56,13406.0,190721.0,1474.25
+Niamey,100,summer,demand_first,decade,5452.5,4452.5,83,25.0,177340.0,4452.5
+Niamey,100,summer,demand_first,5000L,5000.0,4000.0,82,502.5,177817.5,4000.0
+Niamey,100,summer,demand_first,10000L,10000.0,9000.0,84,0.0,177315.0,9000.0
+Niamey,100,winter,net,mean,7974.25,3974.25,62,7495.25,184810.25,3974.25
+Niamey,100,winter,net,decade,9452.5,5452.5,83,25.0,177340.0,5452.5
+Niamey,100,winter,net,5000L,5000.0,1000.0,55,28315.0,205630.0,1000.0
+Niamey,100,winter,net,10000L,10000.0,6000.0,84,0.0,177315.0,6000.0
+Niamey,100,winter,rain_first,mean,8474.25,3974.25,62,7495.25,184810.25,3974.25
+Niamey,100,winter,rain_first,decade,9952.5,5452.5,83,25.0,177340.0,5452.5
+Niamey,100,winter,rain_first,5000L,5000.0,500.0,55,31815.0,209130.0,500.0
+Niamey,100,winter,rain_first,10000L,10000.0,5500.0,84,0.0,177315.0,5500.0
+Niamey,100,winter,demand_first,mean,8474.25,4474.25,62,7495.25,184810.25,4474.25
+Niamey,100,winter,demand_first,decade,9952.5,5952.5,83,25.0,177340.0,5952.5
+Niamey,100,winter,demand_first,5000L,5000.0,1000.0,48,31815.0,209130.0,1000.0
+Niamey,100,winter,demand_first,10000L,10000.0,6000.0,84,0.0,177315.0,6000.0
+Niamey,200,flat,net,mean,3948.5,1948.5,62,14990.5,453620.5,1948.5
+Niamey,200,flat,net,decade,6905.0,4905.0,83,50.0,438680.0,4905.0
+Niamey,200,flat,net,5000L,5000.0,3000.0,74,7630.0,446260.0,3000.0
+Niamey,200,flat,net,10000L,10000.0,8000.0,84,0.0,438630.0,8000.0
+Niamey,200,flat,rain_first,mean,4948.5,1948.5,62,14990.5,453620.5,1948.5
+Niamey,200,flat,rain_first,decade,7905.0,4905.0,83,50.0,438680.0,4905.0
+Niamey,200,flat,rain_first,5000L,5000.0,2000.0,67,14630.0,453260.0,2000.0
+Niamey,200,flat,rain_first,10000L,10000.0,7000.0,84,0.0,438630.0,7000.0
+Niamey,200,flat,demand_first,mean,4948.5,2948.5,62,14990.5,453620.5,2948.5
+Niamey,200,flat,demand_first,decade,7905.0,5905.0,83,50.0,438680.0,5905.0
+Niamey,200,flat,demand_first,5000L,5000.0,3000.0,67,14630.0,453260.0,3000.0
+Niamey,200,flat,demand_first,10000L,10000.0,8000.0,84,0.0,438630.0,8000.0
+Niamey,200,summer,net,mean,1880.0,880.0,63,7080.0,445710.0,880.0
+Niamey,200,summer,net,decade,3000.0,2000.0,82,475.0,439105.0,2000.0
+Niamey,200,summer,net,5000L,5000.0,4000.0,84,0.0,438630.0,4000.0
+Niamey,200,summer,net,10000L,10000.0,9000.0,84,0.0,438630.0,9000.0
+Niamey,200,summer,rain_first,mean,2380.0,875.0,54,10915.0,450420.0,0.0
+Niamey,200,summer,rain_first,decade,5000.0,3495.0,83,20.0,439595.0,2550.0
+Niamey,200,summer,rain_first,5000L,5000.0,3495.0,83,20.0,439595.0,2550.0
+Niamey,200,summer,rain_first,10000L,10000.0,8495.0,84,0.0,439575.0,7550.0
+Niamey,200,summer,demand_first,mean,2380.0,1380.0,60,9940.0,448570.0,1380.0
+Niamey,200,summer,demand_first,decade,4905.0,3905.0,83,550.0,439180.0,3905.0
+Niamey,200,summer,demand_first,5000L,5000.0,4000.0,83,455.0,439085.0,4000.0
+Niamey,200,summer,demand_first,10000L,10000.0,9000.0,84,0.0,438630.0,9000.0
+Niamey,200,winter,net,mean,7448.5,3448.5,63,10100.5,448730.5,3448.5
+Niamey,200,winter,net,decade,9000.0,5000.0,82,475.0,439105.0,5000.0
+Niamey,200,winter,net,5000L,5000.0,1000.0,56,27240.0,465870.0,1000.0
+Niamey,200,winter,net,10000L,10000.0,6000.0,84,0.0,438630.0,6000.0
+Niamey,200,winter,rain_first,mean,8380.0,3880.0,63,7080.0,445710.0,3880.0
+Niamey,200,winter,rain_first,decade,9500.0,5000.0,82,475.0,439105.0,5000.0
+Niamey,200,winter,rain_first,5000L,5000.0,500.0,56,30740.0,469370.0,500.0
+Niamey,200,winter,rain_first,10000L,10000.0,5500.0,84,0.0,438630.0,5500.0
+Niamey,200,winter,demand_first,mean,7948.5,3948.5,56,10100.5,448730.5,3948.5
+Niamey,200,winter,demand_first,decade,9500.0,5500.0,82,475.0,439105.0,5500.0
+Niamey,200,winter,demand_first,5000L,5000.0,1000.0,49,30740.0,469370.0,1000.0
+Niamey,200,winter,demand_first,10000L,10000.0,6000.0,84,0.0,438630.0,6000.0

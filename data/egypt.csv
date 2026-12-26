@@ -1,0 +1,74 @@
+table,place,grade,treated_million_m3,stations
+20,Cairo,S,1440.5,4
+20,Alexandria,T,6,3
+20,Alexandria,S,382.5,17
+20,Alexandria,P,155.4,1
+20,Port Said,T,7.9,2
+20,Port Said,S,71.5,5
+20,Suez,S,71.2,2
+20,Damietta,T,0.1,1
+20,Damietta,S,108.6,25
+20,Dakahlia,S,226.4,54
+20,Sharkia,S,115.1,37
+20,Kalyoubia,T,1.2,3
+20,Kalyoubia,S,124.2,21
+20,Kafr El Sheikh,S,101.8,23
+20,Gharbia,S,182.6,40
+20,Gharbia,P,0.4,2
+20,Menoufia,S,138.5,27
+20,Behera,S,190,34
+20,Ismailia,S,76.5,8
+20,Giza,S,854.4,6
+20,Beni Suef,T,28.4,4
+20,Beni Suef,S,38.5,13
+20,Fayoum,S,85.1,27
+20,Menia,T,0.3,2
+20,Menia,S,58.6,12
+20,Asyout,T,60,7
+20,Asyout,S,13.9,6
+20,Asyout,P,4.5,1
+20,Suhag,T,33.6,5
+20,Suhag,S,45,8
+20,Qena,S,53.5,12
+20,Aswan,T,51.8,4
+20,Aswan,S,14,2
+20,Aswan,P,27.2,11
+20,Luxor,S,37.9,5
+20,Red Sea,T,15.2,1
+20,Red Sea,S,1.4,1
+20,Red Sea,P,3.5,3
+20,New Valley,P,31.8,24
+20,Matrouh,S,8.8,2
+20,North Sinai,T,0.1,1
+20,North Sinai,S,0,3
+20,North Sinai,P,0.4,1
+20,South Sinai,S,2.2,4
+20,South Sinai,P,5.1,7
+23,15 May,T,11,1
+23,New Cairo,T,120.4,2
+23,Badr,T,14.6,1
+23,Al Shorouk,T,31.8,2
+23,New Burj Al Arab,T,42,1
+23,North Gulf of Suez,S,19,1
+23,New Damietta and port,S,18.2,1
+23,New Mansoura,T,0.4,1
+23,New Salihia,S,9.9,1
+23,Tenth of Ramadan,T,140.9,2
+23,Tenth of Ramadan,S,69.4,2
+23,New Oboor,T,0.4,1
+23,Sadat,T,14.5,1
+23,Sadat,P,21.9,1
+23,New Nubaria,S,8,1
+23,6 October,T,109.5,2
+23,Hadayiq October,T,36.5,1
+23,Hadayiq October,S,5.5,1
+23,New Beni Suef,T,9.5,1
+23,New Fayoum,T,5.5,1
+23,New Minya,T,7.2,1
+23,New Minya,S,3.5,1
+23,New Sohag,T,4.4,1
+23,New Aswan,S,7.3,1
+23,New Toshka,S,1.8,1
+23,Tebah,T,3.3,1
+23,Tebah,S,7.3,2
+23,Matrouh tourist villages,T,8.2,4
