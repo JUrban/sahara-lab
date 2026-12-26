@@ -8,6 +8,7 @@ from manuscript import Book, ROOT
 import economics
 import reliability
 import roof
+import niger
 import research_pdf
 import website
 
@@ -21,6 +22,7 @@ def run():
     economics.build()
     reliability.build()
     roof.build()
+    niger.build()
     research_pdf.build(book)
     website.build(book)
 

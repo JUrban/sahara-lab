@@ -1,0 +1,149 @@
+{
+  "credit": "Sahara Lab item labels and check of the 2022 Recueil de fiches techniques, Ministère de l’Environnement et de la Lutte contre la Désertification, Niger. FCFA per hectare. See E63–70 and chapter 51. These are historic planning inputs.",
+  "sheets": [
+    {
+      "activity": "Agricultural half-moons",
+      "sheet": "1.5",
+      "source": "E63",
+      "stated_fcfa_per_ha": 273800,
+      "items_fcfa_per_ha": {
+        "layout": 8000,
+        "earthworks": 210000,
+        "level": 0,
+        "tools": 3500,
+        "protection": 300,
+        "amendment": 45000,
+        "supervision": 7000
+      }
+    },
+    {
+      "activity": "Pasture half-moons",
+      "sheet": "1.7",
+      "source": "E64",
+      "stated_fcfa_per_ha": 399200,
+      "items_fcfa_per_ha": {
+        "layout": 8000,
+        "earthworks": 210000,
+        "trees": 31300,
+        "delivery": 31300,
+        "tools": 3500,
+        "protection": 300,
+        "seed": 25000,
+        "spreading": 2000,
+        "replacement": 20800,
+        "guarding": 60000,
+        "supervision": 7000
+      }
+    },
+    {
+      "activity": "Zai pits",
+      "sheet": "1.4",
+      "source": "E65",
+      "stated_fcfa_per_ha": 255800,
+      "items_fcfa_per_ha": {
+        "earthworks": 200000,
+        "amendment": 45000,
+        "tools": 3500,
+        "protection": 300,
+        "supervision": 7000
+      }
+    },
+    {
+      "activity": "Agroforestry banks",
+      "sheet": "1.11",
+      "source": "E66",
+      "stated_fcfa_per_ha": 212700,
+      "items_fcfa_per_ha": {
+        "layout": 8000,
+        "earthworks": 96000,
+        "planting_holes": 4800,
+        "hire": 7500,
+        "trees": 9600,
+        "delivery": 9600,
+        "tools": 3500,
+        "protection": 300,
+        "replacement": 6400,
+        "guarding": 60000,
+        "supervision": 7000
+      }
+    },
+    {
+      "activity": "Silvopastoral banks",
+      "sheet": "1.12",
+      "source": "E67",
+      "stated_fcfa_per_ha": 245800,
+      "items_fcfa_per_ha": {
+        "layout": 8000,
+        "earthworks": 96000,
+        "planting_holes": 4800,
+        "scarification": 4000,
+        "trees": 9600,
+        "delivery": 9600,
+        "tools": 3500,
+        "protection": 300,
+        "replacement": 16000,
+        "guarding": 60000,
+        "seed": 25000,
+        "spreading": 2000,
+        "supervision": 7000
+      }
+    },
+    {
+      "activity": "Trenches",
+      "sheet": "1.13",
+      "source": "E68",
+      "stated_fcfa_per_ha": 336500,
+      "items_fcfa_per_ha": {
+        "planting_holes": 40000,
+        "hire": 12300,
+        "trees": 80000,
+        "delivery": 80000,
+        "replacement": 53400,
+        "tools": 3500,
+        "protection": 300,
+        "guarding": 60000,
+        "supervision": 7000
+      }
+    },
+    {
+      "activity": "Stone bunds",
+      "sheet": "1.15",
+      "source": "E69",
+      "stated_fcfa_per_ha": 355400,
+      "items_fcfa_per_ha": {
+        "layout": 8000,
+        "grading": 5000,
+        "collection": 15000,
+        "tools": 3500,
+        "protection": 300,
+        "hire": 45000,
+        "earthworks": 180000,
+        "planting_holes": 5000,
+        "trees": 10000,
+        "delivery": 10000,
+        "replacement": 6600,
+        "guarding": 60000,
+        "supervision": 7000
+      }
+    },
+    {
+      "activity": "Dune fixation",
+      "sheet": "2.1",
+      "source": "E70",
+      "stated_fcfa_per_ha": 564720,
+      "items_fcfa_per_ha": {
+        "screen": 195000,
+        "trees": 62500,
+        "tools": 3500,
+        "protection": 300,
+        "delivery": 18750,
+        "planting": 18750,
+        "seed": 40000,
+        "repair": 129000,
+        "replacement": 29920,
+        "supervision": 7000,
+        "guarding": 60000
+      }
+    }
+  ]
+}

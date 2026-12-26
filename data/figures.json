@@ -631,6 +631,34 @@
     ],
     "note": "100 m² roof, 75% recovery and annual demand of 12,000 litres. A repeated monthly pattern cannot predict an actual drought. [E48]"
   },
+  "51": {
+    "type": "Renewal tests",
+    "title": "One thousand hectares of earthworks",
+    "unit": "Five-year programme spending in thousands of US dollars",
+    "series": [
+      [
+        "Guide schedule",
+        949.4
+      ],
+      [
+        "10 days / half input",
+        916.7
+      ],
+      [
+        "25 days / two years",
+        1078
+      ],
+      [
+        "25 days / annual",
+        1136.9
+      ],
+      [
+        "100 days / annual",
+        1547.7
+      ]
+    ],
+    "note": "Illustrative cases in the comparison table. The full programme also includes 300 ha of regrowth, access, training and monitoring."
+  },
   "00": {
     "type": "Editorial judgement",
     "title": "What would we do next?",

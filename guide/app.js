@@ -53,7 +53,7 @@ const cases=[
  calc([g,gc,a,b,c,d,m,r,y,x,q]){
   const area=g+a+b+c+d,trees=g*gc,works=(a*448+b*418+c*581+d*653)*m,up=works*r/100*y,all=trees+works+up+x,good=area*q/100;
   return [[['Treated land',ha(area)],['Regrowth, five years',money(trees)],['Earthwork setup',money(works)],['Earthwork upkeep',money(up)],['Shared costs',money(x)],['Full package',money(all)],['Qualifying land',ha(good)],['Cost per qualifying ha',good?money(all/good):'None qualify']], 'Assume distinct land for each treatment. The qualifying share is illustrative. Compare each method with local controls. Land purchases are excluded.']
- },how:'Regrowth uses $20/ha in reported protection labour plus an assumed $80/ha for other field work over five years. The setup rates of $448, $418, $581 and $653/ha come from the Niger assessment. Apply the multiplier and annual upkeep only to earthworks. Enter shared costs once.'
+ },how:'Regrowth uses $20/ha in reported protection labour plus an assumed $80/ha for other field work over five years. The setup rates of $448, $418, $581 and $653/ha come from the Niger assessment. Apply the multiplier and annual upkeep only to earthworks. Some packages include guarding and replacement. Check overlap and price recurring pit work separately. See research chapter 51. Enter shared costs once.'
 },
 {
  name:'Salt',title:'How fast does salt enter the root zone?',page:20,

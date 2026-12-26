@@ -153,7 +153,9 @@ Use dated work records confirmed by residents, independent spot checks and repea
 
 ## Compare five years of care on the same basis
 
-The 2024 Niger assessment uses 2022 government establishment figures and assumes annual maintenance of 12%. The table applies that rate to the original cost in each of four subsequent years. Values are rounded US dollars per hectare, undiscounted, with unchanged prices. They illustrate the implication of an assumption, separate from the local bids and household examples above. [A17]
+The 2024 Niger assessment uses 2022 government establishment figures and assumes annual maintenance of 12%. The table applies that rate to the original cost in each of four subsequent years. Niger’s technical sheets already include replacement and guarding in some packages. The zaï sheet, meanwhile, calls for reopening after a year. Chapter 51 checks what this can do to a blanket allowance. [E64] [E65] [E69]
+
+Values are rounded US dollars per hectare, undiscounted, with unchanged prices. They illustrate the implication of an assumption, separate from the local bids and household examples above. [A17]
 
 | Treatment | Establishment | Five years at 12% | Five years at 25% |
 |---|---|---|---|

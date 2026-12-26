@@ -49,7 +49,7 @@ def validate_web():
         ids=dom.xpath('//*[@id]/@id')
         assert len(set(ids))==len(ids),path
         assert dom.get("lang")=="en"
-        assert len(dom.xpath("//title"))==1
+        assert len(dom.xpath("//head/title"))==1
         assert dom.xpath('//meta[@name="viewport"]')
         assert not dom.xpath('//img[not(@alt)]')
         assert not dom.xpath('//a[not(@href)]')

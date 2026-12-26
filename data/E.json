@@ -494,5 +494,69 @@
     "title": "Enhancing understanding of vulnerability to climate change in rural territories of Tunisia, from local perceptions to a quantitative assessment",
     "url": "https://doi.org/10.3389/frwa.2026.1750579",
     "note": "Rihana in Sidi Bouzid. Methods, 52 households in two territorial units and the discussion of water access including charges per 6 m³ of purchased water. Household context, not a municipal tariff."
+  },
+  {
+    "id": "E63",
+    "author": "Ministère de l’Environnement et de la Lutte contre la Désertification, Niger",
+    "year": "2022",
+    "title": "Recueil de fiches techniques, 1.5 Demi-lune agricole",
+    "url": "https://niger-gdte.net/books/1-techniques-mecaniques-de-conservation-des-eaux-et-des-solsdefense-et-restauration-des-sols/page/15-demi-lune-agricole",
+    "note": "Per-hectare investment table, planned density, organic matter, maintenance and duration, sections 5–7. The table rounds the mass of amendment."
+  },
+  {
+    "id": "E64",
+    "author": "Ministère de l’Environnement et de la Lutte contre la Désertification, Niger",
+    "year": "2022",
+    "title": "Recueil de fiches techniques, 1.7 Demi-lune sylvopastorale",
+    "url": "https://niger-gdte.net/books/1-techniques-mecaniques-de-conservation-des-eaux-et-des-solsdefense-et-restauration-des-sols/page/17-demi-lune-sylvopastorale",
+    "note": "Per-hectare table, 313 plants, seeding, replacement and three years of guarding. The replacement unit heading requires local clarification."
+  },
+  {
+    "id": "E65",
+    "author": "Ministère de l’Environnement et de la Lutte contre la Désertification, Niger",
+    "year": "2022",
+    "title": "Recueil de fiches techniques, 1.4 Zaï agricole",
+    "url": "https://niger-gdte.net/books/1-techniques-mecaniques-de-conservation-des-eaux-et-des-solsdefense-et-restauration-des-sols/page/14-zai-agricole",
+    "note": "Per-hectare table, labour and manure, followed by a one-year service life and a need to reopen pits."
+  },
+  {
+    "id": "E66",
+    "author": "Ministère de l’Environnement et de la Lutte contre la Désertification, Niger",
+    "year": "2022",
+    "title": "Recueil de fiches techniques, 1.11 Banquette sylvo-agricole",
+    "url": "https://niger-gdte.net/books/1-techniques-mecaniques-de-conservation-des-eaux-et-des-solsdefense-et-restauration-des-sols/page/111-banquette-sylvo-agricole",
+    "note": "One planting line per bank. Per-hectare spending, replacement and guarding, and stated functional duration."
+  },
+  {
+    "id": "E67",
+    "author": "Ministère de l’Environnement et de la Lutte contre la Désertification, Niger",
+    "year": "2022",
+    "title": "Recueil de fiches techniques, 1.12 Banquette sylvopastorale",
+    "url": "https://niger-gdte.net/books/1-techniques-mecaniques-de-conservation-des-eaux-et-des-solsdefense-et-restauration-des-sols/page/112-banquette-sylvo-pastorale",
+    "note": "Per-hectare costs of a pastoral bank, seed and care. Longer life is conditional on maintenance."
+  },
+  {
+    "id": "E68",
+    "author": "Ministère de l’Environnement et de la Lutte contre la Désertification, Niger",
+    "year": "2022",
+    "title": "Recueil de fiches techniques, 1.13 Tranchée Nardi",
+    "url": "https://niger-gdte.net/books/1-techniques-mecaniques-de-conservation-des-eaux-et-des-solsdefense-et-restauration-des-sols/page/113-tranchee-nardi",
+    "note": "Trench example. Costs include machine work, plants and follow-up. Match the specification before comparing to another type of plough."
+  },
+  {
+    "id": "E69",
+    "author": "Ministère de l’Environnement et de la Lutte contre la Désertification, Niger",
+    "year": "2022",
+    "title": "Recueil de fiches techniques, 1.15 Cordon pierreux",
+    "url": "https://niger-gdte.net/books/1-techniques-mecaniques-de-conservation-des-eaux-et-des-solsdefense-et-restauration-des-sols/page/115-cordon-pierreux",
+    "note": "Cost per hectare with three truck journeys and two different printed rates for work marked H/J. Resolve labour units before using the rate."
+  },
+  {
+    "id": "E70",
+    "author": "Ministère de l’Environnement et de la Lutte contre la Désertification, Niger",
+    "year": "2022",
+    "title": "Recueil de fiches techniques, 2.1 Fixation de dunes en milieu semi-aride",
+    "url": "https://niger-gdte.net/books/2-techniques-biologiques-de-conservation-des-eaux-et-des-solsdefense-et-restauration-des-sols/page/21-fixation-de-dunes-en-milieu-semi-aride",
+    "note": "Investment column including repairs, replacement and guarding. The ministry’s duration statement is conditional, with no measured survival curve."
   }
 ]
