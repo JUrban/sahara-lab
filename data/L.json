@@ -1,0 +1,354 @@
+[
+  {
+    "id": "L01",
+    "title": "Management of introduced Prosopis species: Can economic exploitation control an invasive species?",
+    "author": "D. Geesing, M. Al-Khawlani and M. L. Abba",
+    "year": "2004",
+    "url": "https://www.fao.org/4/y5507e/y5507e11.htm",
+    "note": "Unasylva, section on Lake Chad. Historical origin hypothesis, wood stock and annual increment estimates, gross return and the milling project."
+  },
+  {
+    "id": "L02",
+    "title": "Contribution à l’état des connaissances de quelques plantes envahissantes au Niger",
+    "author": "A. Amani and S. Barmo, INRAN",
+    "year": "2010",
+    "url": "https://ne.chm-cbd.net/sites/ne/files/2020-02/Plantes-envahissantes-au-niger.pdf",
+    "note": "Section 3.1.1. Accounts from Diffa and the Aïr and Ténéré reserve, including local uses and concerns."
+  },
+  {
+    "id": "L03",
+    "title": "Le développement du lac Tchad : situation actuelle et futurs possibles",
+    "author": "J. Lemoalle and G. Magrin, editors, IRD",
+    "year": "2014",
+    "url": "https://horizon.documentation.ird.fr/exl-doc/pleins_textes/divers16-01/010063404.pdf",
+    "note": "Chapter I-4, pp. 101–103. Uncertainty over origins, charcoal at N’gortogol, livelihoods and inundation of the northern basin."
+  },
+  {
+    "id": "L04",
+    "title": "Sudan fifth national report to the Convention on Biological Diversity",
+    "author": "Republic of Sudan",
+    "year": "2014",
+    "url": "https://sd.chm-cbd.net/sites/sd/files/2022-05/Sudan%20Fifth%20National%20Report%20PDF.pdf",
+    "note": "Section 5.1.1 and account of control efforts around p. 67. Food for work, costs at Tokar and New Halfa and failures of follow-up."
+  },
+  {
+    "id": "L05",
+    "title": "Rapport sur l’état de conservation de la Réserve naturelle de l’Aïr et du Ténéré",
+    "author": "République du Niger, Direction générale des eaux et forêts",
+    "year": "2024",
+    "url": "https://whc.unesco.org/document/205569",
+    "note": "Report to the World Heritage Centre, p. 6. Work near Iférouane in 2023 and uses of removed material."
+  },
+  {
+    "id": "L06",
+    "title": "Mesquite Risk Mapping and Assessment in Tokar Delta-Eastern Sudan",
+    "author": "H. Nawata, B. Hoshino and A. Karamalla",
+    "year": "2013",
+    "url": "https://catalog.ihsn.org/citations/54151",
+    "note": "Abstract in the IHSN catalogue. Historical introductions, species and two estimates of expansion in the delta."
+  },
+  {
+    "id": "L07",
+    "title": "Disintegration of the genus Prosopis L. (Leguminosae, Caesalpinioideae, mimosoid clade)",
+    "author": "C. E. Hughes and colleagues",
+    "year": "2022",
+    "url": "https://phytokeys.pensoft.net/issue/3247/pdf/816504",
+    "note": "PhytoKeys 205, pp. 147–189. Genetic evidence, separate lineages and revised names in the taxonomic treatment."
+  },
+  {
+    "id": "L08",
+    "title": "Experimental prosopis management practices and grassland restoration in three Eastern African countries",
+    "author": "R. Eschen and colleagues",
+    "year": "2023",
+    "url": "https://link.springer.com/article/10.1186/s43170-023-00163-5",
+    "note": "Plot design, figure 2 and treatment results. Kenyan exception at 33 months, labour and vegetation outcomes."
+  },
+  {
+    "id": "L09",
+    "title": "Prosopis juliflora management and grassland restoration in Baringo County, Kenya: Opportunities for soil carbon sequestration and local livelihoods",
+    "author": "R. Eschen and colleagues",
+    "year": "2021",
+    "url": "https://besjournals.onlinelibrary.wiley.com/doi/10.1111/1365-2664.13854",
+    "note": "Sections 2.2–2.4 and tables 1–2. Financial scenarios, assumed population budget, carbon and biomass units."
+  },
+  {
+    "id": "L10",
+    "title": "Invasion of Prosopis juliflora and local livelihoods: Case study from the Lake Baringo area of Kenya",
+    "author": "E. Mwangi and B. Swallow",
+    "year": "2005",
+    "url": "https://apps.worldagroforestry.org/downloads/Publications/PDFS/WP13657.pdf",
+    "note": "World Agroforestry Centre working paper 3. Methods, substituted respondents, firewood values and preferences for removal."
+  },
+  {
+    "id": "L11",
+    "title": "Spatial Evolution of Prosopis Invasion and its Effects on LULC and Livelihoods in Baringo, Kenya",
+    "author": "P. R. Mbaabu and colleagues",
+    "year": "2019",
+    "url": "https://www.mdpi.com/2072-4292/11/10/1217",
+    "note": "Land cover estimates at seven-year intervals from 1988 to 2016, changes by prior land cover class."
+  },
+  {
+    "id": "L12",
+    "title": "Charcoal production from invasive Prosopis juliflora in Baringo County, Kenya",
+    "author": "G. Koech and colleagues, CIFOR-ICRAF",
+    "year": "2021",
+    "url": "https://www.cifor-icraf.org/publications/pdf_files/brief/8334-SWB-Brief-4.pdf",
+    "note": "Sustainable Woodfuel Brief 4. Ranking of benefits by women and men, timing of production and household labour."
+  },
+  {
+    "id": "L13",
+    "title": "National Strategy and Action Plan for Control of Prosopis juliflora (Mathenge) in Kenya 2025–2035",
+    "author": "Republic of Kenya, State Department for Forestry",
+    "year": "2025",
+    "url": "https://www.forestry.go.ke/sites/default/files/2026-02/Prosopis%20Strategy-%20Final%20%282%29.pdf",
+    "note": "Strategic interventions around section 3.4.4. Identification of threatened assets, participatory prioritisation and safeguards."
+  },
+  {
+    "id": "L14",
+    "title": "Economic impacts of Prosopis spp. invasions on dryland ecosystem services in Ethiopia and Kenya: Evidence from choice experimental data",
+    "author": "K. Bekele and colleagues",
+    "year": "2018",
+    "url": "https://www.sciencedirect.com/science/article/pii/S0140196318304245",
+    "note": "Published highlights report stated contributions from households for biodiversity and water in Baringo. Compare the unit in the later management model."
+  },
+  {
+    "id": "L15",
+    "title": "Water abstraction of invasive Prosopis juliflora and native Senegalia senegal trees: A comparative study in the Great Rift Valley Area, Ethiopia",
+    "author": "H. Shiferaw and colleagues",
+    "year": "2023",
+    "url": "https://www.sciencedirect.com/science/article/pii/S0048969722079360",
+    "note": "Abstract and section 2.4. Sap flow observations, scaling to stand densities, daily volumes and annual depths."
+  },
+  {
+    "id": "L16",
+    "title": "Restoration of degraded grasslands, but not invasion by Prosopis juliflora, avoids trade-offs between climate change mitigation and other ecosystem services",
+    "author": "P. R. Mbaabu and colleagues",
+    "year": "2020",
+    "url": "https://repository.chuka.ac.ke/bitstreams/0ce57e1e-890d-4f50-afd8-a433e44117e2/download",
+    "note": "Scientific Reports 10, 20391, table 1. Habitat means, plot numbers, sampling units and significance groups."
+  },
+  {
+    "id": "L17",
+    "title": "Crise et développement. La région du lac Tchad à l’épreuve de Boko Haram",
+    "author": "G. Magrin and M.-A. Pérouse de Montclos, editors, AFD",
+    "year": "2018",
+    "url": "https://www.afd.fr/sites/default/files/2018-04-04-52-06/crise-developpement-lac-tchad-boko-haram.pdf",
+    "note": "Page 170. Flooded centre of the northern basin in 2017, dead trees and persistent woody belts on island shores."
+  },
+  {
+    "id": "L18",
+    "title": "Project Performance Assessment Report, China, Second Loess Plateau Watershed Rehabilitation Project, Xiaolangdi Multipurpose Projects I and II and Tarim Basin II Project",
+    "author": "Independent Evaluation Group, World Bank",
+    "year": "2007",
+    "url": "https://ieg.worldbankgroup.org/sites/default/files/Data/reports/PPAR-41122-P003562-China_Loess_Xiaolangdi_Tarim.pdf",
+    "note": "Report 41122. Chapter 2, especially paragraphs 2.11–2.22, 2.30–2.40 and box 1. Field interviews, scope, costs and attribution."
+  },
+  {
+    "id": "L19",
+    "title": "ICR Review, Loess Plateau Watershed Rehabilitation Project",
+    "author": "Operations Evaluation Department, World Bank",
+    "year": "2003",
+    "url": "https://documents.worldbank.org/curated/en/384291474510593072/pdf/000020051-20140612064833.pdf",
+    "note": "ICRR11514. Actual cost, sections 3–5 on first project production, earthworks and sediment structures."
+  },
+  {
+    "id": "L20",
+    "title": "Farmers’ Attitudes and Perceptions and the Effects of the Grain for Green Project in China: A Case Study in the Loess Plateau",
+    "author": "X. Li and colleagues",
+    "year": "2022",
+    "url": "https://www.mdpi.com/2073-445X/11/3/409",
+    "note": "Sections 2.1–2.2 and 3.1. Subsidy schedules, sampling descriptions, satisfaction and future participation in two counties."
+  },
+  {
+    "id": "L21",
+    "title": "Stakeholders’ Perceptions towards Land Restoration and Its Impacts on Ecosystem Services: A Case Study in the Chinese Loess Plateau",
+    "author": "H. Chen and colleagues",
+    "year": "2022",
+    "url": "https://www.mdpi.com/2073-445X/11/11/2076/pdf?version=1668989511",
+    "note": "Study area climate and 2021 survey of 150 respondents across five groups in Yan’an."
+  },
+  {
+    "id": "L22",
+    "title": "Revegetation Does Not Decrease Water Yield in the Loess Plateau of China",
+    "author": "B. Zhang and colleagues",
+    "year": "2022",
+    "url": "https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2022GL098025",
+    "note": "Sections 3.1–3.3 and figure 2. Trends in measured flows, precipitation, estimated water yield and modelled feedback."
+  },
+  {
+    "id": "L23",
+    "title": "Identification of climate variables dominating streamflow generation and quantification of streamflow decline in the Loess Plateau, China",
+    "author": "J. Zhang and colleagues",
+    "year": "2020",
+    "url": "https://www.sciencedirect.com/science/article/abs/pii/S0048969720314480",
+    "note": "Abstract and methods. Partial least squares regression across 16 catchments and attribution against a 1961–79 reference."
+  },
+  {
+    "id": "L24",
+    "title": "The Joint Effects of Precipitation Gradient and Afforestation on Soil Moisture across the Loess Plateau of China",
+    "author": "Q. Zhang and colleagues",
+    "year": "2019",
+    "url": "https://www.mdpi.com/1999-4907/10/3/285",
+    "note": "Fifteen paired sites. Depth profiles, native grassland baseline and regional rainfall gradients."
+  },
+  {
+    "id": "L25",
+    "title": "Best Practices for Land Degradation Control in Dryland Areas of China",
+    "author": "X. Li, J. Lei and X. Xu, technology case compilers",
+    "year": "2007–08",
+    "url": "https://wocat.net/documents/94/Best_Practices_for_LDC_in_Western_China.pdf",
+    "note": "Shapotou railway and Taklamakan highway case sheets, pp. 25–28 and 33–36. Historical establishment and maintenance costs, layouts and water quota."
+  },
+  {
+    "id": "L26",
+    "title": "Stable Isotopic Analysis on Water Utilization of Two Xerophytic Shrubs in a Revegetated Desert Area: Tengger Desert, China",
+    "author": "L. Huang and Z. Zhang",
+    "year": "2015",
+    "url": "https://www.mdpi.com/2073-4441/7/3/1030",
+    "note": "2013 sampling of rain, soil and plant water across four establishment dates, and estimated seasonal uptake."
+  },
+  {
+    "id": "L27",
+    "title": "Long-term effects of restoration on soil hydraulic properties in revegetation-stabilized desert ecosystems",
+    "author": "X.-P. Wang and colleagues",
+    "year": "2007",
+    "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2007GL031725",
+    "note": "Sites up to 51 years after planting, including measurements of saturated hydraulic conductivity."
+  },
+  {
+    "id": "L28",
+    "title": "Is the Taklimakan Desert Highway Shelterbelt Sustainable to Long-Term Drip Irrigation with High Saline Groundwater?",
+    "author": "J. Zhang and colleagues",
+    "year": "2016",
+    "url": "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0164106",
+    "note": "Site, climate, irrigation cycles, salinity measurement and figures 4–7. Discussion of water per plant and seasonal leaching."
+  },
+  {
+    "id": "L29",
+    "title": "Long-Term Changes in Shelterbelt Stability Along the Taklimakan Desert Highway Revealed by Landsat Observations",
+    "author": "S. Wang and colleagues",
+    "year": "2026",
+    "url": "https://www.mdpi.com/2072-4292/18/16/2725",
+    "note": "Middle section of about 180 km. Reconstruction for 2005–25 and proposed explanations for early losses and recovery."
+  },
+  {
+    "id": "L30",
+    "title": "Ecologic Service, Economic Benefits, and Sustainability of the Man-Made Ecosystem in the Taklamakan Desert",
+    "author": "C. Li and colleagues",
+    "year": "2022",
+    "url": "https://www.frontiersin.org/journals/environmental-science/articles/10.3389/fenvs.2022.813932/full",
+    "note": "Review of the 436 km shelterbelt, mechanical barriers, groundwater levels, salt movement and irrigation costs before the solar conversion."
+  },
+  {
+    "id": "L31",
+    "title": "Solar panels power afforestation in Xinjiang desert",
+    "author": "Y. Niu, Dialogue Earth",
+    "year": "2024",
+    "url": "https://dialogue.earth/en/digest/solar-panels-power-afforestation-in-xinjiang-desert/",
+    "note": "Reported area, energy conversion and limits of publicly available withdrawal figures."
+  },
+  {
+    "id": "L32",
+    "title": "A dryland re-vegetation in northern China: Success or failure? Quick transitions or long lags?",
+    "author": "N. Chen and colleagues",
+    "year": "2019",
+    "url": "https://esajournals.onlinelibrary.wiley.com/doi/10.1002/ecs2.2678",
+    "note": "Shapotou station records of shrub and grass cover, 1957–2005. Estimated crust development and late shift in dominance."
+  },
+  {
+    "id": "L33",
+    "title": "Stable isotope analysis reveals prolonged drought stress in poplar plantation mortality of the Three-North Shelter Forest in Northern China",
+    "author": "S. Sun and colleagues",
+    "year": "2018",
+    "url": "https://www.sciencedirect.com/science/article/abs/pii/S0168192317306846",
+    "note": "Zhangbei County. Reported damage, local climate, tree rings, groundwater depth and inferred plant water sources."
+  },
+  {
+    "id": "L34",
+    "title": "Deep soil water deficit causes Populus simonii Carr degradation in the three north shelterbelt region of China",
+    "author": "X. Liang and colleagues",
+    "year": "2022",
+    "url": "https://agris.fao.org/search/en/records/65dfb50963b8185d9cae2a53",
+    "note": "AGRIS abstract. Five levels of degradation and contrasting shallow and deep water storage in 2018–21."
+  },
+  {
+    "id": "L35",
+    "title": "Guardians of the greenery in the Sea of Death",
+    "author": "Xinhua, Su Chuanyi, Jiang Wenyao and Yang Yu",
+    "year": "2017",
+    "url": "https://fms.news.cn/swf/2017qmtt/1_12_2017_fszs/index.html",
+    "note": "Chinese field report, 12 January. Construction history, testimony from the staff of well house 8, work and isolation."
+  },
+  {
+    "id": "L36",
+    "title": "État de conservation des Réserves naturelles de l’Aïr et du Ténéré, Niger",
+    "author": "UNESCO World Heritage Centre",
+    "year": "2026",
+    "url": "https://whc.unesco.org/fr/soc/4997",
+    "note": "Issues presented in 2026, item 1.7. Areas reported for natural regeneration and treatment of degraded land."
+  },
+  {
+    "id": "L37",
+    "title": "Responses of Ground Water Level to Pumping Water of the Tarim Desert Highway Shelterbelt Project",
+    "author": "J. Fan and colleagues",
+    "year": "2013",
+    "url": "https://iac.iacademic.info/nxtb/EN/10.11924/j.issn.1000-6850.2012-1143",
+    "note": "Abstract. Single-well pumping trial, two stress periods and recovery at well 69."
+  },
+  {
+    "id": "L38",
+    "title": "Green hope in the desert, a visit to China’s first zero-carbon desert highway",
+    "author": "Central Commission for Discipline Inspection and National Commission of Supervision, via Xinhua",
+    "year": "2024",
+    "url": "https://www.news.cn/politics/20240715/c38b547a38f749acad5952c379438d79/c.html",
+    "note": "Chinese report of 15 July. Operator accounts of solar conversion, number of stations and changes to living conditions."
+  },
+  {
+    "id": "L39",
+    "title": "Long-term water balance variation after revegetation on the southeastern edge of the Tengger Desert",
+    "author": "Z.-S. Zhang and colleagues",
+    "year": "2021",
+    "url": "https://www.sciencedirect.com/science/article/pii/S1470160X21008815",
+    "note": "Section 2.2 and table 1. Three lysimeters, gaps, mortality, a temporary change to the control and rainfall partition."
+  },
+  {
+    "id": "L40",
+    "title": "Irrigation with saline water on sands in the interior of the Taklamakan Desert",
+    "author": "X. Xu, B. Li and X. Wang",
+    "year": "2006",
+    "url": "https://files.sciengine.com/pdfs/0023-074X/822A23B81AF04CC4B4F3941191831A35.pdf",
+    "note": "Chinese Science Bulletin supplement. Local groundwater depth and early experimental irrigation amounts expressed per square metre."
+  },
+  {
+    "id": "L41",
+    "title": "Sediment yield reduction associated with land use changes and check dams in a catchment of the Loess Plateau, China",
+    "author": "G. Zhao and colleagues",
+    "year": "2017",
+    "url": "https://www.sciencedirect.com/science/article/abs/pii/S0341816216301801",
+    "note": "Huangfuchuan sediment delivery model calibrated with river and dam observations. Separate and combined scenarios."
+  },
+  {
+    "id": "L42",
+    "title": "Water constraints enhanced by revegetation while alleviated by increased precipitation on China’s water-dominated Loess Plateau",
+    "author": "J. Zhou and colleagues",
+    "year": "2024",
+    "url": "https://www.sciencedirect.com/science/article/pii/S0022169424011272",
+    "note": "Correlation indices for water and energy constraints on evapotranspiration, 1982–2015."
+  },
+  {
+    "id": "L43",
+    "title": "Using check dam deposits to investigate recent changes in sediment yield in the Loess Plateau, China",
+    "author": "T. Zhao and colleagues",
+    "year": "2017",
+    "url": "https://www.sciencedirect.com/science/article/abs/pii/S0921818116303332",
+    "note": "Nianyangou deposit and inferred sediment production in three phases over 1960–90."
+  },
+  {
+    "id": "L44",
+    "title": "A green dialogue between the Sahara and the Taklamakan",
+    "author": "Xinhua",
+    "year": "2023",
+    "url": "https://www.news.cn/politics/2023-07/04/c_1129731751.htm",
+    "note": "Chinese report of 4 July, section two. Visiting African participants, the couple at well house 12 and discussion of plant seasonality."
+  }
+]
