@@ -358,3 +358,24 @@ caption{text-align:left;font-size:.9rem;margin-bottom:.6em}
  .rainboard .note{font-size:.81rem}
 }
 
+
+.roofzone{margin-top:3em;padding-top:3.6em;border-top:1px solid var(--line)}
+.pickers input{display:block;width:100%;font-size:1rem;font-weight:400;margin-top:.5em;border-radius:4px;border:1px solid #81978e;background:#fff;padding:.7em}
+#rooferror,.checksource{color:var(--rust);font-weight:700}
+#rooferror{padding:1.3rem;background:var(--sand)}
+#roofresults{display:grid;grid-template-columns:1fr 1fr;gap:3%;margin-top:1.75em}
+#roofresults article{padding:1.65em;border-top:4px solid var(--a);background:white;font-size:.97em}
+#roofresults article+article{border-color:var(--b)}
+#roofresults h3{font-size:1.5em;margin-bottom:.85em}
+.delivered{font:400 1.9em/1.3 var(--serif)}
+.delivered small{font:400 1rem/1.5 DM;color:var(--muted)}
+.roofmeter{background:var(--sand);height:10px;margin:.75em 0 1.4em}
+.roofmeter span{display:block;height:100%;background:var(--a)}
+#roofresults article+article .roofmeter span{background:var(--b)}
+.roofzone .note{margin-block:1.4em;max-width:86ch}
+#roofledger .scrollable{margin-bottom:1.85em}
+@media(max-width:720px){
+ #roofresults{grid-template-columns:minmax(0,1fr);gap:1.4em}
+ #roofresults article{padding:1em}
+}
+

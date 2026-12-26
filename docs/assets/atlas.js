@@ -50,6 +50,7 @@
     const first=get('station-a'), second=get('station-b'), unit=get("units");
     const here=new URLSearchParams(location.search);
     let current;
+    const roof=host.SaharaRoof?.init();
     function choose(a,b){
       first.value=lookup.has(a)?a:"40190";
       second.value=lookup.has(b)?b:"61223";
@@ -58,6 +59,7 @@
     function draw(){
       current=compare(lookup.get(first.value),lookup.get(second.value));
       const {a,b,overlap,ratio,quality,close}=current;
+      if(roof)roof(current);
       const badge=(name,s)=>'<span class="dot-'+name+'">'+name.toUpperCase()+'</span> '+s.city;
       const summary=(title,n,info)=>'<div><span>'+title+'</span><strong>'+n+'</strong><small>'+info+'</small></div>';
       get('pair-stats').innerHTML=summary(badge("a",a), f(a.year/10)+' mm','Annual sum')+

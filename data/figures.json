@@ -607,6 +607,30 @@
     ],
     "note": "Annual precipitation totals within 10% for each pair. Calculated from JMA station normals. [E48]"
   },
+  "50": {
+    "type": "Cistern experiment",
+    "title": "The same annual target, a different tank",
+    "unit": "Minimum usable litres with monthly netting",
+    "series": [
+      [
+        "Beer Sheva / summer",
+        8195
+      ],
+      [
+        "Timbuktu / summer",
+        4120
+      ],
+      [
+        "Beer Sheva / winter",
+        3040
+      ],
+      [
+        "Timbuktu / winter",
+        9117.5
+      ]
+    ],
+    "note": "100 m² roof, 75% recovery and annual demand of 12,000 litres. A repeated monthly pattern cannot predict an actual drought. [E48]"
+  },
   "00": {
     "type": "Editorial judgement",
     "title": "What would we do next?",

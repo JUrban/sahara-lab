@@ -192,6 +192,7 @@ def render():
         data.append(dict(city=s.city,country=s.country,id=s.id,altitude=s.raw["elevation_m"],p=s.p,t=s.t,
                          review=s.review,xy=coordinate(s.raw["longitude"],s.raw["latitude"])))
     page=(TEMPLATES/'atlas.html').read_text(encoding='utf-8')
+    page=page.replace('@CISTERN@',(TEMPLATES/'cistern.html').read_text(encoding="utf-8"))
     return (page.replace('@POINTS@',json.dumps(data,ensure_ascii=False,separators=(",",":")).replace("<", r"\u003c"))
             .replace('@PICK@',''.join(choices)).replace('@MAP@',locator()).replace('@DATA@',''.join(rows)))
 

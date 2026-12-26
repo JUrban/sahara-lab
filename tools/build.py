@@ -7,6 +7,7 @@ import os
 from manuscript import Book, ROOT
 import economics
 import reliability
+import roof
 import research_pdf
 import website
 
@@ -19,6 +20,7 @@ def run():
     subprocess.run([sys.executable,str(ROOT/'guide'/'print.py')],check=True,cwd=ROOT,env=env)
     economics.build()
     reliability.build()
+    roof.build()
     research_pdf.build(book)
     website.build(book)
 

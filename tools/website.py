@@ -104,6 +104,8 @@ def chapter_html(ch, following, book):
         extra = '<div class="actions"><a class="btn primary" href="explorer.html?calc=town-scenarios#lab">Test the town ↗</a><a class="under" href="data/two-outages.csv" download>Daily ledger ↓</a><a class="under" href="data/outages.csv" download>Outage tests ↓</a></div>'
     if ch.num in ("49","50"):
         extra = '<div class="actions"><a class="btn primary" href="atlas.html">Compare stations ↗</a><a class="under" href="data/station-months.csv" download>All months ↓</a><a class="under" href="data/station-pairs.csv" download>Station pairs ↓</a></div>'
+    if ch.num=="50":
+        extra = '<div class="actions"><a class="btn primary" href="atlas.html#cistern">Try the roof experiment ↗</a><a class="under" href="data/roof-service.csv" download>2,295 cases ↓</a><a class="under" href="data/roof-months.csv" download>Monthly ledgers ↓</a></div>'
     content = [f"""<article id="{ch.anchor}" class="chapter">
 <div class="eyebrow">Ch. {ch.num} &nbsp;/&nbsp; {esc(ch.region)}</div>
 <h2>{esc(ch.title)}</h2>
@@ -201,7 +203,7 @@ def build(book):
     atlas.export()
     station_page=page("Sahara Lab | Station atlas",
                 "Compare monthly temperatures and precipitation at 51 stations in northern Africa, the Sahel and Israel.",
-                atlas.render(),["atlas"],"atlas")
+                atlas.render(),["roof","atlas"],"atlas")
     (DOCS/"atlas.html").write_text(station_page,encoding="utf-8")
     print(book.summary())
 

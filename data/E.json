@@ -454,5 +454,45 @@
     "title": "Sudan submission, WMO 1991–2020 normals, Region I archive",
     "url": "https://www.nodc.noaa.gov/archive/arc0216/0253808/2.2/data/0-data/Region-1-WMO-Normals-9120/Sudan/CSV/",
     "note": "Atbara_62680.csv listed in the public archive and in the regional explanatory notes, accession 0253808, version 2.2. Directory checked only. The contents of the station CSV could not be verified in this review."
+  },
+  {
+    "id": "E58",
+    "author": "Khaled Bedoui and Raffael Känzig, ANME / ACTE",
+    "year": "2024",
+    "title": "Guide de gestion des eaux pluviales en milieu urbain",
+    "url": "https://www.anme.tn/sites/default/files/2025-02/Guide%20gestion%20des%20eaux%20pluviales%20en%20milieu%20urbain.pdf#page=81",
+    "note": "Tunisian urban rainwater guidance. See the Sfax example and pp. 81–84, especially tables 8–10. Chapter 50 checks the 100 mm roof calculation and visible price subtotals rather than adopting them uncritically."
+  },
+  {
+    "id": "E59",
+    "author": "T. Lepota and N. Armitage",
+    "year": "2025",
+    "title": "The prospects for rainwater harvesting at the University of Cape Town",
+    "url": "https://doi.org/10.17159/wsa/2025.v51.i2.4110",
+    "note": "Introduction, performance criteria, storage models and campus examples. Distinguish volume supplied and periods fully served. Our monthly ordering tests are separate illustrations."
+  },
+  {
+    "id": "E60",
+    "author": "Ayat Hazaymeh and Jens Lange",
+    "year": "2026",
+    "title": "Effect of rainfall variability and temporal resolution on rainwater harvesting tank sizing in a case study from Jordan and Germany",
+    "url": "https://doi.org/10.1007/s43832-026-00344-z",
+    "note": "Abstract, including the AGRIS record, and indexed results for different rainfall records and collection relative to demand. The ten-station study used daily records from 1987–2018."
+  },
+  {
+    "id": "E61",
+    "author": "Richard M. Vogel and Jery R. Stedinger",
+    "year": "1987",
+    "title": "Generalized storage–reliability–yield relationships",
+    "url": "https://doi.org/10.1016/0022-1694(87)90184-3",
+    "note": "Introduction to mass curves and the sequent peak algorithm. A simulated reliability distribution is a different task from the cyclic deficit arithmetic in chapter 50."
+  },
+  {
+    "id": "E62",
+    "author": "Nesrine Kadri, Sihem Jebari and Naceur Mahdhi",
+    "year": "2026",
+    "title": "Enhancing understanding of vulnerability to climate change in rural territories of Tunisia, from local perceptions to a quantitative assessment",
+    "url": "https://doi.org/10.3389/frwa.2026.1750579",
+    "note": "Rihana in Sidi Bouzid. Methods, 52 households in two territorial units and the discussion of water access including charges per 6 m³ of purchased water. Household context, not a municipal tariff."
   }
 ]

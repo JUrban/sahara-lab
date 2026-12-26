@@ -1,0 +1,32 @@
+<section id="cistern" class="roofzone" hidden>
+ <div class="sectionhead">
+  <div><p class="eyebrow">Storage experiment &nbsp;/&nbsp; Ch. 50</p><h2>Will the tank<br>last the summer?</h2></div>
+  <div><p>Try the same roof at both stations. Change the demand and the order of rain and withdrawals. The year repeats twelve monthly averages exactly, with no leaks or evaporation.</p>
+  <div class="actions"><a class="under" href="#compare">Change the stations ↑</a><a class="under" href="research.html#ch-50">Read the method ↗</a></div>
+  </div>
+ </div>
+ <div class="pickers" id="roof-options">
+  <label>Horizontal roof area (m²)<input id="area" type="number" step="1" min="1" max="100000" value="100"></label>
+  <label>Collected share (%)<input id="recover" type="number" step="1" min="0" max="100" value="75"></label>
+  <label>Usable storage (litres)<input id="capacity" type="number" step="1" min="0" max="100000000" value="5000"></label>
+  <label>Annual demand (litres)<input id="target" type="number" step="1" min="1" max="100000000" value="12000"></label>
+  <label>Months of peak demand<select id="profile"><option value="summer">June to September</option><option value="winter">November to February</option><option value="flat">No peak · even use</option></select></label>
+  <label>Within each month<select id="event"><option value="net">Net the month</option><option value="rain_first">Rain first, draw later</option><option value="demand_first">Draw first, rain later</option></select></label>
+  <label>Start in January<select id="initial"><option value="periodic">Repeat until settled</option><option value="empty">First year, empty tank</option></select></label>
+  <button id="resetroof" class="linkbutton" type="button">Reset roof assumptions</button>
+  <button id="savebalances" class="btn primary" type="button">Download both ledgers ↓</button>
+ </div>
+ <div id="rooferror" role="alert" hidden></div>
+ <div id="roofresults" aria-live="polite"></div>
+ <p class="note" id="roofnote"></p>
+ <details class="rainnumbers" id="leveldetail">
+  <summary>Follow every litre through the year</summary>
+  <div id="roofledger"></div>
+ </details>
+ <div class="actions">
+  <a class="under" href="data/roof-limits.csv" download>153 storage tests ↓</a>
+  <a class="under" href="data/roof-service.csv" download>2,295 service cases ↓</a>
+  <a class="under" href="data/roof-months.csv" download>648 monthly records ↓</a>
+ </div>
+ <p class="note">The three research downloads use the book’s assumptions. The button beside the controls exports your inputs and results. Seasonal users request four times as much in each peak month as in each other month. Minimum storage assumes the repeating year has settled. Real design needs local rainfall histories, quality checks, rights and allowances for drought and losses.</p>
+</section>
