@@ -1,0 +1,24 @@
+"""Rebuild all tracked publications. Run from any working directory."""
+from pathlib import Path
+import subprocess
+import sys
+import os
+
+from manuscript import Book, ROOT
+import economics
+import research_pdf
+import website
+
+
+def run():
+    env=dict(os.environ,PYTHONUTF8='1',SOURCE_DATE_EPOCH='1798243200',TZ='UTC')
+    book=Book()
+    subprocess.run([sys.executable,str(ROOT/'guide'/'make.py')],check=True,cwd=ROOT,env=env)
+    subprocess.run([sys.executable,str(ROOT/'guide'/'print.py')],check=True,cwd=ROOT,env=env)
+    economics.build()
+    research_pdf.build(book)
+    website.build(book)
+
+
+if __name__=="__main__":
+    run()

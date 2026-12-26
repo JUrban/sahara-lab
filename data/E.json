@@ -182,5 +182,101 @@
     "title": "What is The Economics of Ecosystem Restoration about?",
     "url": "https://www.fao.org/in-action/forest-landscape-restoration-mechanism/resources/articles/article-detail/What-is-The-Economics-of-Ecosystem-Restoration-about-/",
     "note": "Origins of the TEER cost and benefit survey templates. Includes early trials in Burkina Faso and Niger."
+  },
+  {
+    "id": "E24",
+    "author": "UN Convention to Combat Desertification",
+    "year": "2020",
+    "title": "The Great Green Wall. Implementation status and way ahead to 2030, executive summary",
+    "url": "https://www.unccd.int/sites/default/files/2024-08/1551_GGW_Executive_Summary_040920.pdf#page=3",
+    "note": "Section 2. First programme footprint and wider regional numbers refer to different reporting boundaries."
+  },
+  {
+    "id": "E25",
+    "author": "African Union",
+    "year": "2024",
+    "title": "Great Green Wall Initiative Strategy and Ten-Year Implementation Framework, 2024–2034",
+    "url": "https://au.int/en/documents/20240530/african-union-great-green-wall-initiative-strategy-and-ten-year-implementation",
+    "note": "Strategy and summary brief. From a planting strip to a range of land uses, governance, ecosystem function and livelihoods."
+  },
+  {
+    "id": "E26",
+    "author": "UN Convention to Combat Desertification",
+    "year": "May 2024",
+    "title": "Great Green Wall Observatory brief",
+    "url": "https://www.unccd.int/sites/default/files/2024-06/GGW%20observatory%20brief%20EN.pdf",
+    "note": "Origins in 11 countries, commitments and reported results. States the carbon objective in CO2-equivalent units."
+  },
+  {
+    "id": "E27",
+    "author": "M. D. Turner et al.",
+    "year": "2021",
+    "title": "Environmental rehabilitation and the vulnerability of the poor. The case of the Great Green Wall",
+    "url": "https://doi.org/10.1016/j.landusepol.2021.105750",
+    "note": "Project documents and rapid appraisal at nine sites in Niger. Risk of enclosure and unequal access."
+  },
+  {
+    "id": "E28",
+    "author": "E. Delay, A. Ka, K. Niang, I. Touré & D. Goffner",
+    "year": "2022",
+    "title": "Coming back to a Commons approach to construct the Great Green Wall in Senegal",
+    "url": "https://doi.org/10.1016/j.landusepol.2022.106000",
+    "note": "Workshops at four contrasting sites. Water infrastructure, trees and pastoral access."
+  },
+  {
+    "id": "E29",
+    "author": "Committee on World Food Security & FAO",
+    "year": "2012",
+    "title": "Voluntary Guidelines on the Responsible Governance of Tenure of Land, Fisheries and Forests in the Context of National Food Security",
+    "url": "https://www.fao.org/fileadmin/user_upload/nr/land_tenure/pdf/VG_Tenure_ENG.pdf",
+    "note": "Sections 3A, 3B.6, 9 and 12 on legitimate rights, consultation, customary systems and investments."
+  },
+  {
+    "id": "E30",
+    "author": "African Union",
+    "year": "2010",
+    "title": "Policy Framework for Pastoralism in Africa",
+    "url": "https://faolex.fao.org/docs/pdf/au166944.pdf",
+    "note": "Strategic mobility, access to water and connections across boundaries."
+  },
+  {
+    "id": "E31",
+    "author": "Réseau Billital Maroobé & Action contre la Faim",
+    "year": "Nov–Dec 2025",
+    "title": "Dispositif intégré de veille et d’alerte agropastorale en Afrique de l’Ouest",
+    "url": "https://maroobe.com/wp-content/uploads/2026/01/BULLETIN-REGIONAL-NOV-DEC_2025_VF.pdf#page=2",
+    "note": "Methods, regional informant network, movements and early warning in ten countries."
+  },
+  {
+    "id": "E32",
+    "author": "FAO",
+    "year": "2014",
+    "title": "Respecting free, prior and informed consent",
+    "url": "https://www.fao.org/4/i3496e/i3496e.pdf",
+    "note": "Governance of Tenure Technical Guide 3. Negotiation, joint monitoring and remedies."
+  },
+  {
+    "id": "E33",
+    "author": "FAO",
+    "year": "n.d.",
+    "title": "Forest and Landscape Restoration Mechanism grievance redress mechanism",
+    "url": "https://www.fao.org/in-action/forest-landscape-restoration-mechanism/activities/projects/flrm-grievance-redress-mechanism/en",
+    "note": "Examples of who can raise an issue about supported projects. This project has no affiliation."
+  },
+  {
+    "id": "E34",
+    "author": "S. R. Carroll et al.",
+    "year": "2020",
+    "title": "The CARE Principles for Indigenous Data Governance",
+    "url": "https://doi.org/10.5334/dsj-2020-043",
+    "note": "Collective benefit, authority to control, responsibility and ethics in governance of Indigenous data."
+  },
+  {
+    "id": "E35",
+    "author": "Global Biodiversity Information Facility",
+    "year": "2020",
+    "title": "Guide to Best Practices for Generalising Sensitive Species Occurrence Data",
+    "url": "https://www.gbif.org/document/80512/guide-to-best-practices-for-generalising-sensitive-species-occurrence-data",
+    "note": "Approaches to reducing the risk of harm from sharing precise locations."
   }
 ]
