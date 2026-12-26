@@ -1,0 +1,50 @@
+[
+  {
+    "id": "E01",
+    "author": "Calianno, Ben Fraj, Fallot, Abbassi, Ghram Messedi, Ben Ouezdou & Reynard",
+    "year": "2023",
+    "title": "Upstream-Downstream Influence of Water Harvesting Techniques (Jessour) on Soil Water Retention in Southeast Tunisia",
+    "url": "https://www.mdpi.com/2073-4441/15/7/1361",
+    "note": "Sections 2.2–2.5 and 3.8, tables 3–4. Terrace areas, missing rain gauge, profile gains and June snapshots. CC BY 4.0."
+  },
+  {
+    "id": "E02",
+    "author": "FAO · Critchley & Siegert",
+    "year": "1991",
+    "title": "Water harvesting manual, chapter 3. Rainfall-runoff analysis",
+    "url": "https://www.fao.org/4/U3160E/u3160e05.htm",
+    "note": "Rainfall exceedance, record length and event runoff. Cautions against using a short run of seasons."
+  },
+  {
+    "id": "E03",
+    "author": "FAO · Critchley & Siegert",
+    "year": "1991",
+    "title": "Water harvesting manual, chapter 4. Catchment to cultivated area ratio",
+    "url": "https://www.fao.org/4/u3160e/u3160e06.htm",
+    "note": "Design rainfall, efficiency and the trade-off between drought and overflow."
+  },
+  {
+    "id": "E04",
+    "author": "Oweis & Yaimeh",
+    "year": "1996",
+    "title": "Evaluation of a small basin water-harvesting system in the arid region of Jordan",
+    "url": "https://agris.fao.org/search/ar/records/65df50f3f125065445a8f62b",
+    "note": "AGRIS abstract. Observations across 16 storms and eight storage periods in small basins."
+  },
+  {
+    "id": "E05",
+    "author": "Fleskens, Stroosnijder, Ouessar & de Graaff",
+    "year": "2005",
+    "title": "Evaluation of the on-site impact of water harvesting in southern Tunisia",
+    "url": "https://doi.org/10.1016/j.jaridenv.2005.01.013",
+    "note": "Abstract and method. Sensitivity to spring water and alternate bearing when interpreting olive yield."
+  },
+  {
+    "id": "E06",
+    "author": "Schiettecatte et al.",
+    "year": "2005",
+    "title": "Impact of water harvesting techniques on soil and water conservation in southeastern Tunisia",
+    "url": "https://doi.org/10.1016/j.jaridenv.2004.09.022",
+    "note": "Amrich catchment. Field infiltration and runoff observations coupled to sediment simulations."
+  }
+]

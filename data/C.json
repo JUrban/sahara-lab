@@ -1,0 +1,338 @@
+[
+  {
+    "id": "C01",
+    "title": "Fog Water Harvesting in Ifni, Morocco. An Assessment of Potential and Demand",
+    "author": "María Victoria Marzol and José Luís Sánchez Megía",
+    "year": "2008",
+    "url": "https://www.equatorinitiative.org/nomination_documents/3599280_Fog%20collecting%20in%20Morocco%202006-2007.pdf",
+    "note": "Abstract, four standard fog collectors, two sites and contrasts in topographic exposure."
+  },
+  {
+    "id": "C02",
+    "title": "Multi-aspect assessment of operational fog collection systems: A rural development perspective, insights from the Sidi Ifni project in Morocco",
+    "author": "Moussa Ait el Kadi et al.",
+    "year": "2024",
+    "url": "https://www.sciencedirect.com/science/article/abs/pii/S0140196324000545",
+    "note": "Results on annual yields for 2020–22, interviews, water quality and sanitation."
+  },
+  {
+    "id": "C03",
+    "title": "Water harvesting through fog collectors: a review of conceptual, experimental and operational aspects",
+    "author": "Nathalie Verbrugghe and Ahmed Z. Khan",
+    "year": "2023",
+    "url": "https://academic.oup.com/ijlct/article/doi/10.1093/ijlct/ctac129/7091805",
+    "note": "Review of droplet interception and loss of service in Chungungo, Chile."
+  },
+  {
+    "id": "C04",
+    "title": "Fog water collection and reforestation at a mountain location in a western Mediterranean basin region: air-mass origins and synoptic analysis",
+    "author": "José A. Valiente et al.",
+    "year": "2011",
+    "url": "https://www.erdkunde.uni-bonn.de/article/view/2687",
+    "note": "Abstract, three years of collection in eastern Spain and summer emergency irrigation."
+  },
+  {
+    "id": "C05",
+    "title": "Dew, fog, and rain as supplementary sources of water in south-western Morocco",
+    "author": "I. Lekouch et al.",
+    "year": "2010",
+    "url": "https://www.sciencedirect.com/science/article/abs/pii/S0360544210001362",
+    "note": "Mirleft, 2007–08, passive collectors, event counts, annual totals and chemistry."
+  },
+  {
+    "id": "C06",
+    "title": "Adsorption-based atmospheric water harvesting device for arid climates",
+    "author": "Hyunho Kim et al.",
+    "year": "2018",
+    "url": "https://www.nature.com/articles/s41467-018-03162-7.pdf",
+    "note": "Abstract and system design, Arizona MOF-801 operation and predicted yield."
+  },
+  {
+    "id": "C07",
+    "title": "MOF water harvester produces water from Death Valley desert air in ambient sunlight",
+    "author": "Woochul Song et al.",
+    "year": "2023",
+    "url": "https://www.nature.com/articles/s44221-023-00103-7",
+    "note": "Abstract, daily mass of water per kilogram of MOF-303 in two California tests."
+  },
+  {
+    "id": "C08",
+    "title": "Performance evaluation and optimization of humidification–dehumidification desalination system for low-grade waste heat energy applications",
+    "author": "Ravichandran Santosh, Chan Ho Yoo and Young-Deuk Kim",
+    "year": "2022",
+    "url": "https://www.sciencedirect.com/science/article/pii/S0011916421005877",
+    "note": "Experimental maximum output, thermal inputs, seawater coolant and heat recovery."
+  },
+  {
+    "id": "C09",
+    "title": "Long-term performance evaluation of VCRS-based atmospheric water generation in arid climates",
+    "author": "Batool Taher Khalaf et al.",
+    "year": "2024",
+    "url": "https://khazna.ku.ac.ae/en/publications/long-term-performance-evaluation-of-vcrs-based-atmospheric-water-/",
+    "note": "Masdar City, July 2023 to January 2024, electricity use and seasonal decline."
+  },
+  {
+    "id": "C10",
+    "title": "Seasonal atmospheric water harvesting yield and water quality using electric-powered desiccant and compressor dehumidifiers",
+    "author": "A. Mulchandani et al.",
+    "year": "2022",
+    "url": "https://experts.azregents.edu/en/publications/seasonal-atmospheric-water-harvesting-yield-and-water-quality-usi/",
+    "note": "Year-round outdoor comparison in the southwestern US, performance and chemistry."
+  },
+  {
+    "id": "C11",
+    "title": "Atmospheric Water Generation Technology",
+    "author": "US Environmental Protection Agency",
+    "year": "2019",
+    "url": "https://www.epa.gov/sites/default/files/2019-11/documents/awg_technical_brief_final_05nov19.pdf",
+    "note": "Technical brief on condensate, plumbing, storage and microbial quality."
+  },
+  {
+    "id": "C12",
+    "title": "Water quality for agriculture",
+    "author": "R. S. Ayers and D. W. Westcot, FAO",
+    "year": "1985",
+    "url": "https://www.fao.org/4/t0234e/t0234e00.htm",
+    "note": "Irrigation and Drainage Paper 29, revision 1. Salts, infiltration and specific ion toxicity."
+  },
+  {
+    "id": "C13",
+    "title": "Towards sustainable desalination",
+    "author": "UN Environment Programme",
+    "year": "2019",
+    "url": "https://www.unep.org/en/news-and-stories/story/towards-sustainable-desalination",
+    "note": "Brine disposal and potential salinity, thermal and oxygen effects on marine ecosystems."
+  },
+  {
+    "id": "C14",
+    "title": "Wired for water: How electrification is transforming desalination",
+    "author": "Anthony Vautrin, International Energy Agency",
+    "year": "2026",
+    "url": "https://www.iea.org/commentaries/wired-for-water-how-electrification-is-transforming-desalination",
+    "note": "Plant electricity ranges including intake, treatment, disposal and controls."
+  },
+  {
+    "id": "C15",
+    "title": "The Story",
+    "author": "Seawater Greenhouse Somaliland",
+    "year": "Undated",
+    "url": "https://www.sgsomaliland.com/story/",
+    "note": "Operator account, project design, PENHA partnership and one-hectare Berbera pilot."
+  },
+  {
+    "id": "C16",
+    "title": "Brine utilisation for cooling and salt production in wind-driven seawater greenhouses: Design and modelling",
+    "author": "T. Akinaga et al.",
+    "year": "2018",
+    "url": "https://www.sciencedirect.com/science/article/pii/S0011916417302400",
+    "note": "Three modelled cases, predicted peak cooling and decay with distance from the pad."
+  },
+  {
+    "id": "C17",
+    "title": "Agrivoltaics provide mutual benefits across the food–energy–water nexus in drylands",
+    "author": "Greg A. Barron-Gafford et al.",
+    "year": "2019",
+    "url": "https://www.nature.com/articles/s41893-019-0364-5",
+    "note": "Dryland field study of microclimate, crops, soil moisture and solar panel temperature."
+  },
+  {
+    "id": "C18",
+    "title": "Harvesting the sun twice: Energy, food and water benefits from agrivoltaics in East Africa",
+    "author": "Richard Randle-Boggis et al.",
+    "year": "2025",
+    "url": "https://www.sciencedirect.com/science/article/pii/S1364032124007925",
+    "note": "Kenya and Tanzania. Discussion section 4.1 on crops, seasons and low absolute bean yields."
+  },
+  {
+    "id": "C19",
+    "title": "Drainage, salt-leaching impacts, and the growth of Salicornia bigelovii irrigated with different saline waters",
+    "author": "Mansoor Al-Tamimi et al.",
+    "year": "2023",
+    "url": "https://www.biosaline.org/publications/drainage-salt-leaching-impacts-and-growth-salicornia-bigelovii-irrigated-different",
+    "note": "UAE field treatments, leachate salt loading and illustrative aquifer calculation."
+  },
+  {
+    "id": "C20",
+    "title": "Are the northernmost mangroves of West Africa viable? A case study in Banc d’Arguin National Park, Mauritania",
+    "author": "Farid Dahdouh-Guebas and Nico Koedam",
+    "year": "2001",
+    "url": "https://serm.ulb.be/wp-content/uploads/2022/04/Dahdouh-Guebas_Koedam_2001_Hydrobiologia.pdf",
+    "note": "West African range limit, species and evidence on the condition of remnant stands."
+  },
+  {
+    "id": "C21",
+    "title": "Long-term changes in seagrass and benthos at Banc d’Arguin, Mauritania, the premier intertidal system along the East Atlantic Flyway",
+    "author": "El Hacen M. El-Hacen et al.",
+    "year": "2020",
+    "url": "https://www.sciencedirect.com/science/article/pii/S2351989420309057",
+    "note": "Comparison spanning 28 years of seagrass cover, bottom-dwelling fauna and intertidal food webs."
+  },
+  {
+    "id": "C22",
+    "title": "Restoration Best Practices",
+    "author": "Global Mangrove Alliance",
+    "year": "2026",
+    "url": "https://www.mangrovealliance.org/news/ocean-day-restoration-best-practices",
+    "note": "Mudflats and seagrass risks, hydrological diagnosis, recovery and local participation."
+  },
+  {
+    "id": "C23",
+    "title": "Quantifying the trade-off between water and electricity for tomato production in arid environments",
+    "author": "I. Tsafaras et al.",
+    "year": "2022",
+    "url": "https://www.sciencedirect.com/science/article/pii/S0378377422003663",
+    "note": "Abstract and figure 8. Eight closed-house trials in Riyadh, recovery, water, electricity and variable costs."
+  },
+  {
+    "id": "C24",
+    "title": "Dessalement de l’eau de mer pour l’irrigation de la plaine du Chtouka et l’alimentation en eau potable du grand Agadir",
+    "author": "Chambre d’agriculture de la région Souss-Massa",
+    "year": "2025",
+    "url": "https://chambreagriculturesm.com/fr/dessalement-de-leau-de-mer-pour-lirrigation-de-la-plaine-du-chtouka-et-lalimentation-en-eau-potable-du-grand-agadir/",
+    "note": "Project scope, capital estimate, initial and future capacity, pump stations and distribution pipes."
+  },
+  {
+    "id": "C25",
+    "title": "Groundwater governance through institutional bricolage? Participation in Morocco’s Chtouka aquifer contract",
+    "author": "Annabelle Houdret and Rebecca Heinz",
+    "year": "2022",
+    "url": "https://www.tandfonline.com/doi/full/10.1080/02508060.2022.2049545",
+    "note": "Qualitative case study of power, participation and institutions in groundwater regulation."
+  },
+  {
+    "id": "C26",
+    "title": "Contamination of groundwater under cultivated fields in an arid environment, central Arava Valley, Israel",
+    "author": "O. Oren et al.",
+    "year": "2004",
+    "url": "https://www.usgs.gov/publications/contamination-groundwater-under-cultivated-fields-arid-environment-central-arava",
+    "note": "Groundwater chemistry and evidence about salts, nitrogen and possible contamination sources."
+  },
+  {
+    "id": "C27",
+    "title": "Guidelines for the safe use of wastewater, excreta and greywater Volume 2 Wastewater use in agriculture",
+    "author": "World Health Organization",
+    "year": "2006",
+    "url": "https://www.who.int/publications/i/item/9241546832",
+    "note": "Volume 2, health targets and groups exposed. WHO catalogue page dated 2013."
+  },
+  {
+    "id": "C28",
+    "title": "Scaling Water Reuse: A Tipping Point for Municipal and Industrial Use",
+    "author": "World Bank",
+    "year": "2025",
+    "url": "https://documents1.worldbank.org/curated/en/099052025124041274/pdf/P506854-7d49fde0-2526-4bcc-8a85-2a7d1d294ee4.pdf",
+    "note": "Section 1.3, figure 16 and cost boundary in note 1. Collection and distribution excluded."
+  },
+  {
+    "id": "C29",
+    "title": "Shafdan Wastewater Treatment Plant",
+    "author": "Mekorot",
+    "year": "Undated",
+    "url": "https://www.mekorot-int.com/blog/project/shepdan/",
+    "note": "Operator account of the Third Line to the Negev and its annual transfer."
+  },
+  {
+    "id": "C30",
+    "title": "Continuous monitoring of a soil aquifer treatment system's physico-chemical conditions to optimize operational performance",
+    "author": "Tuvia Turkeltaub et al.",
+    "year": "2022",
+    "url": "https://hess.copernicus.org/articles/26/1565/2022/",
+    "note": "Section 2.1, Shafdan infiltration, biological treatment and wetting and drying operations."
+  },
+  {
+    "id": "C31",
+    "title": "Tunisia: Recycled Wastewater Cleans Up the Sea, Provides Water for Farming",
+    "author": "World Bank",
+    "year": "2022",
+    "url": "https://www.worldbank.org/en/news/feature/2022/08/30/tunisia-recycled-wastewater-cleans-up-the-sea-provides-water-for-farming",
+    "note": "Northern Tunis project, Borj Touil plots, Sidi Amor demonstration infrastructure and separate outfall."
+  },
+  {
+    "id": "C32",
+    "title": "Driving Sustainability, Indian Railways Plants 81 Lakh 59 Thousand Trees in 2025–26 Across Zones",
+    "author": "Indian Ministry of Railways",
+    "year": "2026",
+    "url": "https://www.pib.gov.in/newsite/erelcontent.aspx?lang=2&reg=48&relid=288152",
+    "note": "Press release of 22 April, treatment and reuse for non-potable yard and station applications."
+  },
+  {
+    "id": "C33",
+    "title": "Environmental and Social Data Sheet, Aqaba–Amman Water Desalination and Conveyance Project",
+    "author": "European Investment Bank",
+    "year": "2026",
+    "url": "https://www.eib.org/attachments/registers/287926817.pdf",
+    "note": "16 November, page 1. Pipeline, pump stations, regulating tanks and annual design output."
+  },
+  {
+    "id": "C34",
+    "title": "EPANET 2.2 User Manual, chapter 3. The network model",
+    "author": "US Environmental Protection Agency",
+    "year": "2020",
+    "url": "https://usepa.github.io/EPANET2.2/3_network_model.html",
+    "note": "Hydraulics and pipe head losses under the Darcy–Weisbach formulation."
+  },
+  {
+    "id": "C35",
+    "title": "Assessing Aquifer Water Level and Salinity for a Managed Artificial Recharge Site Using Reclaimed Water",
+    "author": "Faten Jarraya Horriche and Sihem Benabdallah",
+    "year": "2020",
+    "url": "https://www.mdpi.com/2073-4441/12/2/341",
+    "note": "Korba simulation, planned recharge, modelled rise and comparison with actual infiltration."
+  },
+  {
+    "id": "C36",
+    "title": "Groundwater monitoring for assessing artificial recharge in the Mediterranean coastal aquifer of Korba (Northeastern Tunisia).",
+    "author": "Faten Jarraya-Horriche, Sihem Benabdallah and Mohamed Ayadi",
+    "year": "2020",
+    "url": "https://link.springer.com/article/10.1007/s10661-020-08408-w",
+    "note": "Six-year Korba–El Mida field record, water levels, salinity and clogging."
+  },
+  {
+    "id": "C37",
+    "title": "Hydrogeology and Aquifer Storage and Recovery Performance in the Upper Floridan Aquifer, Southern Florida",
+    "author": "Ronald S. Reese and Carlos A. Alvarez-Zarikian, US Geological Survey",
+    "year": "2007",
+    "url": "https://www.usgs.gov/publications/hydrogeology-and-aquifer-storage-and-recovery-performance-upper-floridan-aquifer",
+    "note": "Abstract, recovery defined by chloride and first-cycle failures."
+  },
+  {
+    "id": "C38",
+    "title": "Australian Guidelines for Water Recycling: Managing Health and Environmental Risks. Managed Aquifer Recharge",
+    "author": "Australian National Water Quality Management Strategy",
+    "year": "2009",
+    "url": "https://www.waterquality.gov.au/sites/default/files/documents/water-recycling-guidelines-mar-24.pdf",
+    "note": "Phase 2, document 24, staged assessment of aquifer recharge hazards and recovered water quality."
+  },
+  {
+    "id": "C39",
+    "title": "From wastewater to oasis: Greening the desert",
+    "author": "UN Environment Programme",
+    "year": "2017",
+    "url": "https://www.unep.org/en/news-and-stories/story/wastewater-oasis-greening-desert",
+    "note": "Ouarzazate project description, uses of reservoir water and treatment expansion."
+  },
+  {
+    "id": "C40",
+    "title": "The transboundary non-renewable Nubian Aquifer System of Chad, Egypt, Libya and Sudan: Classical groundwater questions and parsimonious hydrogeologic analysis and modeling",
+    "author": "Clifford I. Voss and Safaa M. Soliman",
+    "year": "2014",
+    "url": "https://www.usgs.gov/publications/transboundary-non-renewable-nubian-aquifer-system-chad-egypt-libya-and-sudan-classical",
+    "note": "Regional model, limited recharge, potential local drawdown and differences across borders."
+  },
+  {
+    "id": "C41",
+    "title": "Four African Nations Agree to Water Management Programme",
+    "author": "Global Environment Facility",
+    "year": "2013",
+    "url": "https://www.thegef.org/newsroom/press-releases/four-african-nations-agree-water-management-programme",
+    "note": "Strategic Action Programme agreed by Chad, Egypt, Libya and Sudan."
+  },
+  {
+    "id": "C42",
+    "title": "Libya Water Scarcity and Climate Change: An analysis on WASH enabling environment in Libya",
+    "author": "UNICEF",
+    "year": "2022",
+    "url": "https://www.unicef.org/mena/media/19321/file/Libya%20water%20scarcity%20analysis%20and%20recommendations_%20UNICEF%20Sep%202022.pdf",
+    "note": "Libya water scarcity assessment, page 7 on interruptions to the Manmade River and risks to domestic users."
+  }
+]
