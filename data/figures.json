@@ -475,6 +475,42 @@
     ],
     "note": "The two planted plots reflect the same amount of sunlight. Their water budgets differ."
   },
+  "32": {
+    "type": "Scenario",
+    "title": "What the half-hour clock can miss",
+    "unit": "Intensity in millimetres per hour for a 36 mm storm",
+    "series": [
+      [
+        "True half-hour peak",
+        72
+      ],
+      [
+        "Fixed clock blocks",
+        36
+      ],
+      [
+        "Whole-day average",
+        1.5
+      ]
+    ],
+    "note": "The same storm lasts thirty minutes and straddles noon. Two fixed half-hour intervals each include only half the rain."
+  },
+  "33": {
+    "type": "Scenario",
+    "title": "When less drainage reaches a wetland",
+    "unit": "Millions of cubic metres entering over 100 days",
+    "series": [
+      [
+        "At 500 litres/s",
+        4.32
+      ],
+      [
+        "At 300 litres/s",
+        2.592
+      ]
+    ],
+    "note": "Count the change at the receiving wetland before calling a reduction in farm drainage a gain."
+  },
   "35": {
     "type": "Derived schedules",
     "title": "What a nominal hectare might draw",

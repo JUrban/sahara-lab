@@ -1,0 +1,378 @@
+[
+  {
+    "id": "M01",
+    "author": "NASA Earth Observatory",
+    "year": "2018",
+    "title": "Land Surface Temperature",
+    "url": "https://science.nasa.gov/earth/earth-observatory/global-maps/land-surface-temperature/",
+    "note": "Global map guide on what the instrument sees and the difference from air temperature."
+  },
+  {
+    "id": "M02",
+    "author": "Peter Bröde et al.",
+    "year": "2012",
+    "title": "Deriving the operational procedure for the Universal Thermal Climate Index (UTCI)",
+    "url": "https://doi.org/10.1007/s00484-011-0454-1",
+    "note": "Model of a reference environment and the roles of wind, humidity, radiation and clothing."
+  },
+  {
+    "id": "M03",
+    "author": "Limor Shashua-Bar, David Pearlmutter and Evyatar Erell",
+    "year": "2009",
+    "title": "The cooling efficiency of urban landscape strategies in a hot dry climate",
+    "url": "https://doi.org/10.1016/j.landurbplan.2009.04.005",
+    "note": "Six treatment combinations and mid-afternoon courtyard air temperature."
+  },
+  {
+    "id": "M04",
+    "author": "Limor Shashua-Bar, David Pearlmutter and Evyatar Erell",
+    "year": "2011",
+    "title": "The influence of trees and grass on outdoor thermal comfort in a hot-arid environment",
+    "url": "https://doi.org/10.1002/joc.2177",
+    "note": "Hourly pedestrian index and duration of discomfort under trees and mesh."
+  },
+  {
+    "id": "M05",
+    "author": "Evyatar Erell",
+    "year": "2023",
+    "title": "Complexity and contradiction in the design of the urban environment: Examples from Israel and overview of Be’er Sheva",
+    "url": "https://www.gov.il/BlobFolder/generalpage/international_workshop_urban_heat/he/urbanism_UrbanHeat_Workshop_PPT_EvyatarErell.pdf",
+    "note": "Workshop slide on the two adjacent experimental courtyards at Sde Boqer."
+  },
+  {
+    "id": "M06",
+    "author": "Evyatar Erell et al.",
+    "year": "2014",
+    "title": "Effect of high-albedo materials on pedestrian heat stress in urban street canyons",
+    "url": "https://doi.org/10.1016/j.uclim.2013.10.005",
+    "note": "Modelled air and radiative responses to changes in reflectance."
+  },
+  {
+    "id": "M07",
+    "author": "H. Bencheikh and A. Rchid",
+    "year": "2012",
+    "title": "The Effects of Green Spaces (Palme Trees) on the Microclimate in Arides Zones, Case Study: Ghardaia, Algeria",
+    "url": "https://doi.org/10.1016/j.egypro.2012.05.013",
+    "note": "Field comparisons of the grove and built areas, including maximum night and daytime contrasts."
+  },
+  {
+    "id": "M08",
+    "author": "Mohamed Elhadi Matallah et al.",
+    "year": "2021",
+    "title": "The assessment of outdoor thermal comfort inside oasis settlements in North Africa - Algeria",
+    "url": "https://doi.org/10.1088/1742-6596/2042/1/012061",
+    "note": "Tolga study of nine stations in July and August and weak daytime cooling in extreme heat."
+  },
+  {
+    "id": "M09",
+    "author": "Mohamed Elhadi Matallah et al.",
+    "year": "2023",
+    "title": "A methodological approach to evaluate the passive cooling effect of Oasis palm groves",
+    "url": "https://doi.org/10.1016/j.scs.2023.104887",
+    "note": "Field methods and figure 9 on thermal comfort in twelve scenarios across three seasons."
+  },
+  {
+    "id": "M10",
+    "author": "Mohamed Habib Sellami and Mohamed Salah Sifaoui",
+    "year": "1998",
+    "title": "Measurements of microclimatic factors inside the oasis: interception and sharing of solar radiation",
+    "url": "https://doi.org/10.1016/S0960-1481(97)00064-5",
+    "note": "October profiles of radiation, humidity and temperature within three cultivated layers."
+  },
+  {
+    "id": "M11",
+    "author": "Mohamed Habib Sellami and Mohamed Salah Sifaoui",
+    "year": "2003",
+    "title": "Estimating transpiration in an intercropping system: measuring sap flow inside the oasis",
+    "url": "https://www.sciencedirect.com/science/article/abs/pii/S0378377402001348",
+    "note": "Tozeur site and separate courses of sap flow in fruit trees and date palms."
+  },
+  {
+    "id": "M12",
+    "author": "Richard G. Allen et al., FAO",
+    "year": "1998",
+    "title": "Crop evapotranspiration: Guidelines for computing crop water requirements",
+    "url": "https://www.fao.org/4/X0490E/x0490e04.htm",
+    "note": "Chapter 1 on evaporation, transpiration and the approximate energy equivalent of a millimetre of water."
+  },
+  {
+    "id": "M13",
+    "author": "Eyal Rotenberg and Dan Yakir",
+    "year": "2011",
+    "title": "Distinct patterns of changes in surface energy budget associated with forestation in the semiarid region",
+    "url": "https://doi.org/10.1111/j.1365-2486.2010.02320.x",
+    "note": "Six-year comparison of absorbed solar radiation, forest surface temperature and peak sensible heat."
+  },
+  {
+    "id": "M14",
+    "author": "F. Eder et al.",
+    "year": "2015",
+    "title": "Secondary circulations at a solitary forest surrounded by semi-arid shrubland and their impact on eddy-covariance measurements",
+    "url": "https://doi.org/10.1016/j.agrformet.2015.06.001",
+    "note": "Forest and open site fluxes, simulations and effects of low frequency transport on balance closure."
+  },
+  {
+    "id": "M15",
+    "author": "C. Velluet et al.",
+    "year": "2014",
+    "title": "Building a field- and model-based climatology of local water and energy cycles in the cultivated Sahel – annual budgets and seasonality",
+    "url": "https://doi.org/10.5194/hess-18-5001-2014",
+    "note": "Figures 3 and 4 on rainfall and partition between soil evaporation, transpiration, runoff and drainage."
+  },
+  {
+    "id": "M16",
+    "author": "Ryan M. Bright and T. L. O’Halloran",
+    "year": "2019",
+    "title": "Developing a monthly radiative kernel for surface albedo change from satellite climatologies of Earth's shortwave radiation budget: CACK v1.0",
+    "url": "https://doi.org/10.5194/gmd-12-3975-2019",
+    "note": "Monthly sensitivity of radiation at the top of the atmosphere to changes in land reflectance."
+  },
+  {
+    "id": "M17",
+    "author": "Ryan M. Bright and Marianne T. Lund",
+    "year": "2021",
+    "title": "CO₂-equivalence metrics for surface albedo change based on the radiative forcing concept: a critical review",
+    "url": "https://doi.org/10.5194/acp-21-9887-2021",
+    "note": "Alternative metrics, choice of time horizon and seasonal alignment of albedo and sunlight."
+  },
+  {
+    "id": "M18",
+    "author": "F. Joos et al.",
+    "year": "2013",
+    "title": "Carbon dioxide and climate impulse response functions for the computation of greenhouse gas metrics: a multi-model analysis",
+    "url": "https://doi.org/10.5194/acp-13-2793-2013",
+    "note": "Abstract and model analysis of century integrated forcing per kilogram of CO₂, uncertainty and dependence on background."
+  },
+  {
+    "id": "M19",
+    "author": "IPCC Working Group I",
+    "year": "2013",
+    "title": "Anthropogenic and Natural Radiative Forcing, Chapter 8 Supplementary Material",
+    "url": "https://archive.ipcc.ch/pdf/assessment-report/ar5/wg1/supplementary/WG1AR5_Ch08SM_FINAL.pdf",
+    "note": "Section 8.SM.11.3.1 and table 8.SM.10 on the CO₂ impulse response parameters."
+  },
+  {
+    "id": "M20",
+    "author": "Shani Rohatyn et al.",
+    "year": "2022",
+    "title": "Limited climate change mitigation potential through forestation of the vast dryland regions",
+    "url": "https://doi.org/10.1126/science.abm9684",
+    "note": "Dryland area, potential carbon and albedo offset by 2100 and consequence of selecting net cooling areas."
+  },
+  {
+    "id": "M21",
+    "author": "Natalia Hasler et al.",
+    "year": "2024",
+    "title": "Accounting for albedo change to identify climate-positive tree cover restoration",
+    "url": "https://doi.org/10.1038/s41467-024-46577-1",
+    "note": "Cross-biome estimates, variability within biomes and methods for converting forcing."
+  },
+  {
+    "id": "M22",
+    "author": "Direction Générale de la Météorologie, Maroc",
+    "year": "2024",
+    "title": "État du climat Maroc 2024",
+    "url": "https://www.marocmeteo.ma/sites/default/files/climat_report/pdfs/Maroc_Etat_Climat_2024.pdf",
+    "note": "Synthesis and extreme events, pages 6 and 19. National deficits, agricultural year and 24 hours at Tagounite."
+  },
+  {
+    "id": "M23",
+    "author": "Associated Press",
+    "year": "2024",
+    "title": "Water gushes through sand dunes after a rare rainfall in the Sahara desert",
+    "url": "https://apnews.com/article/2b6c28d2487a0ef370aff60775d0245d",
+    "note": "October field report on the aftermath in Morocco and the lower bound reported for Tagounite."
+  },
+  {
+    "id": "M24",
+    "author": "NASA Global Precipitation Measurement Mission",
+    "year": "2024",
+    "title": "Satellite Data Gives Context to Reports of Significant Rain in the Sahara Desert",
+    "url": "https://gpm.nasa.gov/applications/weather/news/saharaDesertAugust2024",
+    "note": "September 5–8 estimates over the Atlas, figure 6 monthly fields and discussion of press reports."
+  },
+  {
+    "id": "M25",
+    "author": "Luca G. Lanza, Mattia Stagnaro and Arianna Cauteruccio",
+    "year": "2018",
+    "title": "Accuracy of precipitation measurements, instrument calibration and techniques for data correction and interpretation",
+    "url": "https://www.jma.go.jp/jma/en/Activities/qmws_2018/Presentation/3.2/Accuracy%20of%20precipitation%20measurements.pdf",
+    "note": "JMA and WMO workshop on the tipping mechanism and rate-dependent errors."
+  },
+  {
+    "id": "M26",
+    "author": "AMMA-CATCH, THEIA-OZCAR",
+    "year": "2021",
+    "title": "Precipitation dataset (5 minutes rainfall), 30 long-term stations over the Niamey square degree site (16 000 km²), Niger",
+    "url": "https://catalogue.theia.data-terra.org/meta/TheiaOZCAR.CATC_DAT_CL.Rain_N",
+    "note": "Catalogue for CL.Rain_N. Network spacing and conventions for estimated totals during gaps."
+  },
+  {
+    "id": "M27",
+    "author": "NASA Global Precipitation Measurement Mission",
+    "year": "2023",
+    "title": "IMERG V07 Technical Documentation",
+    "url": "https://gpm.nasa.gov/resources/documents/imerg-v07-technical-documentation",
+    "note": "Satellite sensor inputs, temporal interpolation, grid and time resolution."
+  },
+  {
+    "id": "M28",
+    "author": "NASA Global Precipitation Measurement Mission",
+    "year": "2020",
+    "title": "IMERG: Integrated Multi-satellitE Retrievals for GPM",
+    "url": "https://gpm.nasa.gov/data/imerg",
+    "note": "Data access and distinction between rates and accumulations. Live product guide."
+  },
+  {
+    "id": "M29",
+    "author": "NASA Global Precipitation Measurement Mission",
+    "year": "2026",
+    "title": "What are the differences between IMERG Early, Late, and Final Runs, and which should be used for research?",
+    "url": "https://gpm.nasa.gov/resources/faq/what-are-differences-between-imerg-early-late-and-final-runs-and-which-should-be-used",
+    "note": "Version 07 climatological and monthly adjustments, as consulted in 2026."
+  },
+  {
+    "id": "M30",
+    "author": "Climate Hazards Center, UC Santa Barbara",
+    "year": "2026",
+    "title": "CHIRPS: Rainfall Estimates from Rain Gauge and Satellite Observations",
+    "url": "https://www.chc.ucsb.edu/data/chirps3",
+    "note": "Version 3 documentation, release timing, daily variants and caveat on day boundaries."
+  },
+  {
+    "id": "M31",
+    "author": "Chris Funk et al.",
+    "year": "2026",
+    "title": "The Climate Hazards Center Infrared Precipitation with Stations, Version 3",
+    "url": "https://doi.org/10.1038/s41597-026-07096-4",
+    "note": "Daily disaggregation including zero denominator case, gauge undercatch and independent Tensift example."
+  },
+  {
+    "id": "M32",
+    "author": "M. Rachdane et al.",
+    "year": "2022",
+    "title": "Comparison of High-Resolution Satellite Precipitation Products in Sub-Saharan Morocco",
+    "url": "https://doi.org/10.3390/w14203336",
+    "note": "Six-product comparison with 33 gauges across daily, monthly and annual scales and the 40 mm threshold."
+  },
+  {
+    "id": "M33",
+    "author": "H. Babaousmail et al.",
+    "year": "2019",
+    "title": "Evaluation of satellite-based precipitation estimates over Algeria during 1998–2016",
+    "url": "https://doi.org/10.1016/j.jastp.2019.105139",
+    "note": "CHIRPS and CMORPH against 20 stations, five climate classes and temporal aggregation."
+  },
+  {
+    "id": "M34",
+    "author": "Mohamed Salem Nashwan et al.",
+    "year": "2019",
+    "title": "Assessment of Satellite-Based Precipitation Measurement Products over the Hot Desert Climate of Egypt",
+    "url": "https://doi.org/10.3390/rs11050555",
+    "note": "Product versions, evaluation period and figure 11 on the November 2015 flash flood."
+  },
+  {
+    "id": "M35",
+    "author": "Denis Macharia et al.",
+    "year": "2022",
+    "title": "Validation and Intercomparison of Satellite-Based Rainfall Products over Africa with TAHMO In Situ Rainfall Observations",
+    "url": "https://doi.org/10.1175/JHM-D-21-0161.1",
+    "note": "Six years of reference data from 596 stations, stratification by region and differences in mean bias."
+  },
+  {
+    "id": "M36",
+    "author": "R. Marteau et al.",
+    "year": "2011",
+    "title": "The onset of the rainy season and farmers' sowing strategy for pearl millet cultivation in Southwest Niger",
+    "url": "https://doi.org/10.1016/j.agrformet.2011.05.018",
+    "note": "Sowing dates and rainfall association in ten villages between 2004 and 2009."
+  },
+  {
+    "id": "M37",
+    "author": "Groupe de travail pluridisciplinaire, Niger",
+    "year": "2026",
+    "title": "Bulletin agro-hydro-météorologique décadaire, deuxième décade de juin",
+    "url": "https://reca-niger.org/spip.php?article2130=&debut_ar=6",
+    "note": "Observations through 20 June and comparison with 2025 and the 1991–2020 normal, archived by RECA Niger."
+  },
+  {
+    "id": "M38",
+    "author": "Sharon E. Nicholson, Andreas H. Fink and Chris Funk",
+    "year": "2018",
+    "title": "Assessing recovery and change in West Africa's rainfall regime from a 161-year record",
+    "url": "https://doi.org/10.1002/joc.5530",
+    "note": "Gauge synthesis for 1854–2014, phases of the rainy season and contrasts in recovery."
+  },
+  {
+    "id": "M39",
+    "author": "G. Panthou et al.",
+    "year": "2018",
+    "title": "Rainfall intensification in tropical semi-arid regions: the Sahelian case",
+    "url": "https://doi.org/10.1088/1748-9326/aac334",
+    "note": "Regional daily series and five-minute to hourly changes at the Niger observatory."
+  },
+  {
+    "id": "M40",
+    "author": "Christopher M. Taylor et al.",
+    "year": "2017",
+    "title": "Frequency of extreme Sahelian storms tripled since 1982 in satellite observations",
+    "url": "https://doi.org/10.1038/nature22069",
+    "note": "Storm classes by cold cloud properties, trends and comparison with gauges and precipitation radar."
+  },
+  {
+    "id": "M41",
+    "author": "Renato Morbidelli et al.",
+    "year": "2021",
+    "title": "A Review on Rainfall Data Resolution and Its Role in the Hydrological Practice",
+    "url": "https://doi.org/10.3390/w13081012",
+    "note": "Section on annual maximum depth and adjustment for fixed recording intervals."
+  },
+  {
+    "id": "M42",
+    "author": "G. Panthou et al.",
+    "year": "2014",
+    "title": "Characterising the space–time structure of rainfall in the Sahel with a view to estimating IDAF curves",
+    "url": "https://doi.org/10.5194/hess-18-5093-2014",
+    "note": "Annual maximum rainfall from one to 24 hours at point and area scales in southwest Niger."
+  },
+  {
+    "id": "M43",
+    "author": "World Meteorological Organization",
+    "year": "2023",
+    "title": "Storm Daniel leads to extreme rain and floods in Mediterranean, heavy loss of life in Libya",
+    "url": "https://public.wmo.int/media/news/storm-daniel-leads-extreme-rain-and-floods-mediterranean-heavy-loss-of-life-libya",
+    "note": "Libyan National Meteorological Centre observations at Al-Bayda and the accumulation window."
+  },
+  {
+    "id": "M44",
+    "author": "Moshe Armon, Yuval Shmilovitz and Elad Dente",
+    "year": "2025",
+    "title": "Anatomy of a foreseeable disaster: Lessons from the 2023 dam-breaching flood in Derna, Libya",
+    "url": "https://doi.org/10.1126/sciadv.adu2865",
+    "note": "Daily rainfall reconstruction, figure 2 flood scenarios and hydrological calibration."
+  },
+  {
+    "id": "M45",
+    "author": "Ayman Mokhtar Nemnem et al.",
+    "year": "2025",
+    "title": "How extreme rainfall and failing dams unleashed the Derna flood disaster",
+    "url": "https://doi.org/10.1038/s41467-025-59261-9",
+    "note": "Figures 2 and 8, six precipitation series, frequency extrapolation and simulated volume."
+  },
+  {
+    "id": "M46",
+    "author": "IPCC Working Group II",
+    "year": "2022",
+    "title": "Climate Change 2022: Impacts, Adaptation and Vulnerability, Chapter 9, Africa",
+    "url": "https://www.ipcc.ch/report/ar6/wg2/chapter/chapter-9/",
+    "note": "Regional observations and projections of mean precipitation, onset, heavy events and drought."
+  },
+  {
+    "id": "M47",
+    "author": "Elizabeth J. Kendon et al.",
+    "year": "2019",
+    "title": "Enhanced future changes in wet and dry extremes over Africa at convection-permitting scale",
+    "url": "https://doi.org/10.1038/s41467-019-09776-9",
+    "note": "Contrasts in three-hour extremes and wet season dry spells in two model configurations."
+  }
+]
