@@ -6,6 +6,7 @@ import os
 
 from manuscript import Book, ROOT
 import economics
+import reliability
 import research_pdf
 import website
 
@@ -17,6 +18,7 @@ def run():
     subprocess.run([sys.executable,str(ROOT/'guide'/'make.py')],check=True,cwd=ROOT,env=env)
     subprocess.run([sys.executable,str(ROOT/'guide'/'print.py')],check=True,cwd=ROOT,env=env)
     economics.build()
+    reliability.build()
     research_pdf.build(book)
     website.build(book)
 

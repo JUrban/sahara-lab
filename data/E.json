@@ -278,5 +278,101 @@
     "title": "Guide to Best Practices for Generalising Sensitive Species Occurrence Data",
     "url": "https://www.gbif.org/document/80512/guide-to-best-practices-for-generalising-sensitive-species-occurrence-data",
     "note": "Approaches to reducing the risk of harm from sharing precise locations."
+  },
+  {
+    "id": "E36",
+    "author": "W. Al Yamani et al.",
+    "year": "2018",
+    "title": "Water use of Al Ghaf (Prosopis cineraria) and Al Sidr (Ziziphus spina-christi) forests irrigated with saline groundwater in the hyper-arid deserts of Abu Dhabi",
+    "url": "https://doi.org/10.1016/j.agwat.2018.03.006",
+    "note": "Methods and Table 1, p. 112, checked against section 3.3 and the abstract. Monthly allocations inferred from sap flow on an established 7 m grid."
+  },
+  {
+    "id": "E37",
+    "author": "W. Al-Yamani et al.",
+    "year": "2019",
+    "title": "The impact of replacing groundwater by treated sewage effluent on the irrigation requirements of Al Ghaf (Prosopis cineraria) and Al Sidr (Ziziphus spina-christi) forests in the hyper-arid deserts of Abu Dhabi",
+    "url": "https://doi.org/10.1016/j.agwat.2018.12.031",
+    "note": "Sections 2.1, 3.5 and 3.6, Table 6. Same forest and research group as E36. The recommendations for a lower-salt supply are distinct from measured transpiration."
+  },
+  {
+    "id": "E38",
+    "author": "L. Shashua-Bar et al.",
+    "year": "2023",
+    "title": "Do urban tree hydraulics limit their transpirational cooling? A comparison between temperate and hot arid climates",
+    "url": "https://doi.org/10.1016/j.uclim.2023.101554",
+    "note": "Abstract and highlights. Munich and Beer Sheva, crown area and transpiration in several urban settings."
+  },
+  {
+    "id": "E39",
+    "author": "R. G. Allen, L. S. Pereira, D. Raes and M. Smith",
+    "year": "1998",
+    "title": "Crop evapotranspiration, FAO Irrigation and Drainage Paper 56, chapter 5",
+    "url": "https://www.fao.org/4/X0490E/x0490e0a.htm",
+    "note": "The single and dual crop-coefficient approaches and the conditions assumed in this edition."
+  },
+  {
+    "id": "E40",
+    "author": "R. G. Allen, L. S. Pereira, D. Raes and M. Smith",
+    "year": "1998",
+    "title": "Crop evapotranspiration, FAO Irrigation and Drainage Paper 56, chapter 10",
+    "url": "https://www.fao.org/4/x0490e/x0490e0g.htm",
+    "note": "Example 47, crop overlap and the sections on clothesline and oasis effects. Same edition as E39."
+  },
+  {
+    "id": "E41",
+    "author": "J. Ezzahar, A. Chehbouni, S. Er-Raki, S. Khabba and L. Hanich",
+    "year": "2009",
+    "title": "Estimating and monitoring seasonal water consumption of olive orchards in a semi-arid region (Morocco) using the Eddy-covariance system",
+    "url": "https://ressources.ciheam.org/om/pdf/a88/00801182.pdf",
+    "note": "Agdal orchard. Experimental dates, farmer's estimate, seasonal fluxes and irrigation timing. Two different residuals are given for the alternative irrigation estimate."
+  },
+  {
+    "id": "E42",
+    "author": "G. Aouade et al.",
+    "year": "2020",
+    "title": "Evapotranspiration partition using the multiple energy balance version of the ISBA-A-gs land surface model over two irrigated crops in a semi-arid Mediterranean region (Marrakech, Morocco)",
+    "url": "https://doi.org/10.5194/hess-24-3789-2020",
+    "note": "Agdal revisited. Field conditions in July 2003, the energy balance, evaporation and transpiration. Some observations overlap the earlier work."
+  },
+  {
+    "id": "E43",
+    "author": "I. Ben Aissa, S. Bouarfa, O. Roupsard and R. Majdoub",
+    "year": "2019",
+    "title": "Is it true that date-palm consumes a lot of water?",
+    "url": "https://doi.org/10.31015/jaefs.2019.2.3",
+    "note": "Abstract. One year of sap-flow measurements in a Tunisian palm and grass system with a shallow water table."
+  },
+  {
+    "id": "E44",
+    "author": "Direction Générale du Génie Rural et de l’Exploitation des Eaux, Tunisia",
+    "year": "2020",
+    "title": "Water Reuse 2050, plan directeur national de réutilisation des eaux usées traitées en Tunisie. Phase 1, diagnostic",
+    "url": "https://cc-tunisie.com/wp-content/uploads/2022/06/1.-Rapport-phase-1-Diagnostic.pdf",
+    "note": "30 April version, section 6.4.2, pp. 100–101. Observations from irrigation networks and golf courses on storage, metering, quality, power and spare capacity."
+  },
+  {
+    "id": "E45",
+    "author": "World Bank",
+    "year": "2021",
+    "title": "Implementation Completion and Results Report, Tunisia Northern Tunis Wastewater Project (ICR00005574)",
+    "url": "https://documents1.worldbank.org/curated/en/376661641855326540/pdf/Tunisia-Northern-Tunis-Wastewater-Project.pdf",
+    "note": "Tables 5–6 and paragraphs 49–50. The volume in the table differs from the narrative. Reuse at the existing perimeter and a separate agreement on future use."
+  },
+  {
+    "id": "E46",
+    "author": "O. Kfir, A. Tal, A. Gross and E. Adar",
+    "year": "2012",
+    "title": "The effect of reservoir operational features on recycled wastewater quality",
+    "url": "https://doi.org/10.1016/j.resconrec.2012.08.002",
+    "note": "Methods and sections 5.1–5.3. Sixty reservoirs in Israel during the 2008 irrigation season. The report compares samples with criteria used at the time."
+  },
+  {
+    "id": "E47",
+    "author": "US Environmental Protection Agency and US Agency for International Development",
+    "year": "2012",
+    "title": "2012 Guidelines for Water Reuse",
+    "url": "https://www.epa.gov/sites/default/files/2019-08/documents/2012-guidelines-water-reuse.pdf",
+    "note": "Peak demand management and examples of customers with interruptible supplies in Brevard County. A historical operating example, without authority in North Africa."
   }
 ]

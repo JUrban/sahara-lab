@@ -367,6 +367,162 @@
     ],
     "note": "How much of the difference reached farmers? Subtracting these figures cannot tell us. [J22]"
   },
+  "27": {
+    "type": "Field records",
+    "title": "Three fog collectors in the lower Kuiseb",
+    "unit": "Litres per m² per day, October 1996 to September 1997",
+    "series": [
+      [
+        "Swartbank",
+        0.802
+      ],
+      [
+        "Klipneus",
+        1.043
+      ],
+      [
+        "Soutrivier",
+        0.096
+      ]
+    ],
+    "note": "The shortest pipe served the poorest collector. Wind damage and missing days complicate comparisons. [K17]"
+  },
+  "28": {
+    "type": "Field trials",
+    "title": "What four extra modules bought in Sebseb",
+    "unit": "Water pumped in m³ on a sunny test day",
+    "series": [
+      [
+        "12 modules",
+        43
+      ],
+      [
+        "16 modules",
+        48.37
+      ],
+      [
+        "20 modules",
+        53.07
+      ]
+    ],
+    "note": "Each arrangement ran on a different day in October 2020. A three-day test cannot establish annual output. [K22]"
+  },
+  "29": {
+    "type": "Field comparison",
+    "title": "What grew beneath the thicket?",
+    "unit": "Mean herbaceous mass in grams per m²",
+    "series": [
+      [
+        "Reference grassland",
+        1281.7
+      ],
+      [
+        "Degraded grassland",
+        147.3
+      ],
+      [
+        "Sparse mesquite",
+        59.9
+      ],
+      [
+        "Dense mesquite",
+        5.7
+      ],
+      [
+        "Restored grassland",
+        678
+      ]
+    ],
+    "note": "Plots with different histories. The two bottom groups had the same mean species count per plot to the published precision. [L16]"
+  },
+  "30": {
+    "type": "Reconstruction",
+    "title": "Sediment behind the Nianyangou dam",
+    "unit": "Approximate tonnes retained per year based on 0.181 km²",
+    "series": [
+      [
+        "1960–64",
+        4746
+      ],
+      [
+        "1965–83",
+        1012
+      ],
+      [
+        "1984–90",
+        3463
+      ]
+    ],
+    "note": "Changing the dates can reverse the story. Includes a very large sediment input in 1984. [L43]"
+  },
+  "31": {
+    "type": "Scenario",
+    "title": "Same colour, different heat transfer",
+    "unit": "Sensible heat at midday in watts per m² of ground",
+    "series": [
+      [
+        "Open soil",
+        300
+      ],
+      [
+        "Dry crowns",
+        420
+      ],
+      [
+        "Watered crowns",
+        130
+      ]
+    ],
+    "note": "The two planted plots reflect the same amount of sunlight. Their water budgets differ."
+  },
+  "35": {
+    "type": "Derived schedules",
+    "title": "What a nominal hectare might draw",
+    "unit": "Annual irrigation in m³/ha, rounded to the nearest unit",
+    "series": [
+      [
+        "Sidr, treated supply",
+        2187
+      ],
+      [
+        "Ghaf, treated supply",
+        2608
+      ],
+      [
+        "Guide woodland",
+        15000
+      ],
+      [
+        "Luxor poplar model",
+        31104
+      ]
+    ],
+    "note": "Different places, objectives and water supplies. The UAE figures assume a sparse, mature grid. The Luxor estimate is from Table 4. [E36] [E37] [G21]"
+  },
+  "36": {
+    "type": "Scenario",
+    "title": "A second interruption in the hot season",
+    "unit": "Required usable storage in m³ at 25 ha, before losses",
+    "series": [
+      [
+        "No time to refill",
+        18000
+      ],
+      [
+        "10 days to refill",
+        15600
+      ],
+      [
+        "20 days to refill",
+        13200
+      ],
+      [
+        "38 days to refill",
+        9000
+      ]
+    ],
+    "note": "Two three-day shutdowns. Each operating day between them returns up to 240 m³ to storage."
+  },
   "00": {
     "type": "Editorial judgement",
     "title": "What would we do next?",

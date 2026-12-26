@@ -35,6 +35,8 @@ MARKS = (
     "Drought", "Monitoring", "Project finance", "Governance",
     "Negev", "Water reuse", "Morocco", "Egypt", "Niger", "Pastoralism",
     "Green Sahara", "Dust", "Foggaras", "Fossil water", "Namibia", "Solar power",
+    "Invasive plants", "China", "Heat", "Rain", "Wetlands", "Wildlife",
+    "Tree water use", "Supply interruptions",
 )
 
 
