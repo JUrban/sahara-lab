@@ -1,0 +1,512 @@
+[
+ {
+  "n": 1,
+  "t": "UCL • The Sahara, p. 5",
+  "d": "Approximate area, rainfall and seasonal circulation.",
+  "url": "https://discovery.ucl.ac.uk/id/eprint/10125947/1/Sahara.pdf#page=5"
+ },
+ {
+  "n": 2,
+  "t": "Climate of the Past • Lakes during the mid-Holocene",
+  "d": "Orbital changes, northward monsoon and lake feedbacks.",
+  "url": "https://cp.copernicus.org/articles/19/1891/2023/cp-19-1891-2023.html"
+ },
+ {
+  "n": 3,
+  "t": "IPCC AR6 • Working Group I, chapter 8",
+  "d": "Palaeoclimate, changing water cycles and model limitations.",
+  "url": "https://www.ipcc.ch/report/ar6/wg1/chapter/chapter-8/"
+ },
+ {
+  "n": 4,
+  "t": "Brandt et al. • Nature, 2020",
+  "d": "Mapped tree crowns and canopy cover across aridity classes in West Africa.",
+  "url": "https://www.nature.com/articles/s41586-020-2824-5"
+ },
+ {
+  "n": 5,
+  "t": "Durant et al. • Diversity and Distributions",
+  "d": "Historical loss of large vertebrates in the Sahara.",
+  "url": "https://onlinelibrary.wiley.com/doi/full/10.1111/ddi.12157"
+ },
+ {
+  "n": 6,
+  "t": "UNESCO • Ennedi Massif, Chad",
+  "d": "Permanent canyon water, wildlife, human use and cultural heritage.",
+  "url": "https://whc.unesco.org/en/list/1475/"
+ },
+ {
+  "n": 7,
+  "t": "Ecology and Evolution • Eastern Saharan acacias",
+  "d": "Field observations of scattered trees in periodically flooded valleys.",
+  "url": "https://onlinelibrary.wiley.com/doi/full/10.1002/ece3.1851"
+ },
+ {
+  "n": 8,
+  "t": "BGCI • Saharan cypress",
+  "d": "Relict trees on the Tassili n’Ajjer plateau. No current population estimate used.",
+  "url": "https://www.bgci.org/wp/wp-content/uploads/2023/02/Saharan-Cypress-Global-Trees-PDF-version.pdf#page=1"
+ },
+ {
+  "n": 9,
+  "t": "USGS • Farmer-managed restoration in Niger, 2018",
+  "d": "Estimates of area influenced, policy and observed tree density.",
+  "url": "https://www.usgs.gov/publications/farmer-managed-restoration-agroforestry-parklands-niger"
+ },
+ {
+  "n": 10,
+  "t": "Aker & Jack • Harvesting the Rain",
+  "d": "Randomized evaluation of training and transfers for half-moon adoption.",
+  "url": "https://www.atai-research.org/wp-content/uploads/2022/01/rest_a_01404.pdf#page=1"
+ },
+ {
+  "n": 11,
+  "t": "Mishra et al. • Scientific Reports, 2023",
+  "d": "Peak NDVI at 18 sites before and after treatment, with seven paired comparisons.",
+  "url": "https://www.nature.com/articles/s41598-022-27242-3"
+ },
+ {
+  "n": 12,
+  "t": "UNU-EHS & WFP • Niger assessment, table 2, p. 24",
+  "d": "Government establishment costs from 2022 and assumed maintenance rate.",
+  "url": "https://eca-network.org/wp-content/uploads/2024/10/WFP_UNU_Final-ReportNiger.pdf#page=24"
+ },
+ {
+  "n": 13,
+  "t": "FAO • Sustainable Land Management in Practice",
+  "d": "Parkland management and tree functions on Sahelian farms.",
+  "url": "https://www.fao.org/4/i1861e/i1861e08.pdf#page=15"
+ },
+ {
+  "n": 14,
+  "t": "Frontiers in Environmental Science • Senegal, 2023",
+  "d": "Fencing, livestock access and the economics of silvopastoral projects.",
+  "url": "https://www.frontiersin.org/journals/environmental-science/articles/10.3389/fenvs.2023.1073124/full"
+ },
+ {
+  "n": 15,
+  "t": "World Bank • A decade of Sahel pastoralism projects",
+  "d": "Transhumance routes, access to water and conflict resolution.",
+  "url": "https://blogs.worldbank.org/en/africacan/reinforcing-pastoralism-in-the-sahel-and-west-africa-a-decade-of-progress-and-the-path-forward"
+ },
+ {
+  "n": 16,
+  "t": "Mirzabaev et al. • Nature Sustainability",
+  "d": "Economic targeting and conflict-related limits on accessible land.",
+  "url": "https://www.nature.com/articles/s41893-021-00801-8"
+ },
+ {
+  "n": 17,
+  "t": "FAO • Water Harvesting, chapter 3",
+  "d": "Rainfall, runoff variability and the need for local field measurements.",
+  "url": "https://www.fao.org/4/u3160e/u3160e05.htm"
+ },
+ {
+  "n": 18,
+  "t": "Green Roads for Water • Road harvesting techniques",
+  "d": "Road drainage, borrowing catchments and productive use of runoff.",
+  "url": "https://roadsforwater.org/guideline/roads-for-water-harvesting-in-semiarid-areas/techniques-for-road-water-harvesting/"
+ },
+ {
+  "n": 19,
+  "t": "Water • Jessour in southeast Tunisia, 2023",
+  "d": "Terrace components and upstream versus downstream soil water.",
+  "url": "https://www.mdpi.com/2073-4441/15/7/1361"
+ },
+ {
+  "n": 20,
+  "t": "UNCCD • Water-spreading weirs",
+  "d": "Dry valley rehabilitation in Burkina Faso, Niger and Chad.",
+  "url": "https://www.unccd.int/best-practice/water-spreading-weirs"
+ },
+ {
+  "n": 21,
+  "t": "FAO • Fighting sand encroachment, Forestry Paper 158",
+  "d": "Dune stabilization and the Mauritanian experience.",
+  "url": "https://www.fao.org/4/i1488e/i1488e00.htm"
+ },
+ {
+  "n": 22,
+  "t": "USGS • Possibilities and pitfalls of biocrust recovery",
+  "d": "Disturbance and uncertain recovery across dryland ecosystems.",
+  "url": "https://www.usgs.gov/publications/navigating-possibilities-and-pitfalls-biocrust-recovery-a-changing-climate"
+ },
+ {
+  "n": 23,
+  "t": "Journal of Hydrology, Regional Studies • Tunisia",
+  "d": "Model of aquifer recharge measures in arid southeastern Tunisia.",
+  "url": "https://www.sciencedirect.com/science/article/pii/S2214581825008560"
+ },
+ {
+  "n": 24,
+  "t": "Sustainable Water Resources Management • Middle Drâa",
+  "d": "Oasis water governance in southeastern Morocco.",
+  "url": "https://link.springer.com/article/10.1007/s40899-025-01210-x"
+ },
+ {
+  "n": 25,
+  "t": "FAO • Gafsa oases, Tunisia",
+  "d": "Multi-level agriculture under the shade of palms.",
+  "url": "https://www.fao.org/giahs/giahs-around-the-world/gafsa-oases--tunisia/sustainable-agrifood-systems-giahs-aproach/en"
+ },
+ {
+  "n": 26,
+  "t": "FAO • Ghout oasis system, El Oued",
+  "d": "Planting hollows, date palms and access to groundwater in Algeria.",
+  "url": "https://www.fao.org/giahs/around-the-world/detail/algeria-ghout-oasis-system/en"
+ },
+ {
+  "n": 27,
+  "t": "UNESCO • Water measurers of Touat and Tidikelt",
+  "d": "Customary water allocation and skills in Algerian foggara networks.",
+  "url": "https://ich.unesco.org/en/USL/knowledge-and-skills-of-the-water-measurers-of-the-foggaras-or-water-bailiffs-of-touat-and-tidikelt-01274"
+ },
+ {
+  "n": 28,
+  "t": "UNECE • North Western Sahara Aquifer System, 2020",
+  "d": "Transboundary abstraction, recharge pressure and cooperation.",
+  "url": "https://unece.org/media/environment/Water-Convention/press/350347"
+ },
+ {
+  "n": 29,
+  "t": "IAEA • Nubian Sandstone Aquifer System project",
+  "d": "Fossil water shared by Chad, Egypt, Libya and Sudan.",
+  "url": "https://www.iaea.org/sites/default/files/documents/tc/Nubian-flyer.pdf#page=1"
+ },
+ {
+  "n": 30,
+  "t": "FAO • Guidance on realizing real water savings",
+  "d": "Consumption and return flows at field and basin scales.",
+  "url": "https://www.fao.org/family-farming/detail/en/c/1447785/"
+ },
+ {
+  "n": 31,
+  "t": "Forest Ecology and Management • Serapium plantation",
+  "d": "Location, 210 ha study plantation and municipal water source in Egypt.",
+  "url": "https://www.sciencedirect.com/science/article/pii/S037811272100918X"
+ },
+ {
+  "n": 32,
+  "t": "Evett et al. • Woody crops in Egypt, 2011",
+  "d": "Program target volumes, irrigation design and groundwater risk.",
+  "url": "https://research.fs.usda.gov/treesearch/38824"
+ },
+ {
+  "n": 33,
+  "t": "World Bank • Scaling Water Reuse, §1.3, fig. 16",
+  "d": "Treatment costs for reuse and desalination, before collection and distribution.",
+  "url": "https://documents1.worldbank.org/curated/en/099052025124041274/pdf/P506854-7d49fde0-2526-4bcc-8a85-2a7d1d294ee4.pdf#page=29"
+ },
+ {
+  "n": 34,
+  "t": "WHO • Safe use of wastewater in agriculture",
+  "d": "Exposure controls, local health targets and monitoring.",
+  "url": "https://www.who.int/teams/environment-climate-change-and-health/water-sanitation-and-health/sanitation-safety/guidelines-for-safe-use-of-wastewater-greywater-and-excreta"
+ },
+ {
+  "n": 35,
+  "t": "FAO • Water Quality for Agriculture, Paper 29",
+  "d": "Salinity, infiltration, drainage, leaching and specific ion toxicity.",
+  "url": "https://www.fao.org/4/t0234e/t0234e00.htm?trk=article-ssr-frontend-pulse_little-text-block"
+ },
+ {
+  "n": 36,
+  "t": "Journal of Arid Environments • Sidi Ifni, 2024",
+  "d": "Operational annual fog yields at the Moroccan mountain site.",
+  "url": "https://www.sciencedirect.com/science/article/pii/S0140196324000545"
+ },
+ {
+  "n": 37,
+  "t": "Barron-Gafford et al. • Nature Sustainability, 2019",
+  "d": "Dryland agrivoltaics in the US. Transfer to North Africa requires testing.",
+  "url": "https://www.nature.com/articles/s41893-019-0364-5"
+ },
+ {
+  "n": 38,
+  "t": "Desalination • Wind-driven seawater greenhouses",
+  "d": "Design and modelling of evaporative cooling and brine use.",
+  "url": "https://www.sciencedirect.com/science/article/pii/S0011916417302400"
+ },
+ {
+  "n": 39,
+  "t": "ICBA • Salicornia and saline irrigation",
+  "d": "UAE field research on salt leaching and risks to groundwater.",
+  "url": "https://www.biosaline.org/publications/drainage-salt-leaching-impacts-and-growth-salicornia-bigelovii-irrigated-different"
+ },
+ {
+  "n": 40,
+  "t": "Kim et al. • Nature Communications, 2018",
+  "d": "Adsorption-based water collection in arid air and limits of condensation.",
+  "url": "https://www.nature.com/articles/s41467-018-03162-7"
+ },
+ {
+  "n": 41,
+  "t": "IEA • Wired for water",
+  "d": "Electricity consumption ranges for seawater reverse osmosis.",
+  "url": "https://www.iea.org/commentaries/wired-for-water-how-electrification-is-transforming-desalination"
+ },
+ {
+  "n": 42,
+  "t": "World Bank • The Role of Desalination, table ES.1",
+  "d": "Historical cost ranges by sea and process in 2016 US dollars.",
+  "url": "https://documents1.worldbank.org/curated/en/476041552622967264/pdf/135312-WP-PUBLIC-14-3-2019-12-3-35-W.pdf#page=17"
+ },
+ {
+  "n": 43,
+  "t": "Chambre d’agriculture Souss-Massa • Chtouka",
+  "d": "Project area, cost, water conveyance and intended aquifer protection.",
+  "url": "https://chambreagriculturesm.com/fr/dessalement-de-leau-de-mer-pour-lirrigation-de-la-plaine-du-chtouka-et-lalimentation-en-eau-potable-du-grand-agadir/"
+ },
+ {
+  "n": 44,
+  "t": "UNEP • Towards sustainable desalination",
+  "d": "Risks from concentrate, heat and reduced oxygen in coastal ecosystems.",
+  "url": "https://www.unep.org/en/news-and-stories/story/towards-sustainable-desalination"
+ },
+ {
+  "n": 45,
+  "t": "Energy Institute • Statistical Review of World Energy 2025",
+  "d": "Global 2024 electricity generation benchmark, reproduced by KPMG.",
+  "url": "https://assets.kpmg.com/content/dam/kpmgsites/sg/pdf/2025/08/2025-statistical-review-of-world-energy.pdf#page=54"
+ },
+ {
+  "n": 46,
+  "t": "FAO • Crop water needs, chapter 2, table 5",
+  "d": "Total seasonal crop water needs before deducting effective rainfall.",
+  "url": "https://www.fao.org/4/S2022E/s2022e02.htm"
+ },
+ {
+  "n": 47,
+  "t": "Geomorphology • Origin of the Qattara Depression",
+  "d": "Closed basin, terrain and salt processes in Egypt’s Western Desert.",
+  "url": "https://www.sciencedirect.com/science/article/abs/pii/S0169555X01001520"
+ },
+ {
+  "n": 48,
+  "t": "World Bank • Lake Chad development and climate resilience",
+  "d": "Planned evaluation of possible interbasin transfers and competing uses.",
+  "url": "https://documents.worldbank.org/curated/en/489801468186879029/pdf/Main-report.pdf#page=38"
+ },
+ {
+  "n": 49,
+  "t": "World Meteorological Organization • Weather modification",
+  "d": "What cloud seeding can do in suitable conditions and its limits.",
+  "url": "https://wmo.int/content/wmo-statement-weather-modification"
+ },
+ {
+  "n": 50,
+  "t": "Li et al. • Science, 2018",
+  "d": "Simulated Saharan wind and solar expansion with rainfall feedbacks.",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/30190404/"
+ },
+ {
+  "n": 51,
+  "t": "Geophysical Research Letters • Large Sahara solar farms",
+  "d": "Modelled remote effects, including rainfall redistribution.",
+  "url": "https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2020GL090789"
+ },
+ {
+  "n": 52,
+  "t": "NASA Earth Observatory • Dust off Africa’s coast",
+  "d": "Transport of phosphorus from Saharan dust toward the Amazon.",
+  "url": "https://science.nasa.gov/earth/earth-observatory/thick-dust-plumes-obscure-africas-coast-85423/"
+ },
+ {
+  "n": 53,
+  "t": "Kemena • Kiel dissertation, chapter 2",
+  "d": "Chapter 2 abstract, PDF p. 37. The 26% is simulated Saharan moisture recycling.",
+  "url": "https://macau.uni-kiel.de/servlets/MCRFileNodeServlet/dissertation_derivate_00007522/Diss_Kemena_2018.pdf#page=37"
+ },
+ {
+  "n": 54,
+  "t": "Communications Earth & Environment • Clouds, 2025",
+  "d": "Abstract and results. The 121 km² distinction concerns cloud enhancement.",
+  "url": "https://nora.nerc.ac.uk/id/eprint/539036/1/N539036JA.pdf#page=1"
+ },
+ {
+  "n": 55,
+  "t": "JGR Atmospheres • Great Green Wall and the monsoon, 2026",
+  "d": "Coupled model with prescribed vegetation in the northern Sahel.",
+  "url": "https://onlinelibrary.wiley.com/doi/10.1029/2026JD046818"
+ },
+ {
+  "n": 56,
+  "t": "Scientific Reports • Algeria’s Green Dam, 2026",
+  "d": "Historical pine planting and modelling of alternative species.",
+  "url": "https://www.nature.com/articles/s41598-026-68343-7"
+ },
+ {
+  "n": 57,
+  "t": "Agricultural Water Management • Buried clay pots",
+  "d": "Traditional irrigation with porous unglazed containers.",
+  "url": "https://www.sciencedirect.com/science/article/pii/S0378377400001190"
+ },
+ {
+  "n": 58,
+  "t": "UNEP • Guidelines on mangrove ecosystem restoration",
+  "d": "Site suitability, tidal flows and avoiding damage to other habitats.",
+  "url": "https://wedocs.unep.org/bitstream/handle/20.500.11822/33253/GMER.pdf?isAllowed=y&sequence=1#page=28"
+ },
+ {
+  "n": 59,
+  "t": "Ahram Online • Qattara project decision, 12 May 2026",
+  "d": "Reporting on the Egyptian government review of the seawater project.",
+  "url": "https://english.ahram.org.eg/newscontent/1/1235/567838/egypt/urban--transport/egypt-scraps-qattara-depression-seawater-power-pro.aspx"
+ },
+ {
+  "n": 60,
+  "t": "Nature Communications • Sahel rainfall feedbacks, 2017",
+  "d": "Evidence of vegetation and rainfall interactions associated with recycling.",
+  "url": "https://www.nature.com/articles/s41467-017-02021-1"
+ },
+ {
+  "n": 61,
+  "t": "Bayen et al. • Journal of Forestry Research, 2016",
+  "d": "Twenty-month comparison of three planting methods in Burkina Faso.",
+  "url": "https://agris.fao.org/search/en/records/65de54490f3e94b9e5cd90b6"
+ },
+ {
+  "n": 62,
+  "t": "Wade et al. • Senegal field trials, 2018",
+  "d": "Two years of monitoring ten species and spontaneous regrowth in Ferlo.",
+  "url": "https://www.stockholmresilience.org/publications/publications/2018-07-02-biodiversity-field-trials-to-inform-reforestation-and-natural-resource-management-strategies-along-the-african-great-green-wall-in-senegal.html"
+ },
+ {
+  "n": 63,
+  "t": "Serraye et al. • Scientific Reports, 2025",
+  "d": "Measured biomass under treated water and fresh water in the Algerian Sahara.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12117147/"
+ },
+ {
+  "n": 64,
+  "t": "UNEP • Ouarzazate, Morocco",
+  "d": "Greenbelt irrigation and competition for reservoir water.",
+  "url": "https://www.unep.org/en/news-and-stories/story/wastewater-oasis-greening-desert"
+ },
+ {
+  "n": 65,
+  "t": "FAO • Global guidelines for dryland restoration, 2015",
+  "d": "Niger protection labour at $20/ha, PDF p. 115. Invasive plant risks, PDF p. 75.",
+  "url": "https://www.unccd.int/sites/default/files/library/590_a-i5036e.pdf#page=115"
+ },
+ {
+  "n": 66,
+  "t": "African Union • Great Green Wall Initiative",
+  "d": "African leadership, origins in 2007 and the integrated 2024–2034 strategy.",
+  "url": "https://www.au.int/en/ggwi"
+ },
+ {
+  "n": 67,
+  "t": "Energy • Passive radiative cooling for dew, 2006",
+  "d": "Tests of foil condensers in several climates. The seedling device is a proposed adaptation.",
+  "url": "https://www.sciencedirect.com/science/article/pii/S0360544206000168"
+ },
+ {
+  "n": 68,
+  "t": "Frontiers in Water • Fog harvesting systems, 2021",
+  "d": "Review of collection methods. The monitoring period on page 23 is a proposed safeguard.",
+  "url": "https://www.frontiersin.org/journals/water/articles/10.3389/frwa.2021.675269/full"
+ },
+ {
+  "n": 69,
+  "t": "HaMaarag • State of Nature in Israel, 2022",
+  "d": "Chapter 2. Woody cover in the desert and transition zones since 1985.",
+  "url": "https://hamaarag.org.il/wp-content/uploads/2022/11/State-of-Nature-Report-2022-Trends-and-Threats-English-summary-1.pdf"
+ },
+ {
+  "n": 70,
+  "t": "Biogeosciences • Long-term Yatir observations, 2026",
+  "d": "Site description. Forest area, planting period and species on the northern Negev fringe.",
+  "url": "https://bg.copernicus.org/articles/23/8097/2026/"
+ },
+ {
+  "n": 71,
+  "t": "Biogeosciences • Aleppo pine drought response, 2024",
+  "d": "Section 2.1. Rainfall, evaporation and six to eight dry months at Yatir.",
+  "url": "https://bg.copernicus.org/articles/21/2973/2024/"
+ },
+ {
+  "n": 72,
+  "t": "Plants • Irrigation and Mediterranean pine, 2026",
+  "d": "Yatir site description. Distinguishes the established forest from irrigation experiments.",
+  "url": "https://doi.org/10.3390/plants15050722"
+ },
+ {
+  "n": 73,
+  "t": "Preisler et al. • Functional Ecology, 2019",
+  "d": "Drought mortality varied greatly between plots. Rock cover mattered for survival.",
+  "url": "https://doi.org/10.1111/1365-2435.13302"
+ },
+ {
+  "n": 74,
+  "t": "Pozner et al. • Forest Ecology and Management, 2022",
+  "d": "Figure 2. Natural pine seedlings surviving the first summer in five survey years.",
+  "url": "https://doi.org/10.1016/j.foreco.2021.119966"
+ },
+ {
+  "n": 75,
+  "t": "Evenari et al. • Runoff agriculture in the Negev",
+  "d": "Shivta and Avdat. Catchment ratios, fruit trees and flood records at reconstructed farms.",
+  "url": "https://cms.fogquest.org/wp-content/uploads/2024/02/Evenari-et-al-1971-Runoff.pdf"
+ },
+ {
+  "n": 76,
+  "t": "World Agroforestry • Harvesting rainfall in Israel",
+  "d": "Avdat and Wadi Mashash. Runoff, storage in deep soil and small tree basins.",
+  "url": "https://apps.worldagroforestry.org/Units/Library/Books/Book%2077/meteorology%20and%20agroforestry/html/water_harvesting_based.htm?n=33"
+ },
+ {
+  "n": 77,
+  "t": "Ashkenazi et al. • Fruit trees in the Negev Highlands, 2015",
+  "d": "Trees in older groves, many planted by Bedouins, surviving on runoff for decades.",
+  "url": "https://doi.org/10.1080/07929978.2014.895561"
+ },
+ {
+  "n": 78,
+  "t": "Water • Jessour and soil moisture in Tunisia, 2020",
+  "d": "Zammour. One year of measurements in two neighbouring gullies.",
+  "url": "https://www.mdpi.com/2073-4441/12/1/295"
+ },
+ {
+  "n": 79,
+  "t": "Paz-Kagan et al. • Runoff-fed groves in the Negev, 2017",
+  "d": "Four basins and a reference watershed. Soil and plant productivity above and below groves.",
+  "url": "https://doi.org/10.1016/j.jaridenv.2017.07.015"
+ },
+ {
+  "n": 80,
+  "t": "Central and Northern Arava R&D • Agricultural profile",
+  "d": "Farm area and crop mix in the Arava and Sodom Valley service area in 2019/20.",
+  "url": "https://en.agri.arava.co.il/about"
+ },
+ {
+  "n": 81,
+  "t": "Applied Geochemistry • Groundwater in the central Arava",
+  "d": "Regional setting. Rainfall, wells and irrigation with fresh and brackish water.",
+  "url": "https://doi.org/10.1016/j.apgeochem.2015.09.017"
+ },
+ {
+  "n": 82,
+  "t": "USGS • Contamination beneath farms in the central Arava",
+  "d": "Field evidence of salt and nitrate movement below irrigated plots.",
+  "url": "https://www.usgs.gov/publications/contamination-groundwater-under-cultivated-fields-arid-environment-central-arava"
+ },
+ {
+  "n": 83,
+  "t": "OECD • Israel’s sustainable water management plans",
+  "d": "National wastewater reuse for agriculture. The percentage refers to effluent.",
+  "url": "https://www.oecd.org/en/publications/ipac-policies-in-practice_22632907-en/israel-s-sustainable-water-management-plans_d81db5f5-en.html"
+ },
+ {
+  "n": 84,
+  "t": "Mekorot • Shafdan and the Third Line to the Negev",
+  "d": "Operator’s account of annual transfers to farms. Existing demand uses this water.",
+  "url": "https://www.mekorot-int.com/blog/project/shepdan/"
+ },
+ {
+  "n": 85,
+  "t": "Arava R&D • Soil and water",
+  "d": "Local trials on saline irrigation, root-zone management and water efficiency.",
+  "url": "https://en.agri.arava.co.il/departments-view/soil-and-water"
+ }
+]
