@@ -1,0 +1,394 @@
+[
+  {
+    "id": "D01",
+    "author": "Majed M. Abu-Zreig, Yukuo Abe and Hiroko Isoda",
+    "year": "2006",
+    "title": "The auto-regulative capability of pitcher irrigation system",
+    "url": "https://doi.org/10.1016/j.agwat.2006.05.002",
+    "note": "Laboratory tests of seepage and pressure gradients."
+  },
+  {
+    "id": "D02",
+    "author": "Padma Vasudevan et al.",
+    "year": "2011",
+    "title": "Buried clay pot irrigation for efficient and controlled water delivery",
+    "url": "https://pure.aston.ac.uk/ws/files/3795311/Buried_clay_pot_irrigation.pdf",
+    "note": "Pages 645–652. Five vessels and two years of outdoor measurements."
+  },
+  {
+    "id": "D03",
+    "author": "C. C. Kefa et al.",
+    "year": "2013",
+    "title": "Comparison of Water Use Savings and Crop Yields for Clay Pot and Furrow Irrigation Methods in Lake Bogoria, Kenya",
+    "url": "https://repository.nrf.go.ke/items/808204c0-24b0-4f47-b138-0c56a69c4fcd/full",
+    "note": "Kenya National Research Fund record. Abstract reports applied volumes relative to furrows."
+  },
+  {
+    "id": "D04",
+    "author": "Appropriate Agriculture International",
+    "year": "n.d.",
+    "title": "Sand fixation and tree planting techniques in Mauritania",
+    "url": "https://www.koushu.co.jp/en/wp/wp-content/uploads/News59-4-E.pdf",
+    "note": "AAI News 59, part 2. Field account of windbreak materials and maintenance."
+  },
+  {
+    "id": "D05",
+    "author": "Boualem Remini",
+    "year": "2006",
+    "title": "Étude expérimentale de l’évolution de l’ensablement derrière les brise-vent",
+    "url": "https://crstra.dz/telechargement/journals/jara-5-2006/pdf/journal-algerien-des-regions-arides-n-5-2006.pdf#page=23",
+    "note": "Journal Algérien des Régions Arides 5. Figures 6–13 and Table 1 compare barrier designs."
+  },
+  {
+    "id": "D06",
+    "author": "Romain Marteau et al.",
+    "year": "2011",
+    "title": "The onset of the rainy season and farmers’ sowing strategy for pearl millet cultivation in Southwest Niger",
+    "url": "https://doi.org/10.1016/j.agrformet.2011.05.018",
+    "note": "Ten villages in 2004–09. Field observations and retrospective crop simulations."
+  },
+  {
+    "id": "D07",
+    "author": "Catherine Ky-Dembele et al.",
+    "year": "2023",
+    "title": "Direct seeding of six agroforestry tree species indigenous to the Sahel: the effect of fungicide and planting-hole depth on seed germination and seedling emergence capacity",
+    "url": "https://doi.org/10.1007/s10457-022-00752-9",
+    "note": "Agroforestry Systems 97. Emergence, survival and probability of empty planting spots."
+  },
+  {
+    "id": "D08",
+    "author": "Gabriele Sara et al.",
+    "year": "2024",
+    "title": "Evaluating an autonomous electric robot for real farming applications",
+    "url": "https://doi.org/10.1016/j.atech.2024.100595",
+    "note": "Field speed, towing, vineyard navigation and energy consumption in agricultural trials."
+  },
+  {
+    "id": "D09",
+    "author": "Alexander Curth et al.",
+    "year": "2024",
+    "title": "3D printing earth: Local, circular material processing, fabrication methods, and Life Cycle Assessment",
+    "url": "https://doi.org/10.1016/j.conbuildmat.2024.135714",
+    "note": "Wall prototypes, mixture tests and sensitivity to cement binders."
+  },
+  {
+    "id": "D10",
+    "author": "R. Panagiotou et al.",
+    "year": "2022",
+    "title": "An experimental approach for the investigation of the performance of non-stabilized Compressed Earth Blocks (CEBs) against water-mediated weathering",
+    "url": "https://doi.org/10.1016/j.culher.2022.08.009",
+    "note": "Pages 184–193. Cyprus weathering tests on blocks, an analogue for screens."
+  },
+  {
+    "id": "D11",
+    "author": "Lorena Gómez-Aparicio et al.",
+    "year": "2005",
+    "title": "Canopy vs. soil effects of shrubs facilitating tree seedlings in Mediterranean montane ecosystems",
+    "url": "https://doi.org/10.1111/j.1654-1103.2005.tb02355.x",
+    "note": "Four treatments in two Spanish shrublands tease apart canopy and soil effects."
+  },
+  {
+    "id": "D12",
+    "author": "Ibrahim Konaté et al.",
+    "year": "2025",
+    "title": "The anatomy of survival — What determines seedling fate after planting in West Africa?",
+    "url": "https://doi.org/10.1016/j.foreco.2025.123266",
+    "note": "Côte d’Ivoire trial of planting date, shade and competing vegetation across 16 species."
+  },
+  {
+    "id": "D13",
+    "author": "M. A. M. Aref, E. El-Khoriby and M. A. Hamdan",
+    "year": "2002",
+    "title": "The role of salt weathering in the origin of the Qattara Depression, Western Desert, Egypt",
+    "url": "https://www.sciencedirect.com/science/article/abs/pii/S0169555X01001520",
+    "note": "Field sections and cores contrast groundwater and salts in east and west."
+  },
+  {
+    "id": "D14",
+    "author": "Ahram Online",
+    "year": "2026",
+    "title": "Egypt scraps Qattara Depression seawater power project over environmental, economic concerns",
+    "url": "https://english.ahram.org.eg/NewsContent/3/12/567838/Egypt/Egypt-scraps-Qattara-Depression-seawater-power-project.aspx",
+    "note": "12 May. Report on Egypt’s cabinet statement and risks identified by reviewers."
+  },
+  {
+    "id": "D15",
+    "author": "Binh Pham-Duc et al.",
+    "year": "2020",
+    "title": "The Lake Chad hydrology under current climate change",
+    "url": "https://www.nature.com/articles/s41598-020-62417-w",
+    "note": "Multi-satellite assessment of recent extent, separate pools and storage variation."
+  },
+  {
+    "id": "D16",
+    "author": "Ramazan Caner Sayan and Nidhi Nagabhatla",
+    "year": "2024",
+    "title": "The co-constitution of regional politics and massive infrastructures in the Transaqua water project",
+    "url": "https://doi.org/10.1080/21622671.2022.2043178",
+    "note": "Territory, Politics, Governance 12. Proposal history and regional politics."
+  },
+  {
+    "id": "D17",
+    "author": "Chanel Nzango et al.",
+    "year": "2022",
+    "title": "The Environmental Issues of the Ubangui Water Transfer Project to Lake Chad",
+    "url": "https://doi.org/10.1002/9781119657002.ch25",
+    "note": "Chapter 25. Ubangui and Kotto transfer variant and its environmental implications."
+  },
+  {
+    "id": "D18",
+    "author": "Seawater Greenhouse Somaliland",
+    "year": "n.d.",
+    "title": "The Story",
+    "url": "https://www.sgsomaliland.com/story/",
+    "note": "Project team’s account of the Berbera design and its constraints."
+  },
+  {
+    "id": "D19",
+    "author": "T. Akinaga et al.",
+    "year": "2018",
+    "title": "Brine utilisation for cooling and salt production in wind-driven seawater greenhouses: Design and modelling",
+    "url": "https://doi.org/10.1016/j.desal.2017.10.025",
+    "note": "Design and modelling study of evaporative cooling with brine."
+  },
+  {
+    "id": "D20",
+    "author": "Edward Jones et al.",
+    "year": "2019",
+    "title": "The state of desalination and brine production: A global outlook",
+    "url": "https://doi.org/10.1016/j.scitotenv.2018.12.076",
+    "note": "Historical global estimates of fresh product and concentrate. Environmental and economic limits."
+  },
+  {
+    "id": "D21",
+    "author": "Hu et al.",
+    "year": "2021",
+    "title": "Remote Sensing Characterization of Mountain Excavation and City Construction in Loess Plateau",
+    "url": "https://doi.org/10.1029/2021GL095230",
+    "note": "Earth moved by 2015 and subsequent subsidence observed at Yan’an."
+  },
+  {
+    "id": "D22",
+    "author": "Robert A. Houze Jr.",
+    "year": "2012",
+    "title": "Orographic effects on precipitating clouds",
+    "url": "https://doi.org/10.1029/2011RG000365",
+    "note": "Review of airflow, blocking and precipitation processes in mountainous terrain."
+  },
+  {
+    "id": "D23",
+    "author": "Moussa Ait El Kadi et al.",
+    "year": "2024",
+    "title": "Multi-aspect assessment of operational fog collection systems: A rural development perspective, insights from the Sidi Ifni project in Morocco",
+    "url": "https://doi.org/10.1016/j.jaridenv.2024.105174",
+    "note": "Figure 5 and household interviews. Annual and seasonal variability in fog collection."
+  },
+  {
+    "id": "D24",
+    "author": "Mark Moritz, Chelsea E. Hunter and Paul Scholte",
+    "year": "2024",
+    "title": "Reflooding the coupled human and natural system of the Waza-Logone Floodplain, Cameroon",
+    "url": "https://doi.org/10.3389/fcosc.2024.1384747",
+    "note": "Reflooding history and impacts sections. Figures 3–5 on channels, grasses and wildlife."
+  },
+  {
+    "id": "D25",
+    "author": "Steven R. Evett et al.",
+    "year": "2011",
+    "title": "Opportunities for woody crop production using treated wastewater in Egypt. II. Irrigation strategies",
+    "url": "https://research.fs.usda.gov/download/treesearch/38824.pdf",
+    "note": "Species, soils, local climate and deep percolation in a proposed irrigation programme."
+  },
+  {
+    "id": "D26",
+    "author": "International Energy Agency",
+    "year": "2026",
+    "title": "Wired for water: How electrification is transforming desalination",
+    "url": "https://www.iea.org/commentaries/wired-for-water-how-electrification-is-transforming-desalination",
+    "note": "Energy range for seawater reverse osmosis including auxiliary processes."
+  },
+  {
+    "id": "D27",
+    "author": "SNRTnews",
+    "year": "2024",
+    "title": "Souss-Massa: le dessalement sauve l'activité agricole",
+    "url": "https://snrtnews.com/fr/article/souss-massa-le-dessalement-sauve-lactivite-agricole-99336",
+    "note": "Interviews from Chtouka describing agricultural uses and areas served."
+  },
+  {
+    "id": "D28",
+    "author": "Jessica E. Tierney, Francesco S. R. Pausata and Peter B. deMenocal",
+    "year": "2017",
+    "title": "Rainfall regimes of the Green Sahara",
+    "url": "https://doi.org/10.1126/sciadv.1601503",
+    "note": "Western Saharan leaf-wax reconstruction and comparison with feedback simulations."
+  },
+  {
+    "id": "D29",
+    "author": "Stefan Kröpelin et al.",
+    "year": "2008",
+    "title": "Climate-Driven Ecosystem Succession in the Sahara: The Past 6000 Years",
+    "url": "https://doi.org/10.1126/science.1154913",
+    "note": "Lake Yoa record in northern Chad distinguishes terrestrial drying from local aquatic thresholds."
+  },
+  {
+    "id": "D30",
+    "author": "Peter O. Hopcroft and Paul J. Valdes",
+    "year": "2022",
+    "title": "Green Sahara tipping points in transient climate model simulations of the Holocene",
+    "url": "https://doi.org/10.1088/1748-9326/ac7c2b",
+    "note": "Green and brown starts, orbital forcing and the conditions for rapid transitions."
+  },
+  {
+    "id": "D31",
+    "author": "Yuheng Li et al.",
+    "year": "2023",
+    "title": "Contribution of lakes in sustaining the Sahara greening during the mid-Holocene",
+    "url": "https://cp.copernicus.org/articles/19/1891/2023/",
+    "note": "Model methods and lake extent experiments, including the minimum depth assumption."
+  },
+  {
+    "id": "D32",
+    "author": "Jessica Ruijsch et al.",
+    "year": "2025",
+    "title": "Scale-dependent cloud enhancement from land restoration in West African drylands",
+    "url": "https://doi.org/10.1038/s43247-025-02154-y",
+    "note": "Figure 4e and Supplementary Figure 9. Protected area size classes, greenness contrast and cloud frequency."
+  },
+  {
+    "id": "D33",
+    "author": "Christopher M. Taylor et al.",
+    "year": "2011",
+    "title": "Frequency of Sahelian storm initiation enhanced over mesoscale soil-moisture patterns",
+    "url": "https://doi.org/10.1038/ngeo1173",
+    "note": "Satellite analysis of moisture gradients and convective initiation during five wet seasons."
+  },
+  {
+    "id": "D34",
+    "author": "Yan Yu et al.",
+    "year": "2017",
+    "title": "Observed positive vegetation-rainfall feedbacks in the Sahel dominated by a moisture recycling mechanism",
+    "url": "https://doi.org/10.1038/s41467-017-02021-1",
+    "note": "Seasonal statistical attribution and alternative explanations for late monsoon persistence."
+  },
+  {
+    "id": "D35",
+    "author": "AMMA-CATCH and THEIA-OZCAR",
+    "year": "2021",
+    "title": "Precipitation dataset (5 minutes rainfall), 30 long-term stations over the Niamey square degree site (16 000 km²), Niger",
+    "url": "https://catalogue.theia.data-terra.org/meta/TheiaOZCAR.CATC_DAT_CL.Rain_N",
+    "note": "Catalogue metadata on station spacing, temporal coverage and treatment of missing intervals."
+  },
+  {
+    "id": "D36",
+    "author": "Alona Armstrong et al.",
+    "year": "2016",
+    "title": "Ground-level climate at a peatland wind farm in Scotland is affected by wind turbine operation",
+    "url": "https://doi.org/10.1088/1748-9326/11/4/044024",
+    "note": "Comparison of operational and idle periods at a single site."
+  },
+  {
+    "id": "D37",
+    "author": "Yan Li et al.",
+    "year": "2018",
+    "title": "Climate model shows large-scale wind and solar farms in the Sahara increase rain and vegetation",
+    "url": "https://doi.org/10.1126/science.aar5629",
+    "note": "Model setup, Table S1, Figure 2 and Figure S6. Simulated power, regional responses and efficiency sensitivity."
+  },
+  {
+    "id": "D38",
+    "author": "New and Renewable Energy Authority, Egypt",
+    "year": "2024",
+    "title": "Annual Report 2024",
+    "url": "https://nrea.gov.eg/Content/reports/eng%202024%20final%2022-5-2025.pdf#page=27",
+    "note": "Gulf of El Zayt wind complex and radar monitoring of migration."
+  },
+  {
+    "id": "D39",
+    "author": "Liwei Yang et al.",
+    "year": "2017",
+    "title": "Study on the local climatic effects of large photovoltaic solar farms in desert areas",
+    "url": "https://doi.org/10.1016/j.solener.2017.01.015",
+    "note": "Golmud site observations of albedo and soil temperatures."
+  },
+  {
+    "id": "D40",
+    "author": "Zhengyao Lu et al.",
+    "year": "2021",
+    "title": "Impacts of Large-Scale Sahara Solar Farms on Global Climate and Vegetation Cover",
+    "url": "https://doi.org/10.1029/2020GL090789",
+    "note": "Sections 2 and 3. Coverage prescriptions, global response and fixed-ocean comparison."
+  },
+  {
+    "id": "D41",
+    "author": "World Meteorological Organization",
+    "year": "2025",
+    "title": "WMO Statement on Weather Modification",
+    "url": "https://public.wmo.int/content/wmo-statement-weather-modification",
+    "note": "14 June statement covering evidence through June 2024. Cloud types, evaluation and constraints."
+  },
+  {
+    "id": "D42",
+    "author": "Katja Friedrich et al.",
+    "year": "2020",
+    "title": "Quantifying snowfall from orographic cloud seeding",
+    "url": "https://doi.org/10.1073/pnas.1917204117",
+    "note": "Radar and surface measurements in three Idaho mountain cases."
+  },
+  {
+    "id": "D43",
+    "author": "US Bureau of Reclamation and Kingdom of Morocco",
+    "year": "1989",
+    "title": "Programme Al Ghait – Morocco Winter Snowpack Augmentation Project",
+    "url": "https://www.usbr.gov/tsc/techreferences/rec/R8914.pdf",
+    "note": "Report R-89-14. Project objectives, statistical limitations and recommendations on streamflow evaluation."
+  },
+  {
+    "id": "D44",
+    "author": "Leonard Ornstein, Igor Aleinov and David Rind",
+    "year": "2009",
+    "title": "Irrigated afforestation of the Sahara and Australian Outback to end global warming",
+    "url": "https://www.giss.nasa.gov/pubs/abs/or02000x.html",
+    "note": "Original proposal and modelled precipitation feedback reducing irrigation demand."
+  },
+  {
+    "id": "D45",
+    "author": "Tronje Peer Kemena",
+    "year": "2017",
+    "title": "Assessment of Feedbacks in the Earth System under Anthropogenic Forcing: Two Case Studies",
+    "url": "https://macau.uni-kiel.de/servlets/MCRFileNodeServlet/dissertation_derivate_00007522/Diss_Kemena_2018.pdf#page=37",
+    "note": "Kiel dissertation, chapter 2, especially pp. 30–31. Regional precipitation and evapotranspiration totals."
+  },
+  {
+    "id": "D46",
+    "author": "Gerhard Smiatek and Harald Kunstmann",
+    "year": "2023",
+    "title": "Potential Impact of the Pan-African Great Green Wall on Sahelian Summer Precipitation: A Global Modeling Approach with MPAS",
+    "url": "https://opus.bibliothek.uni-augsburg.de/opus4/frontdoor/index/index/year/2023/docId/105322",
+    "note": "Three hypothetical alignments, ensemble sizes, control biases and significance tests."
+  },
+  {
+    "id": "D47",
+    "author": "Cao et al.",
+    "year": "2026",
+    "title": "The Great Green Wall Strengthens the West African Monsoon",
+    "url": "https://doi.org/10.1029/2026JD046818",
+    "note": "Abstract and plain-language summary. Prescribed vegetation in a coupled model, summer rain and Atlantic response."
+  },
+  {
+    "id": "D48",
+    "author": "Hongbin Yu et al.",
+    "year": "2015",
+    "title": "The fertilizing role of African dust in the Amazon rainforest: A first multiyear assessment based on data from Cloud-Aerosol Lidar and Infrared Pathfinder Satellite Observations",
+    "url": "https://doi.org/10.1002/2015GL063040",
+    "note": "CALIOP measurements for 2007–13, inferred deposition and uncertainty."
+  },
+  {
+    "id": "D49",
+    "author": "S. S. H. Biaou et al.",
+    "year": "2011",
+    "title": "Stress-Driven Changes in the Strength of Facilitation on Tree Seedling Establishment in West African Woodlands",
+    "url": "https://research.wur.nl/en/publications/stress-driven-changes-in-the-strength-of-facilitation-on-tree-see/",
+    "note": "Benin field experiment. The benefit of nurse trees varied through the dry season."
+  }
+]
