@@ -1,0 +1,92 @@
+<main id="main">
+ <section class="hero">
+  <div class="herogrid wrap">
+   <div>
+    <p class="eyebrow">Field guide &amp; research book &nbsp;/&nbsp; 04</p>
+    <h1>Where can the<br>Sahara <em>grow?</em></h1>
+    <p class="intro">Follow a drop of water from a hillside to a root. Explore 72 proposals for the Sahara and Sahel, from tending old stumps to moving a sea.</p>
+    <div class="actions"><a class="btn primary" href="explorer.html#browse">Explore 72 ideas <span>↗</span></a><a class="btn outline" href="research.html">Read the research</a></div>
+   </div>
+   <figure><img src="assets/sahara.jpg" width="1536" height="1024" alt="An illustrated valley with planted half-moons, a wadi, palms and a settlement."><figcaption>01 &nbsp;/&nbsp; Rain caught behind earthen banks &nbsp;·&nbsp; Concept illustration</figcaption></figure>
+  </div>
+ </section>
+ <div class="wrap paths">
+    <a href="explorer.html#p2"><span>01 &nbsp; / &nbsp; Field guide</span><strong>Find a place to start</strong><small>48 pages of options, costs and reasons to stop.</small></a>
+    <a href="research.html#ch-00"><span>02 &nbsp; / &nbsp; Research book</span><strong>Interrogate the evidence</strong><small>@CHAPTERS@ chapters with field reports, models and sources.</small></a>
+    <a href="explorer.html#lab"><span>03 &nbsp; / &nbsp; Calculators</span><strong>Change the assumptions</strong><small>12 calculators with 54 presets and CSV export.</small></a>
+ </div>
+ <section class="wrap chapterlist" id="read">
+    <div class="sectionhead">
+      <div><p class="eyebrow">Reading room &nbsp;/&nbsp; Ch. 01–12</p><h2>Twelve ways into<br>the desert</h2></div>
+      <p>To judge a proposal, start with the place it would change. A working system in a rainy upland may fail a few valleys away. Open a chapter for the evidence behind each group of six ideas.</p>
+    </div>
+    <div class="chaptergrid">@CHAPTERGRID@</div>
+    <div class="actions"><a href="research.html#contents" class="under">All chapters and study notes <span>↗</span></a><a href="explorer.html#p38" class="under">What transfers from Israel? <span>↗</span></a></div>
+ </section>
+ <section id="drought" class="lab">
+   <div class="wrap">
+    <div class="sectionhead">
+      <div><p class="eyebrow">Experiment &nbsp;/&nbsp; Ch. 13</p><h2>Same rain.<br>Different harvest?</h2></div>
+      <div><p>Four wet years. Four dry ones. An empty store. Can a garden meet its annual water target in every year? Move the drought to the start or end and watch what happens.</p><a class="under" href="research.html#ch-13">Read the Zmerten study and model notes ↗</a></div>
+    </div>
+    <noscript><p>Enable JavaScript for the experiment. The worked example and assumptions are in <a href="research.html#ch-13">chapter 13</a>.</p></noscript>
+    <div id="experiment" hidden>
+      <div class="board">
+        <div>
+          <div class="controls"><label for="order">Order of years</label>
+           <select id="order">
+            <option value="WWWWDDDD">Four wet, then four dry</option>
+            <option value="WDWDWDWD">Alternating, wet first</option>
+            <option value="DDDDWWWW">Four dry, then four wet</option>
+            <option value="WWDDWWDD">Two wet, two dry, repeat</option>
+            <option value="WDDDDWWW">A drought in the middle</option>
+           </select>
+          </div>
+          <div id="fields" class="controls"></div>
+          <details><summary>Rain, runoff &amp; delivery</summary><div id="otherfields" class="controls"></div></details>
+          <button type="button" class="linkbutton" id="reset">Restore original example</button>
+        </div>
+        <div class="results">
+          <div id="message" aria-live="polite"></div>
+          <div id="output">
+            <div class="metrics" role="status" id="metrics"></div>
+            <div id="yeargraph" class="chart" aria-hidden="true"></div>
+            <div class="legend"><span>Demand met</span><span>Shortfall</span><span>W = wet &nbsp; D = dry</span></div>
+            <p id="allorders"></p>
+          </div>
+        </div>
+      </div>
+      <details class="yearpanel"><summary>Annual water balance and downloads</summary>
+        <div id="yeartable"></div>
+        <div class="actions"><button type="button" class="btn primary" id="download">Download these 8 years</button>
+        <button type="button" class="btn outline" id="alldownload">Download all 70 orders</button></div>
+      </details>
+      <p class="note">This fictional catchment is separate from the garden. Runoff reaching the roots first meets that year's demand. Surplus can carry over, subject to the capacity and loss you set. Quantities use cubic metres available to plants. Within-year timing, quality, legal access and actual yield are outside the model. The 70 orderings are a sensitivity test without assigned probabilities.</p>
+    </div>
+   </div>
+ </section>
+ <section id="notes" class="wrap further">
+    <div class="sectionhead">
+      <div><p class="eyebrow">Research notes &nbsp;/&nbsp; Ch. 13 onward</p><h2>A closer look</h2></div>
+      <p>Trace individual decisions through field observations, alternative explanations and calculations you can redo.</p>
+    </div>
+    <div class="notelist">@NOTES@</div>
+ </section>
+ <section id="downloads"><div class="wrap">
+    <p class="eyebrow">Library &nbsp;/&nbsp; Edition 04</p>
+    <h2>Read offline. Check the numbers.</h2>
+    <div class="downloads">
+      <div><h3>Books</h3>
+        <a href="Sahara-Field-Guide.pdf">Field guide <small>PDF · 48 pages</small></a>
+        <a href="Sahara-Lab-Research.pdf">Research book <small>PDF · @PAGES@ pages</small></a>
+        <a href="explorer.html" download="Sahara-Explorer.html">Portable explorer <small>HTML · 12 calculators</small></a>
+      </div>
+      <div><h3>Data</h3>
+        <a href="data/proposals.csv" download>All proposals <small>CSV · 72 rows</small></a>
+        <a href="data/references.csv" download>Research bibliography <small>CSV · @RECORDS@ records</small></a>
+        <a href="assets/zmerten.csv" download>Zmerten terraces <small>CSV · 4 years</small></a>
+      </div>
+    </div>
+    <p class="note">Every calculation runs on this device. The portable explorer includes its own text, styles, fonts and illustration. Links to the other volumes need the site or the full repository. Zmerten measurements selected and rearranged from <a href="research.html#ref-E01">Calianno et al. (2023), tables 3–4</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. A blank denotes missing rain data.</p>
+  </div></section>
+</main>

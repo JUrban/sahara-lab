@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 56 56">
+  <title>Sahara Lab</title><rect width="56" height="56" rx="28" fill="#133831"/>
+  <circle cx="32" cy="17" r="7" fill="#ffca7a"/>
+  <g fill="none" stroke="#fcfaf2" stroke-width="2.7" stroke-linecap="round">
+    <path d="M8 28Q19 22 28 28T48 28"/><path d="M11 35Q20 30 28 35T45 35"/>
+    <path d="M17 41Q21 39 28 42T39 42"/>
+  </g></svg>

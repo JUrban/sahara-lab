@@ -1,0 +1,5 @@
+agricultural_year,rain_up_mm,rain_down_mm,profile_awc_gain_up_mm,profile_awc_gain_down_mm,feb20_up_mm,feb20_down_mm,jun15_up_mm,jun15_down_mm,source_id
+2018-19,176,195,329,324,103,74,35,61,E01
+2019-20,303,318,386,331,115,111,38,56,E01
+2020-21,235,260,365,448,93,111,32,57,E01
+2021-22,,124,23,10,22,9,28,26,E01
