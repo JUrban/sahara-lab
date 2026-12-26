@@ -178,7 +178,7 @@ class Book:
                            for i in ideas]),
         ):
             with (out / (name+".csv")).open("w", newline="", encoding="utf-8-sig") as f:
-                writer = csv.DictWriter(f, fieldnames=rows[0].keys())
+                writer = csv.DictWriter(f, fieldnames=rows[0].keys(), lineterminator="\n")
                 writer.writeheader()
                 writer.writerows(rows)
 

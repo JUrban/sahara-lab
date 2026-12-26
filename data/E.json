@@ -46,5 +46,141 @@
     "title": "Impact of water harvesting techniques on soil and water conservation in southeastern Tunisia",
     "url": "https://doi.org/10.1016/j.jaridenv.2004.09.022",
     "note": "Amrich catchment. Field infiltration and runoff observations coupled to sediment simulations."
+  },
+  {
+    "id": "E07",
+    "author": "M. Brandt et al.",
+    "year": "2015",
+    "title": "Ground- and satellite-based evidence of the biophysical mechanisms behind the greening Sahel",
+    "url": "https://doi.org/10.1111/gcb.12807",
+    "note": "Abstract, study area and woody species inventory methods. Distinguishes 23 biomass sites from 41 abundance sites with different time windows."
+  },
+  {
+    "id": "E08",
+    "author": "S. M. Herrmann & G. G. Tappan",
+    "year": "2013",
+    "title": "Vegetation impoverishment despite greening. A case study from central Senegal",
+    "url": "https://pubs.usgs.gov/publication/70043133",
+    "note": "Abstract. Botanical inventories, repeat photography and interviews at selected sites."
+  },
+  {
+    "id": "E09",
+    "author": "P. Hiernaux et al.",
+    "year": "2022",
+    "title": "Woody plant decline in the Sahel of western Niger (1996–2017). Is it driven by climate or land use changes?",
+    "url": "https://ntrs.nasa.gov/citations/20220007808",
+    "note": "Abstract and linked manuscript. Twenty-nine sites and district-level land-use weighting."
+  },
+  {
+    "id": "E10",
+    "author": "C. Dardel et al.",
+    "year": "2014",
+    "title": "Re-greening Sahel. 30 years of remote sensing data and field observations (Mali, Niger)",
+    "url": "https://doi.org/10.1016/j.rse.2013.09.011",
+    "note": "Abstract. Different seasonal relationships with the ground surveys in the Gourma and Fakara."
+  },
+  {
+    "id": "E11",
+    "author": "C. J. Tucker et al.",
+    "year": "2023",
+    "title": "Sub-continental-scale carbon stocks of individual trees in African drylands",
+    "url": "https://doi.org/10.1038/s41586-022-05653-6",
+    "note": "Methods, image selection and omission and commission errors. Crown recognition, early dry season and carbon conversion."
+  },
+  {
+    "id": "E12",
+    "author": "US Geological Survey",
+    "year": "n.d.",
+    "title": "Landsat Soil Adjusted Vegetation Index",
+    "url": "https://www.usgs.gov/landsat-missions/landsat-soil-adjusted-vegetation-index",
+    "note": "Soil brightness in sparsely vegetated areas and the adjustment used for Landsat."
+  },
+  {
+    "id": "E13",
+    "author": "US Geological Survey",
+    "year": "n.d.",
+    "title": "Landsat Normalized Difference Vegetation Index",
+    "url": "https://www.usgs.gov/landsat-missions/landsat-normalized-difference-vegetation-index",
+    "note": "Red and near-infrared formulation. Covers sensor-specific bands and product scaling."
+  },
+  {
+    "id": "E14",
+    "author": "US Geological Survey",
+    "year": "n.d.",
+    "title": "How do I use a scale factor with Landsat Level-2 science products?",
+    "url": "https://www.usgs.gov/faqs/how-do-i-use-a-scale-factor-landsat-level-2-science-products",
+    "note": "Collection 2 surface reflectance coefficients and valid input range. Separate from precomputed index products."
+  },
+  {
+    "id": "E15",
+    "author": "Climate Hazards Center, University of California, Santa Barbara",
+    "year": "v3",
+    "title": "CHIRPS. Rainfall estimates from rain gauge and satellite observations",
+    "url": "https://www.chc.ucsb.edu/data/chirps3",
+    "note": "Grid, station inputs, preliminary and final estimates, and daily variants based on five-day totals."
+  },
+  {
+    "id": "E16",
+    "author": "M. Meroni et al.",
+    "year": "2017",
+    "title": "Remote sensing monitoring of land restoration interventions in semi-arid environments with a before–after control-impact statistical design",
+    "url": "https://doi.org/10.1016/j.jag.2017.02.016",
+    "note": "Abstract and methods. Selecting control areas and screening 15 interventions in Senegal at two spatial resolutions."
+  },
+  {
+    "id": "E17",
+    "author": "A. L. Zhu et al.",
+    "year": "2025",
+    "title": "Africa’s Great Green Mirage? Assessing the disconnect between global finance and local implementation in Africa’s Great Green Wall",
+    "url": "https://doi.org/10.1016/j.landusepol.2025.107670",
+    "note": "Table 1 and its footnotes, section 5.1 and abstract. Annual and peak season tests differ. The table resolves ambiguous counts in the narrative."
+  },
+  {
+    "id": "E18",
+    "author": "V. Mishra et al.",
+    "year": "2023",
+    "title": "Assessing impact of agroecological interventions in Niger through remotely sensed changes in vegetation",
+    "url": "https://doi.org/10.1038/s41598-022-27242-3",
+    "note": "Tables 1–2 and figures 5–6. Pairs were constructed after rollout, with later-treated areas acting as temporary comparisons."
+  },
+  {
+    "id": "E19",
+    "author": "P. Olofsson et al.",
+    "year": "2014",
+    "title": "Good practices for estimating area and assessing accuracy of land change",
+    "url": "https://doi.org/10.1016/j.rse.2014.02.015",
+    "note": "Sample-based estimates, error matrices, uncertainties and stratified sampling using mapped classes. The numerical example here is original."
+  },
+  {
+    "id": "E20",
+    "author": "Food and Agriculture Organization of the United Nations",
+    "year": "2015",
+    "title": "Global guidelines for the restoration of degraded forests and landscapes in drylands",
+    "url": "https://www.unccd.int/sites/default/files/library/590_a-i5036e.pdf#page=115",
+    "note": "Niger case, PDF page 115. The US$20 per hectare estimate refers to household protection labour. No complete implementation package is implied."
+  },
+  {
+    "id": "E21",
+    "author": "A. Mirzabaev, M. Sacande, F. Motlagh, A. Shyrokaya & A. Martucci",
+    "year": "2022",
+    "title": "Economic efficiency and targeting of the African Great Green Wall",
+    "url": "https://doi.org/10.1038/s41893-021-00801-8",
+    "note": "Abstract. Prospective social benefit-cost analysis, sensitivity to economic assumptions and estimated area accessible under conflict."
+  },
+  {
+    "id": "E22",
+    "author": "World Bank, Sahel Adaptive Social Protection Program",
+    "year": "March 2025",
+    "title": "The earlier, the better? Impact of shock-responsive monetary transfers for drought in Niger",
+    "url": "https://documents1.worldbank.org/curated/en/099052925143712897/pdf/P174126-5a4aec28-efcd-49cd-8107-caaee6456900.pdf",
+    "note": "ASP in Brief. Pilot design and the timing of food consumption effects under three transfer calendars."
+  },
+  {
+    "id": "E23",
+    "author": "FAO, Forest and Landscape Restoration Mechanism",
+    "year": "2020",
+    "title": "What is The Economics of Ecosystem Restoration about?",
+    "url": "https://www.fao.org/in-action/forest-landscape-restoration-mechanism/resources/articles/article-detail/What-is-The-Economics-of-Ecosystem-Restoration-about-/",
+    "note": "Origins of the TEER cost and benefit survey templates. Includes early trials in Burkina Faso and Niger."
   }
 ]

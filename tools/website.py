@@ -92,6 +92,8 @@ def chapter_html(ch, following, book):
     extra = ""
     if ch.num == "13":
         extra = '<div class="actions"><a class="btn primary" href="index.html#drought">Run all 70 orders ↗</a><a class="under" href="assets/zmerten.csv" download>Download the Zmerten CSV</a></div>'
+    if ch.num == "15":
+        extra = '<div class="actions"><a class="btn primary" href="explorer.html?calc=budget#lab">Try the budget ↗</a><a class="under" href="data/annual-ledger.csv" download>Annual ledger ↓</a><a class="under" href="data/finance-scenarios.csv" download>432 scenarios ↓</a></div>'
     content = [f"""<article id="{ch.anchor}" class="chapter">
 <div class="eyebrow">Ch. {ch.num} &nbsp;/&nbsp; {esc(ch.region)}</div>
 <h2>{esc(ch.title)}</h2>
