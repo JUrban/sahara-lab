@@ -511,6 +511,26 @@
     ],
     "note": "Count the change at the receiving wetland before calling a reduction in farm drainage a gain."
   },
+  "34": {
+    "type": "Conditional lower bound",
+    "title": "An aerial count and the known releases",
+    "unit": "Scimitar-horned oryx in Chad",
+    "series": [
+      [
+        "Counted in 2023",
+        552
+      ],
+      [
+        "Releases reported later",
+        296
+      ],
+      [
+        "Minimum remainder",
+        256
+      ]
+    ],
+    "note": "Even if every reported release was alive and counted, at least 256 would need another origin. The inference assumes complete records and no double counting. [N28] [N29]"
+  },
   "35": {
     "type": "Derived schedules",
     "title": "What a nominal hectare might draw",
@@ -558,6 +578,34 @@
       ]
     ],
     "note": "Two three-day shutdowns. Each operating day between them returns up to 240 m³ to storage."
+  },
+  "49": {
+    "type": "Station comparison",
+    "title": "Similar annual totals, different seasons",
+    "unit": "Monthly overlap in percent",
+    "series": [
+      [
+        "Beer Sheva / Timbuktu",
+        6
+      ],
+      [
+        "Rabat / Maradi",
+        8.5
+      ],
+      [
+        "Adrar / Bilma",
+        32
+      ],
+      [
+        "Ouarzazate / Béchar",
+        83.6
+      ],
+      [
+        "Maradi / N’Djamena",
+        93.2
+      ]
+    ],
+    "note": "Annual precipitation totals within 10% for each pair. Calculated from JMA station normals. [E48]"
   },
   "00": {
     "type": "Editorial judgement",

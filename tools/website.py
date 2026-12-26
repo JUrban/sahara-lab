@@ -9,6 +9,7 @@ from pypdf import PdfReader
 
 import figures
 import studies
+import atlas
 
 from manuscript import BOLD, CITE, DOCS, PDF, TEMPLATES, YEAR, Book, groups, ideas
 
@@ -33,7 +34,7 @@ def page(title, description, body, scripts, kind):
 <header><div class="wrap mast">
 <a class="brand" href="index.html"><img width="39" height="39" src="assets/mark.svg" alt="">Sahara Lab</a>
 <nav aria-label="Main"><a href="explorer.html#browse">72 ideas</a><a href="explorer.html#lab">Calculators</a>
-<a href="research.html#contents">Research</a><a href="studies.html">Study budgets</a><a href="index.html#drought">Drought lab</a>
+<a href="research.html#contents">Research</a><a href="studies.html">Study budgets</a><a href="atlas.html">Atlas</a><a href="index.html#drought">Drought lab</a>
 <a href="index.html#downloads">Downloads</a></nav>
 </div></header>
 {body}
@@ -101,6 +102,8 @@ def chapter_html(ch, following, book):
         extra = '<div class="actions"><a class="btn primary" href="explorer.html?calc=desalination#lab">Test one percent ↗</a><a class="under" href="data/tree-allocations.csv" download>Monthly allocations ↓</a></div>'
     if ch.num=="36":
         extra = '<div class="actions"><a class="btn primary" href="explorer.html?calc=town-scenarios#lab">Test the town ↗</a><a class="under" href="data/two-outages.csv" download>Daily ledger ↓</a><a class="under" href="data/outages.csv" download>Outage tests ↓</a></div>'
+    if ch.num in ("49","50"):
+        extra = '<div class="actions"><a class="btn primary" href="atlas.html">Compare stations ↗</a><a class="under" href="data/station-months.csv" download>All months ↓</a><a class="under" href="data/station-pairs.csv" download>Station pairs ↓</a></div>'
     content = [f"""<article id="{ch.anchor}" class="chapter">
 <div class="eyebrow">Ch. {ch.num} &nbsp;/&nbsp; {esc(ch.region)}</div>
 <h2>{esc(ch.title)}</h2>
@@ -195,6 +198,11 @@ def build(book):
                 "Price and compare 72 early investigations of proposals for the Sahara and Sahel.",
                 studies.render(book),["studies"],"studies")
     (DOCS / "studies.html").write_text(ledger, encoding="utf-8")
+    atlas.export()
+    station_page=page("Sahara Lab | Station atlas",
+                "Compare monthly temperatures and precipitation at 51 stations in northern Africa, the Sahel and Israel.",
+                atlas.render(),["atlas"],"atlas")
+    (DOCS/"atlas.html").write_text(station_page,encoding="utf-8")
     print(book.summary())
 
 

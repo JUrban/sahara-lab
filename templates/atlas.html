@@ -1,0 +1,70 @@
+<main id="main" class="wrap ledger atlaspage">
+ <div class="sectionhead">
+  <div><p class="eyebrow">Station atlas &nbsp;/&nbsp; 1991–2020</p><h1>When does<br>the rain fall?</h1></div>
+  <div><p>Beer Sheva and Timbuktu receive almost the same annual total. Only about 6% of their precipitation falls in matching shares of the calendar. Compare any two of 51 stations to see how the seasons differ.</p>
+  <div class="actions"><a href="research.html#ch-49" class="under">Read the study ↗</a><a href="#register" class="under">Station list &amp; downloads ↓</a></div></div>
+ </div>
+ <noscript><p>Enable JavaScript to change the pair. The table and downloadable monthly values are available below.</p></noscript>
+ <section id="compare" hidden aria-label="Compare monthly normals">
+  <div class="pickers">
+   <label><span class="dot-a">A</span> First station<select id="station-a">@PICK@</select></label>
+   <label><span class="dot-b">B</span> Second station<select id="station-b">@PICK@</select></label>
+   <label>Chart shows<select id="units"><option value="depth">Precipitation · mm</option><option value="share">Share of year · %</option><option value="heat">Mean temperature · °C</option></select></label>
+  </div>
+  <div class="choices"><strong>Examples</strong>
+    <button class="linkbutton" type="button" data-points="40190,61223">Beer Sheva &amp; Timbuktu</button>
+    <button class="linkbutton" type="button" data-points="60135,61080">Rabat &amp; Maradi</button>
+    <button class="linkbutton" type="button" data-points="60265,60571">Ouarzazate &amp; Béchar</button>
+    <button class="linkbutton" type="button" data-points="40190,40199">Beer Sheva &amp; Eilat</button>
+  </div>
+  <div id="warning" role="status" hidden></div>
+  <div id="pair-stats" aria-live="polite"></div>
+  <div class="rainboard">
+   <div>
+    <div class="rainkey" id="mapkey"></div>
+    <div aria-hidden="true" id="rainchart"></div>
+    <p class="note" id="chartnote"></p>
+   </div>
+   <div>
+    <p id="analogy"></p>
+    <p id="weighted"></p>
+    <div class="actions">
+     <a id="pairlink" class="under" href="#compare">Link to this pair ↗</a>
+     <button id="rainfile" class="linkbutton" type="button">Download pair ↓</button>
+    </div>
+   </div>
+  </div>
+  <details class="rainnumbers"><summary>Monthly values and overlap calculation</summary>
+    <div tabindex="0" role="region" aria-label="Monthly comparison" id="pairtable" class="scrollable"></div>
+    <p class="note">Divide each monthly precipitation value by its own annual sum. Take the smaller of the two shares in each month and add those fractions over the year. The final column gives the contributions in percentage points. Display rounding can change the sum slightly.</p>
+  </details>
+ </section>
+ <section class="mapblock">
+  <div><h2>A station is<br>one point</h2>
+   <p>These stations were selected for comparison. A coastal gauge may tell you little about a mountain catchment just inland. The empty spaces between points are unmeasured here.</p>
+   <p id="locations"></p>
+   <p class="note">Schematic coastline. Marker positions follow station coordinates. Nearby symbols can overlap. No interpolation, territorial boundaries or land-use recommendations.</p>
+  </div>
+  <figure>@MAP@<figcaption>Station metadata from the Japan Meteorological Agency. Diagram by Sahara Lab.</figcaption></figure>
+ </section>
+ <section id="register">
+  <p class="eyebrow">Station list &nbsp;/&nbsp; 13 countries</p>
+  <h2>Check the inputs</h2>
+  <p class="measure">We rearranged monthly normals from <a href="research.html#ref-E48">Japan Meteorological Agency, Tokyo Climate Center, ClimatView</a>. Annual sums, three-month intervals and temperature weighted by each month’s share of precipitation are Sahara Lab calculations. The 1991–2020 base period can include missing years. A displayed zero is a rounded monthly value.</p>
+  <div class="actions">
+   <a href="data/station-months.csv" download class="btn primary">612 months ↓</a>
+   <a href="data/station-pairs.csv" download class="btn outline">1,275 pairs ↓</a>
+   <a href="data/stations.csv" download class="btn outline">Station summary ↓</a>
+   <a href="data/stations.geojson" download class="btn outline">Points · GeoJSON ↓</a>
+   <a href="data/station-sources.csv" download class="under">Source register ↓</a>
+  </div>
+  <p class="measure note">* Atbara needs confirmation. See <a href="research.html#ch-49">the comparison of May records</a> before using it. All stations require local verification before design. The monthly means do not show dry spells or extremes.</p>
+  <div tabindex="0" role="region" aria-label="51 station summaries" class="scrollable">
+   <table>
+    <thead><tr><th scope="col">Station</th><th scope="col">Country</th><th scope="col">ID</th><th scope="col">Year, mm</th><th scope="col">Wettest 3 months</th><th scope="col">Then, mm</th><th scope="col">Weighted °C</th></tr></thead>
+    <tbody>@DATA@</tbody>
+   </table>
+  </div>
+ </section>
+ <script type="application/json" id="points">@POINTS@</script>
+</main>

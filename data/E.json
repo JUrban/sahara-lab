@@ -374,5 +374,85 @@
     "title": "2012 Guidelines for Water Reuse",
     "url": "https://www.epa.gov/sites/default/files/2019-08/documents/2012-guidelines-water-reuse.pdf",
     "note": "Peak demand management and examples of customers with interruptible supplies in Brevard County. A historical operating example, without authority in North Africa."
+  },
+  {
+    "id": "E48",
+    "author": "Japan Meteorological Agency, Tokyo Climate Center",
+    "year": "1991–2020",
+    "title": "ClimatView monthly station normals, precipitation and mean temperature",
+    "url": "https://www.data.jma.go.jp/cpd/monitor/climatview/frame.php",
+    "note": "JMA station portal. Sahara Lab selected and reformatted 51 complete displayed station tables. Exact English ClimatView locators, JMA station names and IDs appear in the project station register."
+  },
+  {
+    "id": "E49",
+    "author": "Japan Meteorological Agency",
+    "year": "1991–2020",
+    "title": "World station normals, data and method",
+    "url": "https://www.data.jma.go.jp/cpd/monitor/normal/about_normal.html",
+    "note": "Base period, CLIMAT priority, GHCN sources and links to the dataset. Also see Tokyo Climate Center, Explanation of Climatological Normals, for the eight-year minimum."
+  },
+  {
+    "id": "E50",
+    "author": "World Meteorological Organization",
+    "year": "2017",
+    "title": "WMO Guidelines on the Calculation of Climate Normals, WMO-No. 1203",
+    "url": "https://www.ncei.noaa.gov/pub/data/normals/WMO/Guidelines%20for%20the%20Calculation%20of%20Climate%20Normals.WMO%20No1203_en.pdf",
+    "note": "Section 4.4 on data availability, including the 80% recommendation for a monthly normal and distinctions for incomplete series."
+  },
+  {
+    "id": "E51",
+    "author": "NOAA National Centers for Environmental Information",
+    "year": "1991–2020",
+    "title": "World Meteorological Organization climate normals",
+    "url": "https://www.ncei.noaa.gov/products/wmo-climate-normals",
+    "note": "National submissions, station files and standard normal periods. A separate collection for checking individual locations."
+  },
+  {
+    "id": "E52",
+    "author": "Japan Meteorological Agency",
+    "year": "n.d.",
+    "title": "World weather data tool, guide to monthly values and station displays",
+    "url": "https://www.data.jma.go.jp/cpd/monitor/climatview/explanation.html",
+    "note": "The monthly station tool, reported values, maps and table display. The year and month of a query are distinct from the normal period."
+  },
+  {
+    "id": "E53",
+    "author": "WorldClim",
+    "year": "n.d.",
+    "title": "Bioclimatic variables",
+    "url": "https://www.worldclim.org/data/bioclim.html",
+    "note": "Definitions of BIO16 and BIO18. The station experiment uses the three-month idea with JMA data, without taking values from WorldClim rasters."
+  },
+  {
+    "id": "E54",
+    "author": "S. E. Perkins, A. J. Pitman, N. J. Holbrook and J. McAneney",
+    "year": "2007",
+    "title": "Evaluation of the AR4 climate models’ simulated daily maximum temperature, minimum temperature, and precipitation over Australia using probability density functions",
+    "url": "https://doi.org/10.1175/JCLI4253.1",
+    "note": "Minimum overlap in bins as a measure of similarity. The use of twelve normalised calendar shares here instead of a distribution of daily values is our adaptation."
+  },
+  {
+    "id": "E55",
+    "author": "Nezar A. Mostafa and Hassan E. Alsayim",
+    "year": "2016",
+    "title": "Field evaluation of center pivot sprinkler irrigation systems, Atbara Food Security Scheme",
+    "url": "https://nvuj.nilevalley.edu.sd/index.php/Agr/article/download/1/1/#page=10",
+    "note": "Table 1, p. 10, credited to the Sudan Meteorological Authority at Atbara. Older 1971–2000 reference period, included as a check on the magnitude of May precipitation."
+  },
+  {
+    "id": "E56",
+    "author": "Sudan Meteorological Authority",
+    "year": "n.d.",
+    "title": "Station register, Atbara",
+    "url": "https://meteosudan.sd/%D8%A7%D9%84%D9%85%D8%AD%D8%B7%D8%A7%D8%AA/6/",
+    "note": "National service listing and identity 0-20000-0-62680. This is station metadata, with no validation of the suspect May value."
+  },
+  {
+    "id": "E57",
+    "author": "NOAA National Centers for Environmental Information",
+    "year": "2023",
+    "title": "Sudan submission, WMO 1991–2020 normals, Region I archive",
+    "url": "https://www.nodc.noaa.gov/archive/arc0216/0253808/2.2/data/0-data/Region-1-WMO-Normals-9120/Sudan/CSV/",
+    "note": "Atbara_62680.csv listed in the public archive and in the regional explanatory notes, accession 0253808, version 2.2. Directory checked only. The contents of the station CSV could not be verified in this review."
   }
 ]
