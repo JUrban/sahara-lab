@@ -9,6 +9,7 @@ import economics
 import reliability
 import roof
 import niger
+import rainpanel
 import research_pdf
 import website
 
@@ -23,6 +24,7 @@ def run():
     reliability.build()
     roof.build()
     niger.build()
+    rainpanel.build()
     research_pdf.build(book)
     website.build(book)
 

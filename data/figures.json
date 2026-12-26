@@ -659,6 +659,58 @@
     ],
     "note": "Illustrative cases in the comparison table. The full programme also includes 300 ha of regrowth, access, training and monitoring."
   },
+  "52": {
+    "type": "Eleven weather stations",
+    "title": "How many places call at once?",
+    "unit": "Most inspections in one year, 2018–2024",
+    "series": [
+      [
+        "Below 70% of median",
+        2
+      ],
+      [
+        "Below 80%",
+        4
+      ],
+      [
+        "Below 85%",
+        5
+      ],
+      [
+        "Below 95%",
+        6
+      ],
+      [
+        "Below 100%",
+        7
+      ]
+    ],
+    "note": "Each station is compared with its own median for 2008–2017. The proposed rules request a visit. They do not identify actual losses. [E71] [E72] [E73] [E74]"
+  },
+  "53": {
+    "type": "The Niger at Niamey",
+    "title": "Why an annual total can mislead",
+    "unit": "Share of 2018 river volume in each quarter, percent",
+    "series": [
+      [
+        "January–March",
+        15.23
+      ],
+      [
+        "April–June",
+        1.12
+      ],
+      [
+        "July–September",
+        34.84
+      ],
+      [
+        "October–December",
+        48.81
+      ]
+    ],
+    "note": "Monthly mean discharge multiplied by time. The regional yearbook gives different flow values. Neither series establishes available supply. [E73] [E83]"
+  },
   "00": {
     "type": "Editorial judgement",
     "title": "What would we do next?",

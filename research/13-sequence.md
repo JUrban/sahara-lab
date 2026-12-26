@@ -109,13 +109,13 @@ In the illustration, carrying a dry-season deficit of 4,500 m³ through four con
 
 Even a store with no upper bound accumulates only about 18,055 m³ from four consecutive wet surpluses of 5,250 when older water loses 10% each year. Increasing capacity above that amount cannot capture water that never arrived. In the simulated four-wet then four-dry sequence, the last deficit remains approximately 3,630 m³ even with 50,000 m³ of capacity. The gap between the required earlier stock and the shortfall in the final year is explained by the timing of losses.
 
-| Storage limit at roots | Total shortfall, four wet then four dry | Maximum constant area meeting target each season |
+| Storage limit at roots | Total shortfall, four wet then four dry | Approximate maximum area meeting the target each season |
 |---|---:|---:|
 | None | 18,000 m³ | 1.00 ha |
 | 5,000 m³ | 13,500 m³ | 1.64 ha |
 | 11,000 m³ | 8,676 m³ | 2.40 ha |
 | 19,000 m³ | 3,630 m³ | 3.42 ha |
-| 24,000 m³ | 3,630 m³ | 3.57 ha |
+| 24,000 m³ | 3,630 m³ | 3.58 ha |
 
 The final two rows contain a small trap. If the garden remains four hectares, both stores fill to the same level. The last column changes the garden area and runs the entire sequence again. A smaller garden saves more water during the early wet years. It can therefore use extra storage that the four-hectare garden could never fill. The site finds the largest constant area by bisection. The result is a continuous water-limited area before paths, terrain, spacing or indivisible trees. It is an upper bound under the chosen sequence.
 

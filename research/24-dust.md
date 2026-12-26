@@ -193,6 +193,8 @@ The middle line reproduces the order of magnitude of the original estimate, abou
 
 In spring samples at Cayenne, Barkley and colleagues found that dust supplied most of the phosphorus and around 5% of the phosphorus was soluble. In the northern autumn they measured unexpectedly high soluble phosphorus associated with smoke from southern African fires. Their model estimated that biomass burning could account for up to half the annual phosphorus reaching the Amazon from transported African aerosol. That denominator excludes the rest of the forest's nutrient cycle. [I43]
 
+A river can itself carry dust to the sea. In West Africa, Bayon and colleagues used mineral tracers and a mixing model to infer that roughly two fifths of the finest sediment exported by the Niger River to the Atlantic may come from Saharan dust. That estimate applies to a selected grain size. It cannot establish the share of phosphorus available to a field beside the river. [E82]
+
 Solubility in a particular extraction test does not equal eventual uptake by trees. Minerals can weather over time. Water chemistry, soil binding, microbes, roots and the timing of deposition affect what organisms can use. Forests also recycle nutrients internally. Comparing estimated annual atmospheric input with estimated export in rivers can illuminate the long-term balance. It cannot establish how much carbon a particular dust event will add to living wood.
 
 ### The sea receives some of the missing load

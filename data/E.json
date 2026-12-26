@@ -558,5 +558,157 @@
     "title": "Recueil de fiches techniques, 2.1 Fixation de dunes en milieu semi-aride",
     "url": "https://niger-gdte.net/books/2-techniques-biologiques-de-conservation-des-eaux-et-des-solsdefense-et-restauration-des-sols/page/21-fixation-de-dunes-en-milieu-semi-aride",
     "note": "Investment column including repairs, replacement and guarding. The ministry’s duration statement is conditional, with no measured survival curve."
+  },
+  {
+    "id": "E71",
+    "author": "Niger, Institut national de la statistique",
+    "year": "2013",
+    "title": "Annuaire statistique 2008–2012",
+    "url": "https://www.stat-niger.org/wp-content/uploads/2020/06/ANNUAIRESTAT2008-2012.pdf",
+    "note": "Tables 04.01.a and 06.01. Days with rain and annual precipitation at 11 stations. Monthly means of Niger River discharge at Niamey. The last row is labelled monthly mean."
+  },
+  {
+    "id": "E72",
+    "author": "Niger, Institut national de la statistique",
+    "year": "2018",
+    "title": "Annuaire statistique 2013–2017",
+    "url": "https://www.stat-niger.org/wp-content/uploads/2020/06/Annuaire_Statistique_2013-2017.pdf",
+    "note": "Tables 04.01.a and 06.01. Eleven annual precipitation series, wet-day counts and mean monthly discharge at Niamey."
+  },
+  {
+    "id": "E73",
+    "author": "Niger, Institut national de la statistique",
+    "year": "2023",
+    "title": "Annuaire statistique 2018–2022",
+    "url": "https://www.stat-niger.org/wp-content/uploads/annuaire_bulletin/annuaire/Annuaire%20Statistique%202018-2022_version%20finale.pdf",
+    "note": "Tables 04.01.a and 06.01. Three years overlap the 2025 edition. Also see individual monthly station tables, including 04.09.a."
+  },
+  {
+    "id": "E74",
+    "author": "Niger, Institut national de la statistique",
+    "year": "2025",
+    "title": "Annuaire statistique 2020–2024",
+    "url": "https://www.stat-niger.org/wp-content/uploads/annuaire_bulletin/annuaire/annuaire_statistique_ins_2020_2024_vf.pdf",
+    "note": "Tables 04.01.a, 04.09.a and 06.01. Annual weather statistics, Niamey airport by month, and monthly discharge. This is the end of the common 11-station panel."
+  },
+  {
+    "id": "E75",
+    "author": "Niger, Institut national de la statistique",
+    "year": "2026",
+    "title": "Annuaire statistique 2021–2025",
+    "url": "https://www.stat-niger.org/wp-content/uploads/annuaire_bulletin/annuaire/annuaire_statistique_ins_2021_2025_vf.pdf",
+    "note": "Table 04.01.a, pp. 35–36. The two Niamey rows disagree. The rainfall series here is excluded from the panel. Table 06.01 supplies a separate discharge series for comparison."
+  },
+  {
+    "id": "E76",
+    "author": "Niger, Ministère de l’Environnement, de l’Hydraulique et de l’Assainissement, Direction des statistiques",
+    "year": "2026",
+    "title": "Annuaire statistique 2021–2025",
+    "url": "https://stat-niger.org/wp-content/uploads/publication_sectorielle/annuaire/MHAE/ANNUAIRE_2021_2025_MEHA_VF.pdf",
+    "note": "Table 32, station entries for Niamey Aéro and Tahoua Aéro. Confirms distinct totals for 2021–24. The 2025 entries need verification."
+  },
+  {
+    "id": "E77",
+    "author": "African Risk Capacity Group",
+    "year": "Undated",
+    "title": "Drought Models",
+    "url": "https://arc.int/index.php/drought",
+    "note": "How Africa RiskView uses rainfall, a seasonal crop-water index, vulnerability data and projected response costs."
+  },
+  {
+    "id": "E78",
+    "author": "Antoine Leblois, Philippe Quirion, Agali Alhassane and Seydou Traoré",
+    "year": "2014",
+    "title": "Weather Index Drought Insurance: An Ex Ante Evaluation for Millet Growers in Niger",
+    "url": "https://ideas.repec.org/a/kap/enreec/v57y2014i4p527-551.html",
+    "note": "Abstract and bibliographic record. Plot versus village averages, different inputs and the importance of testing outside the fitting period."
+  },
+  {
+    "id": "E79",
+    "author": "Felix Lung, Snjezana Plevko, Mahamane Maliki Amadou and Mahamane Mourtala Sani",
+    "year": "2022",
+    "title": "Tackling food insecurity with satellites and cash: Five lessons from Niger",
+    "url": "https://blogs.worldbank.org/en/climatechange/tackling-food-insecurity-satellites-and-cash-five-lessons-niger",
+    "note": "Project account of the 2021 seasonal warning and 2022 transfers. For differences between payment schedules see E80 and E81."
+  },
+  {
+    "id": "E80",
+    "author": "Mariana Garcia Martinez et al.",
+    "year": "2025",
+    "title": "The earlier, the better? Impact of shock-responsive monetary transfers for drought in Niger",
+    "url": "https://documents1.worldbank.org/curated/en/099052925143712897/pdf/P174126-5a4aec28-efcd-49cd-8107-caaee6456900.pdf#page=1",
+    "note": "March policy brief, pp. 1–2 and findings. Two thresholds, targeting and the absence of a no-transfer comparison."
+  },
+  {
+    "id": "E81",
+    "author": "Ashley Pople, Patrick Premand, Stefan Dercon, Margaux Vinez and Stephanie Brunelin",
+    "year": "2025",
+    "title": "The Earlier the Better? Cash Transfers for Drought Response in Niger",
+    "url": "https://documents1.worldbank.org/curated/en/099739106042542554/pdf/IDU-91465f9e-0b3f-48d0-b44d-a79816d28283.pdf#page=5",
+    "note": "World Bank Policy Research Working Paper 11138. Section 3.1 and results. Payment rounds, timing and relative welfare effects."
+  },
+  {
+    "id": "E82",
+    "author": "G. Bayon et al.",
+    "year": "2024",
+    "title": "Contribution of Saharan dust to chemical weathering fluxes and associated phosphate release in West Africa",
+    "url": "https://archimer.ifremer.fr/doc/00894/100623/111059.pdf",
+    "note": "Figure 5B, isotope mixing and discussion of the clay fraction reaching the Niger Delta margin."
+  },
+  {
+    "id": "E83",
+    "author": "Niger, Direction régionale de Niamey, Institut national de la statistique",
+    "year": "2023",
+    "title": "Annuaire statistique régional de Niamey 2018–2022",
+    "url": "https://stat-niger.org/wp-content/uploads/niamey/as_niamey_2018_2022_edition_2023.pdf#page=23",
+    "note": "Table 5. Compare the regional monthly discharge figures and gaps with national revised Table 06.01 in E73."
+  },
+  {
+    "id": "E84",
+    "author": "République du Niger, Cabinet du Premier Ministre, PIDUREM",
+    "year": "2025",
+    "title": "Étude d’impact environnemental et social des travaux de voirie et de drainage à Niamey",
+    "url": "https://documents1.worldbank.org/curated/en/099080525153026486/pdf/P175857-1e9b975b-80c1-4535-8f9a-9468af55e711.pdf#page=93",
+    "note": "Final report, March. Table 18 repeats the regional flow figures and two missing months. See E83."
+  },
+  {
+    "id": "E85",
+    "author": "Giovanni Massazza et al.",
+    "year": "2021",
+    "title": "Recent Changes in Hydroclimatic Patterns over Medium Niger River Basins at the Origin of the 2020 Flood in Niamey (Niger)",
+    "url": "https://www.mdpi.com/2073-4441/13/12/1659",
+    "note": "Sections 2 and 3.2.1 and figure 8. Flood seasons, stage–discharge measurements and changes in inferred peaks."
+  },
+  {
+    "id": "E86",
+    "author": "Vieri Tarchiani, CNR-IBE",
+    "year": "2024",
+    "title": "Situation hydrologique du fleuve Niger à Niamey au mois de septembre 2024",
+    "url": "https://climateservices.it/situation-hydrologique-du-fleuve-niger-a-niamey-au-mois-de-septembre-2024/",
+    "note": "Monthly report, 30 October. Distinct minimum, maximum and mean discharge. Includes the alert threshold in use at the time."
+  },
+  {
+    "id": "E87",
+    "author": "Stefan Liersch et al.",
+    "year": "2019",
+    "title": "Water resources planning in the Upper Niger River basin: Are there gaps between water demand and supply?",
+    "url": "https://publications.pik-potsdam.de/rest/items/item_22952_3/component/file_22953/content#page=1",
+    "note": "Tables 1 and 3, figures 7–10 and discussion. Irrigation scenarios at Markala, operations at Fomi and flood extent in the Inner Niger Delta."
+  },
+  {
+    "id": "E88",
+    "author": "Benjamin Bonkoungou et al.",
+    "year": "2024",
+    "title": "Inner Niger Delta Inundation Extent (2010–2022) Based on Landsat Imagery and the Google Earth Engine",
+    "url": "https://www.mdpi.com/2072-4292/16/11/1853",
+    "note": "Methods, figure 6 and discussion. Satellite estimates of maximum surface flooded each year, classification and inference limits."
+  },
+  {
+    "id": "E89",
+    "author": "Autorité du Bassin du Niger",
+    "year": "2008",
+    "title": "Charte de l’Eau du Bassin du Niger",
+    "url": "https://www.abn.ne/index.php/files/17/Charte-de-l-eau-fr-FR/10/La-Copie-Certifiee-de-la-Charte-de-l-Eau-du-Bassin-du-Niger.pdf#page=8",
+    "note": "Articles 4 and 5 on participation, existing and future uses, possible harm and the costs of substitution. Dated 30 April 2008."
   }
 ]
