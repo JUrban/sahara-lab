@@ -1,0 +1,32 @@
+<main id="main" class="wrap ledger">
+<section class="sectionhead">
+  <div><p class="eyebrow">Evidence register &nbsp;/&nbsp; Field guide</p>
+    <h1>What does the source say?</h1>
+  </div>
+  <div>
+    <p>Follow any of the guide’s 85 numbered references to the passage, table or figure behind a claim. Each note also names a limit on what the result can tell us.</p>
+    <p>These numbers belong to the 48-page guide. The research book uses <a href="research.html#sources">a separate bibliography</a> with letter prefixes.</p>
+    <div class="actions"><a href="data/guide-evidence.csv" class="under" download>Download all notes ↓</a>
+    <a class="under" href="explorer.html#p44">Guide references ↗</a></div>
+  </div>
+</section>
+<details class="audit-method">
+  <summary>How the checks were made</summary>
+  <p>Four AI research assistants checked separate groups of references in December 2026. They looked for the original sample, denominator, period, units and site, recalculating selected results. Corrections informed this edition. A linked companion can clarify a claim when the original link moves or only part could be read.</p>
+  <p>“Relevant text” indicates a section checked in a readable paper, table or official page. “Partial text” includes selected sections and search-indexed passages. “Summary or abstract” limits the check to the authors’ or repository’s description. These labels describe access. Even a complete source may offer weak evidence for a new site. They do not certify the whole publication or guarantee that the URL will still work.</p>
+  <p>Page links include related reading. Card links show the narrower label beside a proposal, such as a method or background context. A card marked “Guide idea” may have relevant page reading but no published test of the proposed device.</p>
+  <p><strong>@OVERVIEW@</strong></p>
+</details>
+<div id="auditControls" hidden>
+ <div class="studycontrols">
+  <label>Find a reference<input id="evidenceTerm" type="search" placeholder="Try 12, Negev or 121 km²"></label>
+  <label>Material checked<select id="evidenceAccess"><option value="">All levels of access</option>@FILTERS@</select></label>
+  <label>Guide page<input type="number" id="evidencePage" min="1" max="48" step="1" placeholder="1–48"></label>
+  <label>Proposal number<input type="number" id="evidenceCard" min="1" max="72" step="1" placeholder="1–72"></label>
+ </div>
+ <div class="studycount"><p role="status" id="evidenceCount"></p><button type="button" class="linkbutton" id="clearEvidence">Clear filters</button></div>
+</div>
+<noscript>All 85 notes follow. Search with your browser’s Find command.</noscript>
+<div id="records">@ENTRIES@</div>
+<a class="up" href="#main">Filters ↑</a>
+</main>

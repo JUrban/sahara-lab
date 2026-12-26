@@ -72,7 +72,7 @@ Picture a coastal fish tank whose outflow contains water, dissolved salts, fine 
 
 The International Center for Biosaline Agriculture reports a useful comparison from the United Arab Emirates. Al-Tamimi and colleagues studied Salicornia bigelovii with saline groundwater, desalination concentrate and effluent from fish tanks filled with concentrate. The irrigation systems included bubblers, pressure-compensated drippers and subsurface tape. The highest yields came with fish effluent and bubblers. The highest physical water productivity came with fish effluent and pressure-compensated drippers. A grower maximizing one of those results would choose different equipment from a grower maximizing the other. [C19]
 
-The drainage evidence is more sobering. The researchers reported salt loadings of 135–195 kg/m² for the bubbler treatments and 14–36 kg/m² for the other devices. These are masses per unit area under the experimental regimes. Their estimate of aquifer salinity change used an illustrative saturated thickness and loading. It should never be quoted as a measured rise under a proposed Moroccan farm. A thin fresh lens used by a nearby settlement could behave very differently. [C19]
+The drainage evidence is more sobering. The researchers reported salt loadings of 135–195 kg/m² for the bubbler treatments and 14–36 kg/m² for the other devices. Table 8 uses measured conductivity with modelled drainage because measured drainage varied widely. The treatments also received different amounts of salt. Compare mass leaving each plot with what it received before ranking the devices. Their estimate of aquifer salinity change used an illustrative saturated thickness and loading. It should never be quoted as a measured rise under a proposed Moroccan farm. A thin fresh lens used by a nearby settlement could behave very differently. [C19]
 
 ### Test a lined plot of one tenth of a hectare
 
@@ -146,6 +146,8 @@ Sample condensate separately from root drainage. The latter can concentrate unwa
 ## 48 Exchange desalinated deliveries for a real reduction in pumping
 
 The Souss-Massa chamber of agriculture describes a combined drinking-water and irrigation project for Greater Agadir and Chtouka. The published scope includes 15,000 ha, 1,500 farmers, five pumping stations, an 18.4 km main and 480 km of distribution network. The stated project cost is about 4.48 billion Moroccan dirhams. The chamber gives an initial capacity of 275,000 m³/day with 125,000 reserved for irrigation, rising in the longer-term design to 400,000 and 200,000 respectively. Those are design values. They establish neither current deliveries to individual farms nor observed aquifer recovery. [C24]
+
+The regional irrigation office describes an initial 9,000 net hectares and a later 13,600, with 2,500 farmers and separate capacities for irrigation. Before comparing public cost per farm, ask which phase each source describes, who has enrolled and how much of the combined project bill belongs to municipal supply. [Q15]
 
 There is a useful diagnostic hidden in those numbers. Spread the initial irrigation capacity evenly over the entire stated area. At uninterrupted design flow it is about 3,042 m³/ha annually. At an assumed 90% annual output it is about 2,738 m³/ha before distribution losses. A hypothetical farm needing 6,000 m³/ha could cover less than half from that equal share. Actual subscribers, crops, allocations and sources vary. The calculation explains why well retirement must be demonstrated parcel by parcel.
 

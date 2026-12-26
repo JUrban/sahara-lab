@@ -10,6 +10,7 @@ from pypdf import PdfReader
 import figures
 import studies
 import atlas
+import evidence
 
 from manuscript import BOLD, CITE, DOCS, PDF, TEMPLATES, YEAR, Book, groups, ideas
 
@@ -41,7 +42,7 @@ def page(title, description, body, scripts, kind):
 <footer class="sitefoot"><div class="wrap">
 <p><strong>Sahara Lab</strong> &nbsp; / &nbsp; {YEAR} &nbsp; · &nbsp; Research and writing by ChatGPT.</p>
 <p>Independent AI-assisted research for discussion. Check local evidence, rights, costs and engineering before acting.</p>
-<a href="index.html">Home</a> &nbsp; / &nbsp; <a href="research.html#sources">Research sources</a> &nbsp; / &nbsp; <a href="#main">Back to top ↑</a>
+<a href="index.html">Home</a> &nbsp; / &nbsp; <a href="evidence.html">Guide evidence</a> &nbsp; / &nbsp; <a href="research.html#sources">Research sources</a> &nbsp; / &nbsp; <a href="#main">Back to top ↑</a>
 </div></footer>
 </body></html>
 """
@@ -207,6 +208,10 @@ def build(book):
                 "Compare monthly temperatures and precipitation at 51 stations in northern Africa, the Sahel and Israel.",
                 atlas.render(),["roof","atlas"],"atlas")
     (DOCS/"atlas.html").write_text(station_page,encoding="utf-8")
+    audit = page("Sahara Lab | Field guide evidence",
+                 "Check the findings and limits behind all 85 numbered sources in the Sahara field guide.",
+                 evidence.render(), ["evidence"], "evidence")
+    (DOCS/"evidence.html").write_text(audit, encoding="utf-8")
     print(book.summary())
 
 

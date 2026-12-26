@@ -1,0 +1,212 @@
+[
+  {
+    "n": 44,
+    "access": "text",
+    "locator": "UNEP article, paragraphs on chlorine and copper and on dissolved oxygen in receiving waters",
+    "claim": "Coastal desalination can expose marine life to concentrated salt, heat and residual chemicals.",
+    "finding": "UNEP explains how increased salinity and temperature can lower dissolved oxygen and harm bottom-dwelling organisms. It describes roughly 1.5 litres of liquid waste per litre of product as a broad comparison. The guide’s separate example assumes 45% freshwater recovery, leaving 55/45 or 1.22 litres of concentrate per litre produced.",
+    "limit": "The actual discharge depends on process, intake water and operating conditions. Assess plume dilution and oxygen at the site before assigning an ecological cost.",
+    "alternate": "",
+    "alternate_label": ""
+  },
+  {
+    "n": 45,
+    "access": "text",
+    "locator": "PDF page 54, printed page 52, first paragraph under electricity, renewables and nuclear energy",
+    "claim": "The hypothetical full-desert sparse-cover case would consume roughly half a year of world electricity generation at the 2024 level.",
+    "finding": "The Energy Institute’s 2025 review reports 31,256 TWh of electricity generated worldwide in 2024. Dividing the illustrative annual load of 15,261 TWh by 31,256 gives 48.8%, which rounds to 49%.",
+    "limit": "Generation is an annual energy flow. It says nothing about available generating capacity near a particular site or the ability to meet peak pumping demand.",
+    "alternate": "",
+    "alternate_label": ""
+  },
+  {
+    "n": 46,
+    "access": "text",
+    "locator": "Chapter 2, opening definition of crop water need and section 2.4, Table 5",
+    "claim": "The scale examples need a distinction between plant water use and the extra water an irrigation scheme would have to supply.",
+    "finding": "FAO defines the crop requirement through evaporation and transpiration. Table 5 gives approximate millimetres over the complete growing period, including 450–650 for sorghum or millet, 400–800 for tomato and 900–1,200 for citrus. Rain and irrigation can both contribute.",
+    "limit": "A seasonal crop requirement cannot establish an annual irrigation deficit for sparse vegetation or woodland. The 300 and 1,200 mm net gaps in the scenarios are assumptions.",
+    "alternate": "",
+    "alternate_label": ""
+  },
+  {
+    "n": 47,
+    "access": "partial",
+    "locator": "Abstract, east–west comparison, and opening of the Introduction",
+    "claim": "The Qattara Depression is a closed basin with substantial relief below sea level and existing salt processes.",
+    "finding": "The authors report western terrain 134 m below sea level and an eastern salt flat at 45 m below sea level. Their field and rock observations link saline groundwater, salt crystallisation and rock breakdown in the west to the removal of debris by wind. Moist sand limits that process in the east.",
+    "limit": "These elevations describe different parts of the floor. They cannot establish a sustained turbine head, a lake surface area or the evaporation rate of an artificial sea.",
+    "alternate": "",
+    "alternate_label": ""
+  },
+  {
+    "n": 48,
+    "access": "text",
+    "locator": "Action plan dated 13 November 2015, section 4.7, printed page 32, PDF page 38",
+    "claim": "An interbasin transfer to Lake Chad was a proposal subject to feasibility review and competing water claims.",
+    "finding": "The Lake Chad Basin Commission plan called for environmental, economic, financial and technical assessment of a possible transfer from the Congo Basin. It also called for debate among the six countries and basin residents on alternatives including groundwater and more efficient irrigation.",
+    "limit": "The plan records an intention to study the transfer. It establishes neither approval nor spare water for a separate desert forestry scheme.",
+    "alternate": "",
+    "alternate_label": ""
+  },
+  {
+    "n": 49,
+    "access": "text",
+    "locator": "Statement dated 14 June 2025, scope note and opening assessment of scientific evidence",
+    "claim": "Cloud seeding depends on suitable existing conditions and cannot supply a missing regional rainy season.",
+    "finding": "WMO singles out progress in demonstrating effects for a particular winter mountain-cloud seeding method. It also explains why creating rain-bearing cloud systems or altering regional winds to import moisture is beyond the reach of these methods. The statement covers evidence through June 2024.",
+    "limit": "The evidence for a particular cloud type gives no dependable annual volume for the Sahara. A regional planting budget cannot assume that additional precipitation will arrive where or when needed.",
+    "alternate": "",
+    "alternate_label": ""
+  },
+  {
+    "n": 50,
+    "access": "text",
+    "locator": "Article results on wind, solar and combined experiments, paragraphs referring to supplementary Table S1",
+    "claim": "One climate model produced more rain with extremely extensive wind and solar installations.",
+    "finding": "In the article copy, wind installations raised precipitation over their footprint by 0.25 mm/day relative to a control of 0.24. The solar-only increase at solar sites was 0.13 mm/day. For combined deployment the model’s Sahara mean went from 0.24 to 0.59 mm/day. Surface drag, reflected sunlight and vegetation feedbacks mattered.",
+    "limit": "The experiments use different spatial averages. The model’s Sahara region even includes arid parts of Arabia. These responses cannot be assigned to an individual power project.",
+    "alternate": "https://www.agrisolarclearinghouse.org/wp-content/uploads/2021/11/Li2018.pdf",
+    "alternate_label": "Full Science article hosted by AgriSolar Clearinghouse"
+  },
+  {
+    "n": 51,
+    "access": "text",
+    "locator": "Sections 2.2 and 3.2, especially Figure 1d–e and the discussion following Figure 3",
+    "claim": "Giant solar scenarios can redistribute rainfall far beyond North Africa, including drying in the Amazon region.",
+    "finding": "The publisher’s alternate article page models lower surface reflectivity at 20% or 50% of grid points in a defined North African region. Across extensive parts of Central America, northern South America and the tropical western Atlantic it reports precipitation reductions of roughly 10% and 30% respectively against the 1990 control. The authors discuss reduced moisture supply to the Amazon.",
+    "limit": "Those percentages cover a wider region than the Amazon alone. They come from idealised reflectivity changes in a coupled model averaged over 60 simulated years after spin-up.",
+    "alternate": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2020GL090789",
+    "alternate_label": "Publisher article with simulation design and regional results"
+  },
+  {
+    "n": 52,
+    "access": "text",
+    "locator": "NASA article dated 4 March 2015, final paragraphs on phosphorus and CALIPSO, and the linked Yu et al. abstract",
+    "claim": "Saharan dust carries plant nutrients across the Atlantic to the Amazon Basin.",
+    "finding": "NASA distinguishes the February 2015 coastal images from a multiyear dust assessment using 2007–2013 satellite observations. The underlying paper estimates phosphorus delivery of 0.022 teragrams per year, about 22,000 metric tonnes, with a range of 6,000–37,000 tonnes.",
+    "limit": "The photographs show a plume near the coast. Neither they nor the basin-wide estimate quantify how any specific restoration project would change the amount reaching South America.",
+    "alternate": "https://agupubs.onlinelibrary.wiley.com/doi/full/10.1002/2015GL063040/",
+    "alternate_label": "Yu and colleagues’ multiyear assessment and uncertainty range"
+  },
+  {
+    "n": 53,
+    "access": "partial",
+    "locator": "Chapter 2, sections 2.2.2 and 2.3.3, Figure 2.4 and the water balance on printed pages 30–32",
+    "claim": "In an irrigated Sahara model, annual precipitation covered about 26% of annual evapotranspiration.",
+    "finding": "The indexed dissertation chapter gives 30-year means after a 20-year spin-up. For the afforested region, 1,112 mm/year of transpiration plus 70 from soil and 56 from vegetation surfaces total 1,238. Rain of 319 mm/year covers 25.8%, leaving 919 mm/year. The control received 52 mm/year.",
+    "limit": "The ratio uses all simulated rain, including what would already have fallen. It neither traces the origin of that moisture nor divides by the gross irrigation rate of 2,625 mm/year. The experiment starts with mature forest.",
+    "alternate": "https://oceanrep.geomar.de/id/eprint/41494/",
+    "alternate_label": "GEOMAR thesis record and published-version download"
+  },
+  {
+    "n": 54,
+    "access": "text",
+    "locator": "Results on page 4, Figure 4d–e and caption on page 6, Table 1 on page 8 and protected-area methods on page 9",
+    "claim": "The largest fifth of protected areas showed the clearest cloud enhancement in a West African satellite study.",
+    "finding": "The study compared April–September daytime cloud frequency inside merged protected areas with that in surrounding 10 km buffers over roughly 20 years from 2004. Figure 4e groups the areas into tenths with 32 per group. Only the largest two groups, above 121 km², had median differences significantly above zero. Figure 4d gives an R² of 0.029 for the size relationship.",
+    "limit": "The cut-off belongs to this sample. Size explains little of the variation, vegetation contrasts also vary with size, and cloud frequency does not measure rainfall at the surface.",
+    "alternate": "",
+    "alternate_label": ""
+  },
+  {
+    "n": 55,
+    "access": "abstract",
+    "locator": "Publisher abstract and plain-language summary, first published 9 November 2026",
+    "claim": "A Great Green Wall model experiment produced a 22% increase in Sahel rainfall.",
+    "finding": "Cao and colleagues report a 22% increase in their coupled model with prescribed vegetation restoration in the northern Sahel. Their summary identifies summer rainfall and a northward shift of the rainband. The proposed mechanism involves local moisture recycling and changes to Atlantic temperatures and monsoon flow.",
+    "limit": "The published summary gives a model response, with no measured gain from completed restoration. It does not specify enough of the averaging window and control totals to reconstruct the percentage independently.",
+    "alternate": "",
+    "alternate_label": ""
+  },
+  {
+    "n": 56,
+    "access": "text",
+    "locator": "Introduction on the Green Dam’s history, species distribution methods and Figure 4",
+    "claim": "Experience with Aleppo pine in Algeria argues against one planting prescription across the whole belt.",
+    "finding": "The publisher’s indexed early manuscript recounts the conversion of steppe to open plantations in 1972–1989 and problems with Aleppo pine monocultures. The authors model climatic suitability for 20 North African woody species under present conditions and two future scenarios. Their results distinguish northern, eastern and southern regions.",
+    "limit": "The historical outcomes are drawn from earlier publications. Suitability projections offer hypotheses for local trials and cannot determine an optimum tree density or guarantee survival.",
+    "alternate": "https://www.nature.com/articles/s41598-026-68343-7_reference.pdf",
+    "alternate_label": "Scientific Reports article in press, before final editing"
+  },
+  {
+    "n": 57,
+    "access": "partial",
+    "locator": "Abstract and opening description of the pitcher method beside Figure 1",
+    "claim": "A buried porous pot provides a precedent for testing water delivery to individual plants.",
+    "finding": "Bainbridge describes unglazed clay containers filled with water near plants. Water seeps through the wall at a rate influenced by plant use. The paper discusses both hand filling and supply from a pipe or reservoir.",
+    "limit": "The proposed comparison with hand watering, drip or shade requires separate controls. This description does not establish the local price, labour requirement or survival of a tree after the pot is removed.",
+    "alternate": "",
+    "alternate_label": ""
+  },
+  {
+    "n": 58,
+    "access": "text",
+    "locator": "Section 2.1 on PDF page 28 and Figure 17, steps 5–7, on PDF page 65",
+    "claim": "For a lost mangrove fringe, check and restore tidal exchange before deciding whether planting is warranted.",
+    "finding": "The English manual linked from the UNEP record identifies intact tides and access to propagules as conditions for natural recovery. It cautions against planting on seagrass beds, mudflats and sandflats. The decision sequence places restoration of hydrology and removal of barriers to regeneration before species selection.",
+    "limit": "This manual addresses mangroves of the western Indian Ocean. A North African tidal flat needs its own habitat history. The guidance alone cannot establish that a mangrove or salt marsh has been lost.",
+    "alternate": "https://wedocs.unep.org/bitstreams/103be067-0eaa-41e1-a87e-86a93fb3ac8e/download",
+    "alternate_label": "English manual from the UNEP repository"
+  },
+  {
+    "n": 59,
+    "access": "text",
+    "locator": "Ahram Online, 12 May 2026, opening report and account of the five scenarios",
+    "claim": "Egyptian reporting described a decision against filling the Qattara Depression with Mediterranean seawater for power generation.",
+    "finding": "Ahram attributed the outcome to a cabinet statement following a ministerial review of five scenarios. It reported that a dry alternative was preferred and cited costs, salinisation, potential seepage into freshwater reserves and ecological impacts. An Arabic report from Nile News also describes rejection of flooding and preference for the fourth option.",
+    "limit": "Both accounts cover the same government announcement at that date. They do not provide the underlying feasibility calculations or establish a permanent prohibition on all future proposals.",
+    "alternate": "https://www.nile.eg/%D8%A8%D8%A7%D9%84%D8%A5%D9%86%D9%81%D9%88%D8%AC%D8%B1%D8%A7%D9%81-%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D9%88%D8%B2%D8%B1%D8%A7%D8%A1-%D9%8A%D8%B3%D8%AA%D8%B9%D8%B1%D8%B6-%D8%AA%D9%82%D9%8A%D9%8A",
+    "alternate_label": "Nile News coverage in Arabic of the cabinet’s assessment"
+  },
+  {
+    "n": 60,
+    "access": "text",
+    "locator": "Figures 1 and 2, especially panels 2a and 2e, and the vegetation–climate feedback discussion on page 5",
+    "claim": "Sahel observations suggest that vegetation can influence rainfall through moisture recycling.",
+    "finding": "The publisher PDF analyses seasonal responses during 1982–2011. In September–November a positive greenness anomaly of one standard deviation was associated with an estimated 4.3 mm/month more evapotranspiration and 4.9 mm/month more precipitation. Ocean influences generally dominated rainfall variability in other seasons.",
+    "limit": "The statistical analysis concerns fluctuations in existing Sahel vegetation. It does not isolate the effect of planting a hectare or establish that the same feedback operates in the hyper-arid interior.",
+    "alternate": "https://www.nature.com/articles/s41467-017-02021-1.pdf",
+    "alternate_label": "Nature Communications PDF with seasonal response plots"
+  },
+  {
+    "n": 61,
+    "access": "text",
+    "locator": "Abstract on page 313, plantation and survival methods on page 316 and survival results on page 317",
+    "claim": "Half-moons outperformed zaï and standard planting in a Burkina Faso seedling trial, with large differences between species.",
+    "finding": "The AGRIS abstract and article copy report 522 seedlings (174 per species across all treatments) at a fenced site in Dangadé. After 20 months, in April 2013, the authors report half-moon survival of 62.5% for Acacia nilotica, 28.57% for Acacia tortilis and 10.71% for Jatropha curcas. Both other treatments recorded zero survival.",
+    "limit": "Three plots of 18 imply 54 half-moon seedlings per species, yet the reported percentages cannot be reproduced from whole survivor counts out of 54. The zaï pits received no organic amendment.",
+    "alternate": "https://www.academia.edu/125629242/Success_of_three_soil_restoration_techniques_on_seedling_survival_and_growth_of_three_plant_species_in_the_Sahel_of_Burkina_Faso_West_Africa_",
+    "alternate_label": "Journal article copy with allocation and survival methods"
+  },
+  {
+    "n": 62,
+    "access": "text",
+    "locator": "Vegetation monitoring methods and results accompanying Figures 5 and 7b–c",
+    "claim": "In a two-year Ferlo trial, only three of ten planted species had moderate survival, while natural woody regrowth was abundant but uneven.",
+    "finding": "The Stockholm summary names Balanites aegyptiaca, Acacia tortilis subsp. raddiana and Sclerocarya birrea. The full article records 1,095 naturally regenerating woody stems from nine species in 2013 and 1,672 from eight species in 2015 in the fenced 5.2 ha plot. Balanites accounted for 76% of the 2015 tally.",
+    "limit": "Moderate survival is the authors’ description, with differences among provenances and fertiliser treatments. These inventories cannot separate the effect of fencing from rainfall and other changes.",
+    "alternate": "https://www.academia.edu/100292262/Biodiversity_field_trials_to_inform_reforestation_and_natural_resource_management_strategies_along_the_African_Great_Green_Wall_in_Senegal",
+    "alternate_label": "Article copy with species and natural regeneration results"
+  },
+  {
+    "n": 63,
+    "access": "text",
+    "locator": "Sampling design for sites 1–4, tree biomass estimation, Figure 3 and sorghum results alongside Figure 5",
+    "claim": "The Algerian Sahara study found larger aboveground biomass in older eucalyptus under freshwater irrigation, while responses varied by plant and measure.",
+    "finding": "The indexed PubMed Central PDF describes 54 trees sampled in 2018–2020. Estimated mean aboveground biomass per tree was 204.56 kg with fresh water versus 126.64 kg with treated wastewater at age seven and 364.30 versus 222.56 kg at age ten. The three-year difference was statistically inconclusive. Sorghum aboveground biomass was higher at the treated-water site.",
+    "limit": "Tree biomass was calculated from diameter and height. Each tree irrigation type occupied a different plantation, so water source and site conditions could both influence the comparison.",
+    "alternate": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12117147/pdf/",
+    "alternate_label": "PubMed Central article PDF with sampling and biomass measurements"
+  },
+  {
+    "n": 64,
+    "access": "text",
+    "locator": "UNEP project account, paragraphs on El Mansour Eddahbi dam, treatment lagoons and the 2012–2017 project",
+    "claim": "At Ouarzazate, competing reservoir uses motivated irrigation of a greenbelt with treated municipal wastewater.",
+    "finding": "UNEP identifies town supply, existing irrigation, turbine cooling and mirror cleaning at the Noor solar plant as demands on the reservoir. It describes lagoon treatment of household wastewater and solar-powered pumping to a tree planting project covering a stated 635 hectares.",
+    "limit": "The area describes the project’s intended planting scope. The account provides no contemporary survival census, dry-season delivery record or evidence of an uncommitted water allocation for further expansion.",
+    "alternate": "",
+    "alternate_label": ""
+  }
+]

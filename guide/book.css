@@ -226,3 +226,8 @@ a.extra:hover,.labTools a:hover{color:#a44422}
 @media screen and (max-width:760px){nav{justify-content:flex-start;overflow-x:auto;flex-wrap:nowrap;scrollbar-width:thin}nav a{flex-shrink:0}html{scroll-padding-top:72px}}
 @media print{.labTools,a.extra{display:none!important}}
 
+
+.auditlink {padding:0 0 13px 36px;font-size:.88rem;font-weight:700;color:#145143}
+.auditlink a {text-decoration:underline;text-underline-offset:3px}
+@media print { .auditlink{display:none} }
+

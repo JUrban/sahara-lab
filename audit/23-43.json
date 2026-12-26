@@ -1,0 +1,212 @@
+[
+  {
+    "n": 23,
+    "access": "text",
+    "locator": "Table 6, sections 3.6.2–3.6.3 and the study area in section 2.1",
+    "claim": "Rainwater retention and recharge wells can change aquifer replenishment in southeastern Tunisia.",
+    "finding": "Across three watersheds the model gives recharge of 5% of rainfall in both 1971–1990 and 1991–2020 before counting the wells. The later balance is 82% evaporation, 5% recharge and 13% outflow. A separate calculation adds the contribution of 13 wells, raising estimated recharge to 7.2%.",
+    "limit": "Substituting 7.2% alone into the 1991–2020 balance gives 102.2%. Direct well-flow measurements were lacking. No recoverable credit, effluent storage safety or seawater plant recovery rate follows from this model.",
+    "alternate": "",
+    "alternate_label": ""
+  },
+  {
+    "n": 24,
+    "access": "text",
+    "locator": "Methods, M’hamid governance results and Table 2",
+    "claim": "A project reallocating oasis water in the Middle Drâa needs to establish who holds rights and how local rules operate.",
+    "finding": "The German National Library copy describes 76 semi-structured interviews, 30 structured interviews and two focus groups across Faija, Fezouata and M’hamid. Some M’hamid collective wells allocate water according to historical surface rights and contributions. Members pay for pumping by the hour and face penalties for exceeding shortage quotas.",
+    "limit": "The authors found different arrangements even within this valley. Interviews describe rules in use and cannot establish the current rights of a particular plot.",
+    "alternate": "https://d-nb.info/1370000669/34",
+    "alternate_label": "German National Library copy of the article"
+  },
+  {
+    "n": 25,
+    "access": "text",
+    "locator": "Biodiversity and ecosystem functions, then knowledge systems and adapted technologies",
+    "claim": "Gafsa provides a precedent for growing food in three layers and conserving diverse palms in existing gardens.",
+    "finding": "FAO describes cereals and vegetables near the soil, fruit trees including olives, apricots and pomegranates above them, and date palms providing the highest shade. It reports about 98 date palm varieties, ten fruit tree species and fifteen vegetable species.",
+    "limit": "A count of varieties is different from a count of genetically distinct lines. Neither water savings per hectare nor a rule for suspending the lowest crop layer in drought was tested here.",
+    "alternate": "",
+    "alternate_label": ""
+  },
+  {
+    "n": 26,
+    "access": "text",
+    "locator": "Project introduction. See also the El Oued contribution by Achour Abdellatif-Fatah in the FAO forum proceedings",
+    "claim": "El Oued’s sunken palm gardens depend on a suitable groundwater level.",
+    "finding": "FAO describes using knowledge of wind to excavate planting hollows above groundwater, with fruit trees and vegetables beneath palms. The forum account from Algeria’s agricultural research institute explains the two dangers. Groundwater had risen near urban centres and fallen in more distant gardens.",
+    "limit": "The heritage record gives no universally safe groundwater depth. A hollow suitable for palms in one period may face flooding or poor access to water in another.",
+    "alternate": "https://www.fao.org/4/ap208e/ap208e.pdf",
+    "alternate_label": "FAO heritage systems forum proceedings, El Oued contribution"
+  },
+  {
+    "n": 27,
+    "access": "partial",
+    "locator": "2018 urgent safeguarding entry for element 01274 and the French archive description",
+    "claim": "Touat and Tidikelt water measurers hold practical knowledge about sharing and conveying water in foggaras.",
+    "finding": "The indexed UNESCO account describes calculations of shares, repairs to distribution combs and guiding flow into channels. It distinguishes measurers from owners, workers and accountants and reports difficulties passing on the skills. UNESCO’s French archive also describes the same tasks.",
+    "limit": "The listing documents the practice. It does not evaluate a paid apprenticeship, settle an allocation dispute or certify that a historic channel is safe to enter.",
+    "alternate": "https://www.unesco.org/archives/multimedia/document-4787",
+    "alternate_label": "UNESCO multimedia archive in French"
+  },
+  {
+    "n": 28,
+    "access": "partial",
+    "locator": "8 December 2020 release, opening basin figures. Policy brief sections 1.1–1.2 and Figure 2",
+    "claim": "North Western Sahara Aquifer System withdrawals in 2017 were about three times estimated natural recharge.",
+    "finding": "The indexed release and the associated UNECE brief report annual abstraction rising from 0.75 billion m³ in 1980 to 3.1 billion m³ in 2017 across Algeria, Libya and Tunisia. Recharge was estimated at about 1 billion m³ per year. The 2017 abstraction was therefore around 3.1 times recharge and 4.1 times the 1980 abstraction.",
+    "limit": "These are two different ratios. The basin figures cannot specify an individual oasis’s sustainable allocation or show how much pumping has changed since 2017.",
+    "alternate": "https://unece.org/sites/default/files/2021-08/ENG_NWSAS_Brief_BenefitsTransbWatCoop_2020_Web.pdf",
+    "alternate_label": "UNECE policy brief with the withdrawal series"
+  },
+  {
+    "n": 29,
+    "access": "text",
+    "locator": "First page, description of the aquifer and rationale for a regional strategy",
+    "claim": "The Nubian Sandstone system is a shared fossil water reserve. Perpetual forest irrigation would need a renewable supply.",
+    "finding": "The IAEA project summary describes ancient water beneath approximately two million square kilometres of Chad, Egypt, Libya and Sudan. It treats the resource as non-renewable and identifies potential harm to water quality and biodiversity from rising abstraction.",
+    "limit": "Area gives no usable storage volume. The regional description cannot resolve present-day recharge at a particular margin, the time to local drawdown or how four countries should allocate water.",
+    "alternate": "",
+    "alternate_label": ""
+  },
+  {
+    "n": 30,
+    "access": "text",
+    "locator": "Executive summary, p. vi, and chapter 2 on water accounting",
+    "claim": "A farm that reduces withdrawals may leave little extra water for other users.",
+    "finding": "The 2021 FAO and FutureWater report, checked in the open PDF, counts reductions in consumption and non-recoverable return flows as real savings. Lining a channel can reduce diversion while removing seepage that formerly supplied another well. Extra irrigated area can absorb a gain in application efficiency.",
+    "limit": "The example illustrates the accounting principle. The report does not demonstrate that paying growers to retire pumping rights would reduce total abstraction or establish a pump energy requirement.",
+    "alternate": "https://openknowledge.fao.org/3/cb3844en/cb3844en.pdf",
+    "alternate_label": "FAO and FutureWater report"
+  },
+  {
+    "n": 31,
+    "access": "partial",
+    "locator": "Study area excerpt and abstract. The related Munich thesis describes the site in its chapter 4 methodology.",
+    "claim": "The Serapium study describes a 210 ha plantation supplied by municipal wastewater near Ismailia.",
+    "finding": "The 2022 paper dates establishment to 1998 and places the plantation 16 km south of Ismailia beside the municipal treatment works. It describes primary-treated effluent and drip irrigation. The investigators sampled eight trees from each of three species to study tree form, volume, biomass and carbon.",
+    "limit": "The 210 ha figure describes the study setting. It cannot establish current irrigated area, annual consumption per hectare or the safety of primary treatment for another use.",
+    "alternate": "https://mediatum.ub.tum.de/doc/1651627/1651627.pdf",
+    "alternate_label": "Related Technical University of Munich thesis, site description"
+  },
+  {
+    "n": 32,
+    "access": "text",
+    "locator": "Part II, pp. 122–123, abstract and introduction citing the Egyptian ministry’s 2006 figures",
+    "claim": "A national forestry programme target implies an allocation of about 28,571 m³ per hectare per year.",
+    "finding": "The US Forest Service copy of the 2011 paper gives a target of 2.4 billion m³ of treated wastewater per year for 84,000 ha. Their quotient is about 2,857 mm per year. The introduction separately reports roughly 4,340 ha served and 467,400 m³ per day in the historical account.",
+    "limit": "The target is a planning ratio. It cannot validate a tree water requirement or the guide’s separate gross design assumption of 15,000 m³ per hectare per year.",
+    "alternate": "https://research.fs.usda.gov/download/treesearch/38824.pdf",
+    "alternate_label": "US Forest Service article PDF"
+  },
+  {
+    "n": 33,
+    "access": "text",
+    "locator": "Section 1.3, Figure 16 and its note 1, p. 29",
+    "claim": "The guide uses comparative costs for non-potable reuse and desalination before distribution.",
+    "finding": "The 2025 World Bank comparison gives US$0.30–0.55 per m³ for non-potable reuse, $0.50–0.75 for potable reuse and $0.50–1.90 for desalination. At 375,000 m³ annually the first range implies $112,500–206,250 per year. The levelized costs include capital, depreciation and operations. Collection and distribution infrastructure are excluded.",
+    "limit": "These are production comparisons. The actual additional cost of taking water from an existing plant depends on current treatment obligations, the required effluent quality and distance to use.",
+    "alternate": "https://idrawater.org/wp-content/uploads/2026/03/World-Bank-Scaling-Water-Reuse-.pdf",
+    "alternate_label": "Same World Bank report hosted by IDRA"
+  },
+  {
+    "n": 34,
+    "access": "text",
+    "locator": "Opening explanation of the 2006 guidelines and overview of Volume 2 on agricultural use",
+    "claim": "A woodland supplied with wastewater needs health safeguards and monitoring throughout operation.",
+    "finding": "WHO describes risk assessment and management tied to locally achievable health targets. The companion Volume 2 page distinguishes agricultural workers, people in communities using wastewater and consumers. Removing edible crops from a proposal still leaves the first two exposure groups to consider.",
+    "limit": "Automatic diversion on treatment failure is a proposed engineering safeguard. This WHO overview gives no design specification for a diversion system and cannot establish compliance with local reuse standards.",
+    "alternate": "https://www.who.int/publications/i/item/9241546832",
+    "alternate_label": "WHO overview of Volume 2"
+  },
+  {
+    "n": 35,
+    "access": "text",
+    "locator": "Sections 2.4.1–2.4.2 on drainage and leaching, 3.1 on infiltration and chapter 4 on toxicity",
+    "claim": "An oasis needs a salt balance, adequate drainage and a check on how water quality affects infiltration.",
+    "finding": "FAO explains that long-term salt control requires drainage and that the amount of leaching needed depends on water salinity and crop tolerance. Infiltration assessment considers salinity together with sodium adsorption ratio. At 8,000 m³ per hectare, 1 g/L brings in eight tonnes of dissolved salts per hectare.",
+    "limit": "The eight tonnes are an illustrative input. Retention depends on export and groundwater exchange. Leaching moves salts elsewhere and requires an acceptable destination.",
+    "alternate": "",
+    "alternate_label": ""
+  },
+  {
+    "n": 36,
+    "access": "partial",
+    "locator": "Fog harvesting rates, discussion of Figure 5 and operational challenges",
+    "claim": "The mountain supply in Sidi Ifni province showed nearly fourfold variation in annual average daily collection.",
+    "finding": "The publisher’s results excerpts give 1.6, 6.0 and 3.9 litres per m² of collector per day for 2020, 2021 and 2022 respectively. The high year averaged 3.75 times the low year. April 2021 alone reached 21 litres per m² per day. That monthly result cannot replace the annual series.",
+    "limit": "The authors mention four years of observations but list these three annual means. A 365-day year, 80% delivery, a new 1,000 m² array and five years of monitoring are guide assumptions. Existing supplies serve households.",
+    "alternate": "",
+    "alternate_label": ""
+  },
+  {
+    "n": 37,
+    "access": "text",
+    "locator": "Figure 3c, crop responses and methods on irrigation and plot preparation",
+    "claim": "Elevated solar panels can change dryland crop performance. The guide proposes a North African nursery test.",
+    "finding": "At Biosphere 2 in Arizona, jalapeño fruit counts per plant were similar under panels and in the open. Chiltepin produced roughly three times as many fruits per plant under panels and cherry tomatoes twice as many. The university copy confirms equal irrigation and amended soil in both plots.",
+    "limit": "Fruit number does not measure saleable weight or water withdrawn. A local comparison with shade cloth and a nursery survival trial remain open questions.",
+    "alternate": "https://energy.arizona.edu/sites/default/files/2022-09/Barron-Gafford%20et%20al%20Nature%20Sustainability%202019.pdf",
+    "alternate_label": "University of Arizona article PDF"
+  },
+  {
+    "n": 38,
+    "access": "text",
+    "locator": "Figure 1 and discussion of Figures 17–18 on distance from the pad and seasonal cooling",
+    "claim": "Wind can drive air through a saline evaporative pad to cool a sheltered cultivation area.",
+    "finding": "The Birmingham repository copy describes recirculation of brine through the pad, with further concentration in evaporation ponds. Under typical peak summer conditions in Berbera the model predicts about 8–10°C of cooling averaged over the first ten metres behind the pad. Much of the effect disappears by fifteen metres.",
+    "limit": "These are modelled air temperatures. The study does not demonstrate saleable crop yields or freshwater recovery from an industrial waste-heat desalination loop.",
+    "alternate": "https://pure-oai.bham.ac.uk/ws/files/55832334/1_s2.0_S0011916417302400_main.pdf",
+    "alternate_label": "University of Birmingham article PDF"
+  },
+  {
+    "n": 39,
+    "access": "text",
+    "locator": "Sections 2.2 and 5, especially the caption and aquabrine rows of Table 8",
+    "claim": "Using saline fish-tank effluent for Salicornia can move substantial salt below the root zone.",
+    "finding": "In a 2021–22 UAE experiment, nine plots combined three water sources with three delivery methods. For aquaculture effluent the authors estimated salt leaching of 195.0 kg/m² under bubblers, 23.3 under pressure-compensated drippers and 36.1 under subsurface tape. Table 8 uses measured leachate conductivity and modelled drainage because drainage observations varied widely.",
+    "limit": "Applied salt loads differed too. One season and one plot per combination cannot establish a transferable effect of equipment alone. The paper’s aquifer salinity change is a calculation.",
+    "alternate": "https://www.biosaline.org/sites/default/files/publicationsfile/Al%20Tamimi%20et%20al%202023%20Salt%20Leachate.pdf",
+    "alternate_label": "ICBA full paper and salt budget"
+  },
+  {
+    "n": 40,
+    "access": "text",
+    "locator": "Introduction on cooling below the dew point, Figure 3 and prediction of harvested water",
+    "claim": "A solar sorbent can collect vapour in dry air. Refrigerating dilute air raises a separate electricity question.",
+    "finding": "In Tempe, Arizona, the authors used measured weather and device conditions to predict about 0.12 litres per kilogram of MOF-801 in one cycle without optical concentration and 0.28 with 1.8-fold sunlight concentration. The publisher PDF distinguishes predicted output from direct observations of condensation.",
+    "limit": "Litres per kilogram per cycle cannot be read as kilowatt-hours per litre. The guide’s 0.25 kWh/L is a hypothetical electrical input for a refrigeration device, equivalent to 250 kWh/m³.",
+    "alternate": "https://globalscience.berkeley.edu/sites/default/files/natcommun-water-new.pdf",
+    "alternate_label": "University of California, Berkeley copy of the paper"
+  },
+  {
+    "n": 41,
+    "access": "text",
+    "locator": "22 March 2026 commentary, section on electrification of desalination, paragraph comparing plant electricity use",
+    "claim": "The sensitivity analysis spans approximately 2.5–6 kWh per cubic metre of product from seawater reverse osmosis.",
+    "finding": "The IEA gives 9–22 MJ/m³ of electricity for the plant including intake, treatment, brine disposal and controls. Dividing by 3.6 gives 2.5–6.1 kWh/m³, rounded in the article. At the guide’s central 3.5 kWh/m³, an illustrative 250 kWh/m³ atmospheric device would need about 71 times as much electricity.",
+    "limit": "The range covers plant operations. Inland lift and friction need a separate calculation. A 45% recovery rate and electricity tariffs are independent assumptions.",
+    "alternate": "",
+    "alternate_label": ""
+  },
+  {
+    "n": 42,
+    "access": "text",
+    "locator": "Table ES.1, printed p. xv, Mediterranean seawater reverse osmosis row and table note",
+    "claim": "A historical Mediterranean capital benchmark implies about US$123 billion of plant capacity for the central sparse-cover scenario.",
+    "finding": "At 2016 values the table gives $0.8–2.2 million in capital per million litres of daily capacity, averaging $1.2 million. Delivering 33.75 billion m³ annually at 90% utilisation requires about 102,740 million litres per day of rated output. At the average that scales to $123.3 billion.",
+    "limit": "The table separately gives a regional production cost averaging $0.98/m³. A new project needs a current bid. Adding this capital estimate to a water price that already recovers construction would count the investment twice.",
+    "alternate": "",
+    "alternate_label": ""
+  },
+  {
+    "n": 43,
+    "access": "text",
+    "locator": "Opening scope and cost paragraphs, technical components, initial capacity and end-of-2019 progress note",
+    "claim": "The Chtouka project combines irrigation and drinking water for Greater Agadir. The guide quotes about 4.48 billion Moroccan dirhams and 15,000 hectares.",
+    "finding": "The chamber describes a joint project targeting 1,500 growers, with an 18.4 km main, 480 km of distribution and five pumping stations. Of an initial 275,000 m³/day, 125,000 was reserved for irrigation. Protecting the aquifer from seawater intrusion was an objective.",
+    "limit": "The page is dated December 2025 but describes construction in progress at the end of 2019. It establishes planned scope and approximate project cost. Actual hectares served, well closures and changes in groundwater require operating records.",
+    "alternate": "",
+    "alternate_label": ""
+  }
+]

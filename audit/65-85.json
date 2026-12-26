@@ -1,0 +1,212 @@
+[
+  {
+    "n": 65,
+    "access": "text",
+    "locator": "FAO case 6.17, pp. 92–93, note 28 and Approach, plus PDF p. 75 on native species",
+    "claim": "Farmer-managed regrowth in Niger provides a US$20/ha precedent for household labour. Restoration should also screen plants for invasiveness.",
+    "finding": "FAO describes selecting, pruning and protecting stems from existing root systems. Its 2015 account traces back to Reij, Tappan and Smale’s 2009 Table 1. The Niger column values family labour for protection at about US$20/ha. The separate Burkina Faso column includes project costs. FAO also warns of displacement of native plants and disruption of water flows.",
+    "limit": "The Niger figure has no explicit annual interval or price year. The extra US$80/ha for five years of care is a guide allowance. Check for overlapping work before paying for both.",
+    "alternate": "https://www.desertcultivation.org/files/ifpridp00914.pdf#page=8",
+    "alternate_label": "IFPRI Discussion Paper 914, Table 1, p. 2"
+  },
+  {
+    "n": 66,
+    "access": "text",
+    "locator": "Opening description and paragraph introducing the ten-year implementation framework",
+    "claim": "The African Union launched the Great Green Wall in 2007 and now pursues restoration alongside livelihoods and climate resilience.",
+    "finding": "The AU describes a shift from a belt of trees to a broader programme for degraded land. The 2024–2034 framework includes agricultural, pastoral and forestry interests and calls for coordination across countries and regional bodies.",
+    "limit": "This establishes the policy context. The guide’s spending scenario has no funding commitment or performance guarantee from the AU.",
+    "alternate": "",
+    "alternate_label": ""
+  },
+  {
+    "n": 67,
+    "access": "text",
+    "locator": "Sections 3.1 and 3.5, Figures 2, 3 and 9",
+    "claim": "Radiative cooling of foil can collect dew. A small collector for a seedling is a proposed adaptation.",
+    "finding": "The article text available via the alternate copy describes two 30 m² condensers at Ajaccio and a 1 m² foil at Jerusalem. In Jerusalem the authors report 1.5, 3.7 and 6.1 litres for June, July and August 2003 respectively. Four June readings were missing.",
+    "limit": "Those are monthly collections. A roof over a shrub would change shade and exposure. The study supplies no evidence that such a device would deliver enough water through a Saharan dry season.",
+    "alternate": "https://www.academia.edu/79035675/Application_of_passive_radiative_cooling_for_dew_condensation",
+    "alternate_label": "Article text and figure captions on Academia.edu"
+  },
+  {
+    "n": 68,
+    "access": "text",
+    "locator": "Functional Systems of Fog Water Collection, Table 1 and conclusions",
+    "claim": "Fog collection requires checking local conditions and water demand before buying mesh.",
+    "finding": "The review identifies fog intensity and duration as site selection criteria. Table 1 reports daily averages of 3.1 and 1.4 litres per m² at two Eritrean sites. Its Moroccan example gives up to 22 litres per m² of mesh per day. It also describes the role of community management.",
+    "limit": "A reported maximum cannot be substituted for a mean or a dependable minimum. Five years of daily measurements and a zero-yield stress test are guide proposals.",
+    "alternate": "",
+    "alternate_label": ""
+  },
+  {
+    "n": 69,
+    "access": "text",
+    "locator": "English summary, first PDF page, Chapter 2 on vegetation cover and formations",
+    "claim": "Woody cover increased in the Mediterranean and desert transition zones. Israel’s desert zone showed no significant change overall.",
+    "finding": "The national assessment uses remote sensing back to 1985, covering roughly 35 years. It reports increases across natural landscapes in the first two zones. In the desert it found no significant long-term change in cover, although fluctuations between years correlated with annual rainfall.",
+    "limit": "Regional stability can conceal gains and losses at particular sites. The maps alone cannot attribute a local change to planting or establish that an ecosystem recovered.",
+    "alternate": "",
+    "alternate_label": ""
+  },
+  {
+    "n": 70,
+    "access": "text",
+    "locator": "Section 2.1, Research Site",
+    "claim": "Yatir covers about 2,800 ha at the northern edge of the Negev and consists mainly of Aleppo pine planted from the 1960s.",
+    "finding": "The authors describe a 2,800 ha plantation at 550–700 m elevation, established in the early 1960s. They report thinning and firebreak maintenance, normal management without irrigation, and mean precipitation of 283 ± 84 mm for the 2000–2020 site description.",
+    "limit": "Area estimates vary. Pozner and colleagues use 3,000 ha. The guide’s conversion of 2,800 ha to 28 km² is exact for the chosen footprint, but its boundary is approximate.",
+    "alternate": "",
+    "alternate_label": ""
+  },
+  {
+    "n": 71,
+    "access": "text",
+    "locator": "Section 2.1, Site description",
+    "claim": "Yatir receives about 285 mm of precipitation annually, typically with a six to eight month rainless period.",
+    "finding": "The authors give 285 mm and describe potential evaporation exceeding five times that amount. Over 28 km² a depth of 0.285 m gives 7.98 million m³ in gross precipitation. The mean of 283 mm in the other site study would give 7.92 million m³ on the same area.",
+    "limit": "The arithmetic assumes uniform depth across the plantation. Gross precipitation does not measure plant uptake, irrigation demand or the amount available during summer.",
+    "alternate": "",
+    "alternate_label": ""
+  },
+  {
+    "n": 72,
+    "access": "text",
+    "locator": "Sections 4.1 and 4.2, Study Site and Irrigation Experiment",
+    "claim": "Established Yatir trees usually grow without irrigation, although some research trees receive additional water.",
+    "finding": "The authors describe 28 km² of generally rainfed pine forest and a 30 m by 35 m plot with continuous drip irrigation from 2016. The nearby rainfed comparison plot was similar in size. Each contained 30 trees. Mean annual soil water content at 10 cm depth was about 24% versus 12%.",
+    "limit": "One plot per treatment limits inference. The contrast cannot determine a water requirement for establishing new stands in a different climate.",
+    "alternate": "",
+    "alternate_label": ""
+  },
+  {
+    "n": 73,
+    "access": "text",
+    "locator": "Introduction, section 2.2 and Table 2 in section 3.2",
+    "claim": "Drought mortality at Yatir differed sharply between neighbouring stands and was associated with rock cover and soil stoniness.",
+    "finding": "The authors report 5–10% mortality across the forest by September 2011. They compared 20 pairs of 800 m² plots with over 80% dead versus over 80% live trees. For 11 pairs, surface rock cover averaged 36.8% in the mostly live plots and 8.8% in the mostly dead ones. Stoniness over 1.2 m averaged 48% versus 15%.",
+    "limit": "The researchers deliberately selected extreme contrasts. These pairs cannot yield a forest-wide mortality estimate or show that adding rocks would improve survival.",
+    "alternate": "",
+    "alternate_label": ""
+  },
+  {
+    "n": 74,
+    "access": "text",
+    "locator": "Sections 2.3, 3.1 and 3.2, Figure 2 on p. 5, companion Hebrew report Figure 2 on p. 53",
+    "claim": "Survival through the first summer varied greatly among five cohorts of naturally germinated pines at Yatir.",
+    "finding": "The English paper describes counts in April and September and reports mean survival below 0.06% in dry years. The authors’ Hebrew Figure 2 shows 2.3% for 2015, 5.9% for 2016, 0.05% each for 2018 and 2019, and 9.3% for 2020.",
+    "limit": "The labels were checked directly on the Hebrew chart alongside the English methods and caption. There is no paired estimate for 2017. Counts shifted from whole plots to transects and first-summer survival does not establish forest replacement.",
+    "alternate": "https://www.kkl.org.il/files/forest_and_environment/yaar22/yaar_22_h.pdf#page=5",
+    "alternate_label": "Same authors’ Yaar 22 report in Hebrew, Figure 2"
+  },
+  {
+    "n": 75,
+    "access": "text",
+    "locator": "Printed pp. 311, 313–314 and 318–319, reconstructed farms, fruit trees and Table 2",
+    "claim": "Negev farms used much larger catchments than cultivated plots. At reconstructed farms some fruit trees grew on runoff after initial watering.",
+    "finding": "The authors estimate 20–30 ha of slope and an average 3,000–6,000 m³ of runoff per cultivated hectare annually in the historical system. This is equivalent to 300–600 mm on the receiving land. They rebuilt farms near Shivta and Avdat in 1958–1959 and planted fruit trees in 1960–1961. Almonds, apricots, grapes and figs did particularly well.",
+    "limit": "The estimate concerns runoff reaching fields. The experimental farms also had pipes to distribute floods. In 1962/63 Avdat received only 27.7 mm of rain and two small floods.",
+    "alternate": "",
+    "alternate_label": ""
+  },
+  {
+    "n": 76,
+    "access": "text",
+    "locator": "Abstract, introduction and section on water harvesting",
+    "claim": "Mean annual rainfall is reported as 80 mm at Avdat and 115 mm at Wadi Mashash. Harvesting runoff concentrates water on smaller cultivated areas.",
+    "finding": "The account assigns 80 mm to both Shivta and Avdat. It places the later Wadi Mashash pilot in the early 1970s and gives 115 mm there. The authors distinguish terraced channels, partial flood diversions, basins of 0.3–0.5 ha and small catchments for individual trees.",
+    "limit": "The site means come without matched observation periods. Low infiltration on contributing slopes and deep water storage in receiving soils are distinct requirements.",
+    "alternate": "",
+    "alternate_label": ""
+  },
+  {
+    "n": 77,
+    "access": "abstract",
+    "locator": "Abstract, particularly the opening two paragraphs and discussion of terrace condition",
+    "claim": "Some trees in older Negev Highlands orchards persisted for decades on rain and runoff. Bedouin farmers used pre-existing terraces.",
+    "finding": "The abstract available through FAO AGRIS describes more than 100 fruit trees, some still bearing fruit, with no modern irrigation for at least several decades. It attributes most older groves to Bedouin planting in much older agricultural systems and emphasises runoff, soil depth and terrace condition.",
+    "limit": "The abstract mentions present maintenance. Lack of irrigation does not establish lack of care, and the number originally planted is unknown. The age of a terrace cannot date a tree.",
+    "alternate": "https://agris.fao.org/search/en/providers/122535/records/65df14b14c5aef494fdf9ef2",
+    "alternate_label": "FAO AGRIS record and abstract"
+  },
+  {
+    "n": 78,
+    "access": "text",
+    "locator": "Sections 3.2–3.3, 4.3 and 4.4.2, Table 4 and Figures 5 and 9",
+    "claim": "A Zammour terrace held more water than a nearby untreated gully after the November 2017 storm. The ranking briefly reversed in August 2018.",
+    "finding": "Peak total storage down to 1.25 m reached 410.3 mm on the terrace versus 224.6 mm in the gully. By mid-August the estimated plant-available amounts were about 58 mm versus zero. After the 19 August storm, total storage peaked at 286.9 versus 307.7 mm.",
+    "limit": "Only one pair was observed from September 2017 to September 2018. The contributing areas differed and terrace readings were missing from 22 May to 19 July. Continuous summer coverage cannot be assumed.",
+    "alternate": "",
+    "alternate_label": ""
+  },
+  {
+    "n": 79,
+    "access": "text",
+    "locator": "Section 2.1, Tables 1–2, section 3.3 and Figure 7 on p. 142",
+    "claim": "Four Negev runoff basins averaged about 0.4 ha. Soil moisture and plant production were higher inside than downstream.",
+    "finding": "The full article available through the research group lists basins of 0.6, 0.5, 0.3 and 0.3 ha, plus a fifth watershed without a basin. Soil water content was higher inside all four. The 2014 and 2015 samples of annual plants show greater mean aboveground biomass there than downstream.",
+    "limit": "The control watershed also showed a downstream decline relative to upstream. A contrast within one watershed cannot isolate how much biomass a diversion cost downstream, or establish a net gain from a new road drain.",
+    "alternate": "https://karnieli-rsl.com/wp-content/uploads/2022/05/1049064.pdf#page=3",
+    "alternate_label": "Research group PDF, starting at Table 1"
+  },
+  {
+    "n": 80,
+    "access": "text",
+    "locator": "Central and Northern Arava Valley, regional information and 2019/20 arable land paragraph",
+    "claim": "The regional agricultural centre reports about 4,000 ha, mostly vegetables and fruit trees, in 2019/20.",
+    "finding": "The service area includes Central Arava communities and the Sodom Valley. The centre equates 40,000 dunams with 4,000 hectares and assigns about 74% to vegetables, 25% to fruit trees, mainly dates, and 1% to cut flowers.",
+    "limit": "This is arable land across the wider district. The same paragraph puts peppers at both 25% of total area and 50% of vegetables. Half of 74% is 37%, so those finer shares need clarification.",
+    "alternate": "",
+    "alternate_label": ""
+  },
+  {
+    "n": 81,
+    "access": "text",
+    "locator": "Section 1.2, Study area, especially the climate, cultivation and groundwater paragraphs",
+    "claim": "Central Arava receives roughly 25–50 mm of rain per year. Farms have relied on fresh and brackish groundwater.",
+    "finding": "The publisher’s accessible regional description confirms the rainfall range and reports fresh and brackish supplies from local production fields. The article copy also identifies three shallow valley aquifers and two regional aquifers. Farmers washed salts from the root zone before drip irrigation and fertilizer application during the season.",
+    "limit": "The 2015 article draws its rainfall range from earlier work. Neither the range nor the list of source formations establishes a current yield, water entitlement or uniform irrigation quality.",
+    "alternate": "https://www.academia.edu/78727853/Nitrate_contamination_sources_in_aquifers_underlying_cultivated_fields_in_an_arid_region_The_Arava_Valley_Israel",
+    "alternate_label": "Article copy on Academia.edu"
+  },
+  {
+    "n": 82,
+    "access": "text",
+    "locator": "Abstract, discussion of irrigation recharge and section 8, Summary",
+    "claim": "Central Arava irrigated fields have contributed both salt and fertilizer contamination to groundwater.",
+    "finding": "The university repository copy checked through CORE follows water and ions below cultivated fields near En Yahav. It distinguishes recirculation of dissolved irrigation salts from added nutrients. The 2004 study reports nitrate concentrations of 100–300 mg/L in a shallow local groundwater lens and over 50 mg/L in the upper sub-aquifer.",
+    "limit": "The mass concentration is expressed as nitrate. The isotopic results also allow contributions from manure or sewage. This evidence cannot predict relief from replacing particular wells with coastal supplies.",
+    "alternate": "https://digitalcommons.unl.edu/usgsstaffpub/558/",
+    "alternate_label": "University of Nebraska–Lincoln, USGS Staff Publications 558"
+  },
+  {
+    "n": 83,
+    "access": "text",
+    "locator": "Results, first and third paragraphs, OECD policy note dated 7 November 2022",
+    "claim": "The OECD reports agricultural reuse of more than 87% of Israel’s wastewater effluent.",
+    "finding": "The first paragraph gives the agricultural share of effluent. The third uses broader wording about 87% reuse, mainly in agriculture. Neither specifies a measurement year for the reuse figure. By comparison, a parliamentary review reports 523.2 million m³ recovered for various uses in 2022 out of 613 million m³ treated and 662.6 million m³ generated.",
+    "limit": "The two ratios are about 85% of treated flow and 79% of generated flow, across uses. They do not establish a decline or give the fraction of farm demand met.",
+    "alternate": "https://fs.knesset.gov.il/25/Committees/25_cs_bg_5795967.pdf#page=6",
+    "alternate_label": "Knesset, 3 March 2025, Figure 1 and Table 1 in Hebrew"
+  },
+  {
+    "n": 84,
+    "access": "text",
+    "locator": "Mekorot project overview, paragraph on the Third Line, and Water Authority 2023 survey p. 1",
+    "claim": "The Third Line supplies about 140 million m³ of recycled water annually to Negev agriculture.",
+    "finding": "Mekorot describes this transfer from the central metropolitan area without giving a reporting year. The Water Authority’s 2023 consumption survey records 200.53 million m³ for agriculture under the Shafdan label. A note records 43.084 million m³ of freshwater carried by the Shafdan system that year.",
+    "limit": "A supply category containing freshwater and a recycled-water transfer on a named line measure different things. Neither establishes spare supply. The guide’s 10% scenario with 90% delivery gives 12.6 million m³, enough for 8.4 km² at 15,000 m³/ha.",
+    "alternate": "https://www.gov.il/BlobFolder/reports/consumption-seker/he/%D7%A1%D7%A7%D7%A8%20%D7%A6%D7%A8%D7%99%D7%9B%D7%94.pdf#page=1",
+    "alternate_label": "Israel Water Authority, 2023 consumption table and notes in Hebrew"
+  },
+  {
+    "n": 85,
+    "access": "text",
+    "locator": "Water use efficiency research priorities and 2010/11 pepper trial on irrigation and root-zone design",
+    "claim": "The Arava research centre tests how to supply crops with saline water and leach salts from the root zone.",
+    "finding": "The centre describes testing partial nighttime irrigation for leaching and varying drip spacing and discharge. In a separate pepper trial with water at 2.3 dS/m, researchers applied seasonal depths of 634, 771, 1,071 or 1,399 mm over 194 days. Yield responses differed between rocky and sandy soils.",
+    "limit": "A research priority is no guarantee of water savings. The pepper comparison cannot establish a universal leaching requirement or show where salts ended up. That requires measurements below the roots.",
+    "alternate": "",
+    "alternate_label": ""
+  }
+]

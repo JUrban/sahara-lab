@@ -138,19 +138,19 @@ The trial should run through the factory shutdown and the hottest seawater seaso
 
 A refrigeration coil removes sensible heat as it lowers the air temperature, then latent heat as vapour condenses. In dry air much of the work can go into cooling air with little water in it. The compressor also rejects heat at the condenser. On the hottest afternoons a machine can face scarce moisture at the inlet and poor heat rejection at the outlet. A photograph of the device on a humid night reveals little about those hours. [C06] [C09]
 
-Two field studies explain why the sales figures vary. In Masdar City, Abu Dhabi, Khalaf and colleagues monitored a commercial system from July 2023 to January 2024. They reported an average of 0.26 kWh/L and a 71% productivity decline in cooler, drier months. The city has a Gulf air supply. In the southwestern United States a comparison spanning more than a year found that the compressor outproduced a powered desiccant system under warmer, more humid conditions, while the desiccant did better under cooler, drier conditions. The researchers also found differences in metals, turbidity and dissolved organic matter in the collected water. [C09] [C10]
+Two field studies explain why the sales figures vary. In Masdar City, Abu Dhabi, Khalaf and colleagues reported a 71% fall in productivity in cooler, drier months. The abstract calls 0.26 kWh/L an average over a study from July to January. The same paper identifies 0.26 as its best monthly result, in September, and reports 0.53 for January. Until metered energy and water totals reconcile, use September as an optimistic case. [C09] [Q07] In the southwestern United States a comparison spanning more than a year found that the compressor outproduced a powered desiccant system under warmer, more humid conditions, while the desiccant did better under cooler, drier conditions. The researchers also found differences in metals, turbidity and dissolved organic matter in the collected water. [C09] [C10]
 
 An atmospheric water machine does not automatically produce safe drinking water. The US Environmental Protection Agency investigated microbial quality in a commercial unit and identified reasons to examine stored condensate and internal plumbing. Treat any drinking-water proposal as a separate regulated service. For a nursery, specify appropriate water quality and protect the public network from cross-connections. [C11] [C12]
 
 ### Start with a favourable electrical case
 
-Take the measured Gulf average as a comparison and allow a more optimistic 0.10 kWh/L as an invention target. One hectare receiving 15,000 m³ a year takes 15 million litres. The membrane benchmark of 3.5 kWh/m³ sits within the International Energy Agency range of roughly 2.5–6 for seawater reverse osmosis including associated plant steps. Add 1.02 kWh/m³ to that benchmark for 300 m of total pumping head at 80% efficiency. All rows below price only electricity at $0.06/kWh. [C09] [C14]
+Take the favourable September result as a comparison and allow a more optimistic 0.10 kWh/L as an invention target. One hectare receiving 15,000 m³ a year takes 15 million litres. The membrane benchmark of 3.5 kWh/m³ sits within the International Energy Agency range of roughly 2.5–6 for seawater reverse osmosis including associated plant steps. Add 1.02 kWh/m³ to that benchmark for 300 m of total pumping head at 80% efficiency. All rows below price only electricity at $0.06/kWh. [Q07] [C14]
 
 | Supply case | Electricity per m³ | Annual MWh per ha | Annual power bill |
 | --- | --- | --- | --- |
 | Membrane plus lift | 4.52 kWh | 67.8 | $4,068 |
 | Invention target | 100 kWh | 1,500 | $90,000 |
-| Gulf field average | 260 kWh | 3,900 | $234,000 |
+| Gulf in September | 260 kWh | 3,900 | $234,000 |
 
 Even the measured case gives the machine a generous assumption by transplanting Gulf performance inland. It implies a continuous average load of about 445 kW for one hectare before storage and repairs. Reducing the planted area cuts both energy bills in proportion. It leaves the roughly 58-fold electrical disadvantage per litre intact. Conversely, a long pipeline serving one tiny plot can lose financially despite the power advantage. Ask whether there is a good reason to irrigate this particular plot at all.
 

@@ -85,7 +85,7 @@ For a first investment I would fund the extra soil checks and seed storage asses
 
 A cart can save two different things. Selective watering can save water. Automation can save time or reduce exhausting journeys. Give a paid crew the same targeting information before attributing either benefit to the machine.
 
-A field evaluation by Sara and colleagues illustrates the distance between working machinery and this proposal. Their electric platform navigated vineyard rows and worked with weeding and tillage equipment. Towed load influenced speed. They reported about two hours of continuous field operation without declining performance in the test and mean energy use around 1.43 kWh per hour across settings. That is evidence about one machine in agriculture. It says little about a small tanker steering through soft sand, stopping frequently or finding a half-buried tag. [D08]
+A field evaluation by Sara and colleagues illustrates the distance between working machinery and this proposal. Their electric platform navigated vineyard rows and worked with weeding and tillage equipment. Towing had a small measurable effect on speed. They reported about two hours of continuous field operation without declining performance in the test and mean power near 1.4 kW across settings. That is evidence about one machine in agriculture. It says little about a small tanker steering through soft sand, stopping frequently or finding a half-buried tag. [D08]
 
 ### Rehearse the round with an ordinary cart
 

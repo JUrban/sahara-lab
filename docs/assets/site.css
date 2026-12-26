@@ -379,3 +379,23 @@ caption{text-align:left;font-size:.9rem;margin-bottom:.6em}
  #roofresults article{padding:1em}
 }
 
+
+/* Field guide evidence register */
+.audit-method,#auditControls{padding:clamp(1rem,3vw,2rem);margin-bottom:1.8em;background:var(--sand);border-left:4px solid var(--rust)}
+.audit-method summary{font-weight:700}
+.audit-method p{margin-top:1em;max-width:90ch}
+#auditControls{background:var(--mist);border-color:var(--sea)}
+#auditControls .studycontrols{grid-template-columns:2.2fr 1.42fr .9fr 1fr}
+.audit{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.55fr);gap:7%;border-top:1px solid var(--line);padding:clamp(2em,4vw,4em) 0}
+.audit:target{border-color:var(--rust);box-shadow:0 -3px var(--rust)}
+.audit h2{font-size:clamp(1.65rem,2.6vw,2.2rem);line-height:1.18;letter-spacing:-.035em}
+.audit h3{font:700 1.15rem/1.35 DM,Arial,sans-serif;letter-spacing:0;margin-bottom:.9rem}
+.audit .locator{font-size:.96rem;color:var(--muted);margin:1rem 0}
+.audit .caution{background:var(--mist);padding:.8em 1.15em}
+.audit-source{display:grid;gap:.75em;color:var(--rust);font-size:.97rem;font-weight:700}
+.audit .related{font-size:.9rem;margin-top:1.25em;color:var(--muted);line-height:2}
+.audit .related a{color:var(--sea);font-weight:700;white-space:nowrap}
+@media (max-width:900px){#auditControls .studycontrols{grid-template-columns:1fr 1fr}.audit{grid-template-columns:1fr;gap:1.5em}}
+@media (max-width:530px){#auditControls .studycontrols{grid-template-columns:1fr}}
+@media print{#auditControls{display:none}.audit{display:block;break-inside:avoid}.audit h3{margin-top:1.2em}.audit-source{display:block}}
+

@@ -67,7 +67,8 @@ for n,buf in enumerate(pages,1):
   if h.startswith('#r'): assert (int(h[2:])-1)//17+44 in targets,(n,h)
 assert all(0<=int(x)<=11 for x in root.xpath('//*[@data-calc]/@data-calc'))
 assert len(root.xpath('//figure[@class="ratio"]//rect'))==27
-assert all(l.startswith(('https://','#','research.html','studies.html','index.html','Sahara-Field-Guide.pdf')) for l in hrefs)
+assert all(l.startswith(('https://','#','research.html','evidence.html','studies.html','index.html','Sahara-Field-Guide.pdf')) for l in hrefs)
 assert [l for l in hrefs if 'research.html#idea-' in l]==[f'research.html#idea-{i:02d}' for i in range(1,73)]
 assert not root.xpath('//script[@src]|//img[not(starts-with(@src,"data:"))]|//link[@href]')
+assert [l for l in hrefs if 'evidence.html#source-' in l]==[f'evidence.html#source-{i}' for i in range(1,86)]
 print('References, internal navigation and offline assets verified.')

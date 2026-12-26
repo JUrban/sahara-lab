@@ -125,7 +125,7 @@ Wildlife gives a sobering second verdict. Early indicators were encouraging, but
 
 ### A balance that includes the flood left alone
 
-Imagine a surplus event delivering 10 million m³ into a floodplain reach. Consider three ways the same pulse might travel over the following season. Treat the values as hypothetical tracer volumes, all in millions of m³. Assume equal local rain and no other exchanges, and count infiltration as exit from the surface compartment. Water in the last column has yet to leave surface storage at the reporting date.
+Imagine a surplus event delivering 10 million m³ into a floodplain reach. Consider three ways the same pulse might travel over the following season. Treat the values as hypothetical tracer volumes, all in millions of m³. Assume equal local rain and no other exchanges, and count infiltration as exit from the surface compartment. The last row gives the net change in surface storage at the reporting date. All three cases end with no change.
 
 | Fate | Existing route | Reconnected cells | Off-channel recharge |
 |---|---|---|---|

@@ -1,0 +1,222 @@
+[
+  {
+    "n": 1,
+    "access": "text",
+    "locator": "Manuscript p. 5, lines 52–57",
+    "claim": "The Sahara covers about 9 million km². Much receives under 50 mm of rain a year on average and can go years without rain.",
+    "finding": "The opening geographical description gives both estimates and allows for consecutive rainless years. The area implies roughly 90,000 km² or 9 million hectares for a one percent illustration.",
+    "limit": "The rainfall figure describes much of the region. A specific valley can receive runoff from distant storms even in a year with no local rain.",
+    "alternate": "",
+    "alternate_label": ""
+  },
+  {
+    "n": 2,
+    "access": "text",
+    "locator": "Introduction, section 3.2 and Figures 3–4",
+    "claim": "Orbital forcing drew the monsoon north around 6,000 years ago. Lakes could have helped sustain a wetter Sahara.",
+    "finding": "The authors cite about 7% more summer sunlight over North Africa than today. In their atmospheric model, adding western lakes strengthened the rain belt and moved it north. Expanding Lake Chad and eastern lakes helped extend the response eastward.",
+    "limit": "The model prescribes reconstructed lake surfaces under mid-Holocene conditions. It cannot establish that modern seasonal basins could refill themselves or reproduce that response. The paper addresses rainfall more directly than the distribution of particular plant communities.",
+    "alternate": "",
+    "alternate_label": ""
+  },
+  {
+    "n": 3,
+    "access": "text",
+    "locator": "Sections 8.3.2.4.3, West African Monsoon, and 8.2.3.4, Direct Anthropogenic Influence on the Regional Water Cycle",
+    "claim": "Changes in summer sunlight strengthened the early to mid-Holocene monsoon. Land cover can also alter local and distant rainfall.",
+    "finding": "The IPCC chapter PDF assigns high confidence to increased West African monsoon precipitation under stronger northern summer sunlight. It reports that CMIP5 and CMIP6 underestimate the mid-Holocene changes in both amount and extent. A separate section describes how surface reflectivity, roughness, evaporation and wind changes can redistribute water.",
+    "limit": "An underestimate of a historical shift supplies no correction factor for a local planting scheme today.",
+    "alternate": "https://www.ipcc.ch/report/ar6/wg1/downloads/report/IPCC_AR6_WGI_Chapter08.pdf#page=44",
+    "alternate_label": "IPCC chapter PDF, West African monsoon discussion"
+  },
+  {
+    "n": 4,
+    "access": "text",
+    "locator": "Opening summary, Figure 1 and the results on cover along the rainfall gradient",
+    "claim": "The four West African canopy averages rise from 0.1% in hyper-arid areas to 13.3% in sub-humid areas.",
+    "finding": "The article hosted by GLOBE covers 1.3 million km² and counts woody crowns larger than 3 m². Mean cover across hyper-arid, arid, semi-arid and sub-humid zones was 0.1%, 1.6%, 5.6% and 13.3%. The corresponding densities were 0.7, 9.9, 30.1 and 47 per hectare.",
+    "limit": "The authors include shrubs in the tree count. The percentages measure ground under mapped crowns, exclude smaller crowns and give no planting target.",
+    "alternate": "https://www.globe.gov/documents/10157/0/Brandt%2BNature%2B2020s41586-020-2824-5.pdf/ed6b59b5-c9ee-7188-aa2b-dee0186130f3?t=1641997815721#page=1",
+    "alternate_label": "Nature article hosted by the GLOBE Program"
+  },
+  {
+    "n": 5,
+    "access": "text",
+    "locator": "UCL submitted manuscript, expert mapping discussion and Table 1",
+    "claim": "The Sahara has suffered major losses of large vertebrates. Wildlife passage deserves consideration before changing open habitat.",
+    "finding": "Experts compared historical and then-known resident ranges for 14 large vertebrate species or subspecies. The submitted table records losses of at least 90% of range for nine. The published abstract likewise reports loss of over 90% of Saharan range for a majority.",
+    "limit": "The article appeared in 2014. These maps are historical. Range contraction does not measure the decline in individual animals, identify a crossing site or demonstrate that opening a fence restores movement.",
+    "alternate": "https://discovery.ucl.ac.uk/id/eprint/1422713/1/Durant%20etal%202014%20GEB%20Submitted.pdf#page=1",
+    "alternate_label": "UCL copy of the submitted manuscript"
+  },
+  {
+    "n": 6,
+    "access": "text",
+    "locator": "UNESCO property description, English opening paragraph",
+    "claim": "Water in Ennedi’s largest canyons supports people and wildlife in a landscape rich in rock art.",
+    "finding": "UNESCO describes permanent water in those canyons in northeastern Chad and its importance for plants, animals and people. It also records thousands of painted and engraved images in caves, shelters and canyons.",
+    "limit": "The description establishes what could be harmed. It gives no yield for abstraction and no evidence that rerouting visitors around a particular pool would improve access or conservation.",
+    "alternate": "",
+    "alternate_label": ""
+  },
+  {
+    "n": 7,
+    "access": "text",
+    "locator": "Materials and Methods, Study area, and the abstract’s germination experiment",
+    "claim": "Occasional wadi floods and water below ground sustain scattered acacias in the Eastern Sahara.",
+    "finding": "The researchers collected seeds in eight areas across Egypt’s Western and Eastern Deserts and Sudan’s Red Sea Hills. They describe widely separated Acacia tortilis stands in valleys that flood occasionally. They tested germination using 1,193 seeds and found differences linked to passage through livestock.",
+    "limit": "Seed germination and survival after browsing are different stages of recruitment. The study did not compare guards with open access after a flood.",
+    "alternate": "",
+    "alternate_label": ""
+  },
+  {
+    "n": 8,
+    "access": "text",
+    "locator": "Species account pp. 1–2, distribution, regeneration and conservation",
+    "claim": "Relict Saharan cypress survives on the Tassili n’Ajjer plateau in Algeria. Collections could complement protection in the wild.",
+    "finding": "The account distinguishes the Algerian population from the Moroccan taxon. It describes scarce recruitment, a predominance of mature trees and examples of cultivation from seed and grafted material. It also identifies unanswered questions about protecting regeneration in place.",
+    "limit": "The profile draws on earlier assessments. Its tree count should not be treated as a current census, and possession of living specimens does not demonstrate genetic coverage of wild stands.",
+    "alternate": "",
+    "alternate_label": ""
+  },
+  {
+    "n": 9,
+    "access": "text",
+    "locator": "Chapter 1, opening summary and sections 1.3 and 1.5",
+    "claim": "Farmer-managed natural regeneration influenced about 7 million hectares in Niger by 2017.",
+    "finding": "The full chapter from Brill attributes the 7 million hectare estimate to Rinaudo in 2017. It describes selecting and pruning shoots from living stumps on cropland. An earlier estimate of about 5 million hectares concerned the agricultural plain of Maradi and Zinder.",
+    "limit": "These are managed land areas, including the ground between crowns. Subtracting a regional estimate from a national one cannot measure expansion. The proposed agreements over tree products require local negotiation.",
+    "alternate": "https://brill.com/downloadpdf/edcollchap-oa/book/9789086868735/BP000002.pdf#page=1",
+    "alternate_label": "Full chapter from Brill"
+  },
+  {
+    "n": 10,
+    "access": "text",
+    "locator": "Random assignment on p. 1202, Short-Run Adoption on p. 1203 and Table 1, column 1, p. 1205",
+    "claim": "Practical training increased farmers’ adoption of half-moons in Niger.",
+    "finding": "The trial randomized 180 villages. Forty received training alone, 110 received training with one of three payment arrangements and 30 were controls. In June 2018, about three months after training, 4% of control households had built any half-moon. The estimated increase was 90 percentage points for training alone and 91 points pooling all four treatments. Table 1 uses 2,850 observations.",
+    "limit": "The outcome here is building at least one half-moon. Cash could affect how many were built even where adoption rates were statistically similar.",
+    "alternate": "",
+    "alternate_label": ""
+  },
+  {
+    "n": 11,
+    "access": "text",
+    "locator": "Tables 1–2, Figure 6 and the methods for choosing control polygons",
+    "claim": "In southern Niger, peak greenness rose 49.7% in a before-and-after study. A second comparison used seven pairs.",
+    "finding": "The PubMed Central copy reports mean annual peak greenness (August–October NDVI, 2010–2020) of 0.217 before and 0.325 after treatment across 18 sites. The 18 percentage changes average 49.7%. In seven pairs, mean NDVI during the comparison period was 0.153 on earlier-treated land and 0.122 on later-treated controls, a gap just over 25% relative to controls.",
+    "limit": "The text also gives a difference of 0.028, whereas the two table means differ by 0.031. The matched areas were not randomized and neither comparison measures harvest or income.",
+    "alternate": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9825491/pdf/#page=7",
+    "alternate_label": "PubMed Central article PDF"
+  },
+  {
+    "n": 12,
+    "access": "partial",
+    "locator": "June 2024 report, p. 24, section 4 and Table 2, with methods in sections 4.1–4.7",
+    "claim": "Niger’s earthwork rates and annual upkeep allowance.",
+    "finding": "The project page describes the assessment. The complete table in the indexed report gives US dollar costs per hectare. Crop half-moons cost $448, pasture half-moons $653, zaï $418 and stone bunds $581. Niger’s 2022 sheets give 273,800, 399,200, 255,800 and 355,400 CFA francs per hectare respectively. The report also describes tractor-drawn contour trenches.",
+    "limit": "The assessment assumes 12% annual maintenance. The pasture and bund packages already include trees, second-year replacements and three years of guarding. Price additional work separately to avoid paying twice. The proposed rental service is untested here.",
+    "alternate": "https://niger-gdte.net/books/1-techniques-mecaniques-de-conservation-des-eaux-et-des-solsdefense-et-restauration-des-sols/page/17-demi-lune-sylvopastorale",
+    "alternate_label": "Niger’s 2022 sheet 1.7 in French, with links to 1.4, 1.5 and 1.15"
+  },
+  {
+    "n": 13,
+    "access": "text",
+    "locator": "FAO extract, PDF page 15 (printed p. 140), Burkina Faso parkland description and photo 2. Roupsard and colleagues, Figure 3b",
+    "claim": "Farmers retain Faidherbia albida over millet. The trees commonly shed leaves during the rains.",
+    "finding": "FAO documents protection of useful trees and shows Faidherbia with pearl millet in Burkina Faso. A separate field study at Dossi directly measured the seasonal pattern on unpruned trees. Leaves fell after the first rains and loss of foliage peaked in the wet season.",
+    "limit": "The seasonal evidence comes from the companion study at a relatively wet site. The FAO page discusses possible soil and microclimate benefits. Neither establishes the light or grain gain for a particular field.",
+    "alternate": "https://besjournals.onlinelibrary.wiley.com/doi/full/10.1046/j.1365-2435.1999.00345.x",
+    "alternate_label": "Roupsard and colleagues, 1999, observations of seasonal leaf cover"
+  },
+  {
+    "n": 14,
+    "access": "text",
+    "locator": "Section 2.1.4 on Senegal, restoration scenarios R1–R3 in section 3.4 and Table 2 in section 4.2",
+    "claim": "Closing livestock access to reforestation plots can cause tensions. Negotiated resting periods merit a trial.",
+    "finding": "The authors link fence losses in Senegal to budget limits and sabotage amid tensions with livestock farmers. They model opening after seven years without (R1) or with (R2) earlier straw harvest, against 30 years of enclosure with straw harvest (R3). Starting from R0S01, modelled returns on investment are 47% for R1-S3, 91% for R2-S3 and 14% for the grouped R3-S3/S4 row.",
+    "limit": "The study gives no incident count or test of annual rotations. Its reported 20% loss for R1 versus R3 is hard to reconcile with Table 2 and the surrounding discussion.",
+    "alternate": "",
+    "alternate_label": ""
+  },
+  {
+    "n": 15,
+    "access": "text",
+    "locator": "Substantial results achieved, Figure 1 and following paragraphs, then discussion of movement restrictions",
+    "claim": "Pastoral programmes have protected travel routes and invested in water access and dispute resolution.",
+    "finding": "The World Bank’s February 2025 account reports results to November 2024 for the Regional Sahel Pastoralism Support Project. It lists 4,200 km of transhumance corridors demarcated, 559 additional water points and the formation of conflict resolution committees. It also describes security and policy restrictions on livestock movement.",
+    "limit": "These are programme outputs. A marked corridor can still be impassable in a drought. The account does not isolate effects of negotiated pasture rest on neighbouring households.",
+    "alternate": "",
+    "alternate_label": ""
+  },
+  {
+    "n": 16,
+    "access": "partial",
+    "locator": "Published abstract and captions for Extended Data Figures 5–6, with the University of Bonn study summary",
+    "claim": "Conflict can sharply reduce the area considered accessible for restoration in a Sahel portfolio.",
+    "finding": "The publisher’s indexed abstract estimates that excluding areas affected by conflict reduces accessible land from 27.9 million to 14.1 million hectares. The indexed caption for Extended Data Figure 5 specifies a 50 km exclusion around violent conflict locations in the base scenario. The university account reports the rounded figures of 28 million and 14 million hectares.",
+    "limit": "The denominator is land identified for restoration by this analysis, distinct from the 100 million hectare programme ambition. The model’s distance assumption cannot establish current local access or safety.",
+    "alternate": "https://www.uni-bonn.de/en/news/284-2021?set_language=en",
+    "alternate_label": "University of Bonn account of the study and area calculation"
+  },
+  {
+    "n": 17,
+    "access": "text",
+    "locator": "Sections 3.5.2–3.6, Figures 11–12 and section 3.8",
+    "claim": "Runoff varies between storms and can decline as cover returns. Measure rain and runoff locally.",
+    "finding": "FAO defines the event coefficient as runoff depth divided by rain depth over the same catchment. It identifies rainfall intensity, duration, prior moisture and vegetation as factors. Roots and litter can improve infiltration. Section 3.6 recommends simultaneous observations and cautions against transferring coefficients across regions and catchment sizes.",
+    "limit": "The guide’s 20% and 8% runoff shares are scenarios. A seasonal fraction needs totals for the season. Averaging storm percentages gives a small shower as much weight as a flood.",
+    "alternate": "",
+    "alternate_label": ""
+  },
+  {
+    "n": 18,
+    "access": "text",
+    "locator": "Paved-road pollution warning immediately before section 2.3.2.2, culvert diversions in 2.3.2.2 and linked pits in 2.3.2.4",
+    "claim": "Controlled drainage from a road can supply planted basins but introduces erosion and contamination risks.",
+    "finding": "The manual describes how culverts concentrate flow and how a controlled intake can feed tree pits in sequence. It reports no detectable oil or grease in measurements along one Ethiopian highway section while advising against direct harvesting from heavy traffic areas.",
+    "limit": "A culvert can convey upland drainage as well as runoff from pavement. Trace both sources before judging water quality. The particular grove design still needs local flow, pollution and safety checks.",
+    "alternate": "",
+    "alternate_label": ""
+  },
+  {
+    "n": 19,
+    "access": "text",
+    "locator": "Table 4, 15 June rows, and sections 3.4–3.8, especially Figure 10",
+    "claim": "At Zmerten the lower terrace had more available soil water on 15 June in three of four years. The comparison reversed in the driest year.",
+    "finding": "For the 1.25 m profiles, Table 4 gives upstream versus downstream available water of 35 versus 61 mm, 38 versus 56 mm, 32 versus 57 mm and 28 versus 26 mm in June 2019 through 2022. Section 3.7 repeats the year 2020 within the 2020–21 account. Table 4 resolves the sequence.",
+    "limit": "These are four snapshots from one pair of terraces. The small reversal in the dry year cannot establish a reliable upstream advantage or a difference in yield.",
+    "alternate": "",
+    "alternate_label": ""
+  },
+  {
+    "n": 20,
+    "access": "text",
+    "locator": "UNCCD practice description, both opening paragraphs and WOCAT attribution",
+    "claim": "Water-spreading weirs have been used in degraded dry valleys in Niger and Chad.",
+    "finding": "The description names Burkina Faso, Niger and Chad. Stone and cement structures extend across the valley to spread short-lived flows over adjacent land. Users may seek better cropping, grazing and tree growth, or recharge.",
+    "limit": "The record describes purposes and a method. It gives no measured capture fraction, downstream flow guarantee or evidence that reconnecting channels or constructing seasonal lakes would increase regional rain.",
+    "alternate": "",
+    "alternate_label": ""
+  },
+  {
+    "n": 21,
+    "access": "text",
+    "locator": "Forestry Paper 158, printed pp. 14–17 on fences and planting, p. 19 on the Nouakchott project",
+    "claim": "Permeable brush fences can slow moving sand before biological stabilization near threatened settlements.",
+    "finding": "The full FAO report recommends 30–40% permeability to wind and describes grids using 600–1,200 linear metres of fencing and internal brushwork per hectare depending on dune form. It favours planting after good rain and describes treatment of 800 hectares of inland dunes near Nouakchott, distinct from a seven-hectare coastal trial.",
+    "limit": "The project area measures work undertaken. Effectiveness requires raising and repairing fences, and seedlings may need extra water. Check whether diverted sand threatens neighbours.",
+    "alternate": "https://www.fao.org/4/i1488e/i1488e.pdf",
+    "alternate_label": "FAO report with full chapters and figures"
+  },
+  {
+    "n": 22,
+    "access": "text",
+    "locator": "Review sections on recovery patterns and processes and on measuring recovery under a changing climate",
+    "claim": "Vehicle traffic can damage biological soil crusts. Recovery after closing tracks is uncertain.",
+    "finding": "The full review behind the USGS record identifies compression and breakage from vehicles, trampling and machinery. It discusses studies in which cyanobacterial cover returned faster than moss or lichen cover. Climate, soil and the severity of disturbance all affect recovery.",
+    "limit": "The synthesis gives no deadline for a Saharan vehicle track. Check surface stability separately from species composition and record new traffic damage along alternative routes.",
+    "alternate": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/ajb2.70055#page=1",
+    "alternate_label": "Full review in the American Journal of Botany"
+  }
+]
