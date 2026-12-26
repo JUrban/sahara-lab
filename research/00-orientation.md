@@ -77,6 +77,8 @@ The companion field guide is the short version. It has a locator, 72 proposal ca
 | A strange device | 55–60 in chapter 10 | A local alternative with the same task |
 | A new sea or rainfall | 61–72 in chapters 11–12 | Salt, energy, remote effects and deep time |
 
+Chapters 37–48 return to every proposal with a smaller question. What could a first investigation settle before someone pays for a permanent change? The study number matches the proposal. In the web edition, each study opens an editable budget and links back to the argument for the idea. For all the climate and megaproject cases that carry Model or Reject, the research stays on paper or examines existing evidence.
+
 A reader with one afternoon can take a proposal to its research section, write down the outcome it promises and run the relevant calculator. Then read one case from a place where it worked and a second case where a necessary condition went missing. Ask whether that condition could be purchased locally, who would pay and whether buying it would still be the best use of the resource.
 
 ### How to interpret a verdict
@@ -92,6 +94,12 @@ The capital classes describe the attempt as written. They are editorial estimate
 | C | $500,000 to below $10 million | 15 |
 | D | $10 million to below $1 billion | 8 |
 | E | $1 billion or more | 11 |
+
+### Three prices can be right for three different jobs
+
+Consider a water store in proposal 36. A utility can commission a study of its interruptions and priorities. Its staff may then compare one proposed tank with a change in the order of deliveries. A much larger budget would be needed to separate and control supplies across a whole district. The study table buys the first investigation, the worked calculation answers a question about one store and the capital letter identifies the wider ambition. Never add all three figures together. Some activities overlap and some would be dropped after the first test.
+
+In particular, **Start** authorises nothing. It means that local decision makers have a reason to investigate an established practice now. An inspection, a conversation about seasonal access or an audit of already compliant water can be the entire first step. A change in land use, a new structure, a new source of irrigation or a regulated discharge requires its own decision. A credible design can move to a lower or higher cost band. Reprice it against local offers before choosing between applications.
 
 An attractive cost per hectare depends on what the hectare means. A landscape assisted by a change in grazing rules, an area of soil physically treated, an area receiving irrigation, a year-five qualifying area and an actual patch of crown cover are different measures. Chapters 14–16 develop ways to investigate an image, price a durable service and avoid claiming the same ground twice.
 

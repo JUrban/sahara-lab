@@ -12,7 +12,7 @@ All dollar examples in this chapter are hypothetical US dollars. They let a vill
 
 ## 01 Find the trees still alive below the plough
 
-Farmer-managed natural regeneration begins with a choice at field preparation. Which shoots should survive clearing? A shoot attached to a stump may have roots several seasons older than its leaves. A seedling has to build its root system while the surface soil is drying. Protecting both can make sense, but measuring them as a single cohort hides the more difficult task of establishing new individuals.
+Farmer-managed natural regeneration begins with a choice at field preparation. Which shoots should survive clearing? A shoot attached to a stump may have roots several seasons older than its leaves. A seedling has to build its root system while the surface soil is drying. Protecting both can make sense, but measuring them as a single cohort hides the more difficult task of establishing new individuals. Count visible bases and retained stems separately. Several stems can come from a single base and even separate bases can share a root system.
 
 The most persuasive evidence for the scale of this opportunity comes from south-central Niger. Smale, Tappan and Reij describe a change from sparse tree cover in the 1970s to young parklands by 2005. Between 2005 and 2013 most sampled plots changed little in density, nearly a quarter gained trees and fewer than 2% lost density. They report an estimate of 7 million hectares affected by the practice in 2017. That is a landscape of fields with trees in them. It includes the spaces between crowns and says little about how much viable rootstock exists farther north. [A01]
 
@@ -138,7 +138,7 @@ In a survey of 316 plots in Burkina Faso and Ghana, Lohbeck and colleagues found
 
 In a fenced field trial in Senegal's Ferlo, Wade and colleagues tested ten indigenous woody species over two years. Just three showed moderate survival, Balanites aegyptiaca, Acacia tortilis subsp. raddiana and Sclerocarya birrea. Natural woody regeneration was abundant but relatively low in diversity. This is an argument for checking what nature already supplies and what remains missing. It is weak support for exporting those three species indiscriminately. [A11]
 
-Planting clusters to encourage establishment around them is known as applied nucleation. A 15-year comparison across 15 sites in southern Costa Rica found that islands and more continuous planting recovered many measured features of tropical forest similarly well. It is an unusually useful comparison of arrangements in a very different climate. Water competition, disperser behaviour and seed survival may reverse the outcome on a dry margin. Treat the arrangement as an experiment here. [A12]
+Planting clusters to encourage establishment around them is known as applied nucleation. A 15-year comparison in southern Costa Rica began at 15 sites. Twelve remained active when the findings were reviewed. Three had changed land use within five to ten years of planting. On the evidence available, islands and more continuous planting recovered many measured features of tropical forest similarly well. The loss of those three sites is itself a warning to anyone counting on permanent change. It is an unusually useful comparison of arrangements in a very different climate. Water competition, disperser behaviour and seed survival may reverse the outcome on a dry margin. Treat the arrangement as an experiment here. [A12]
 
 ### Separate seed arrival from seed survival
 

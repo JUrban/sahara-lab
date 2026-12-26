@@ -4,6 +4,8 @@ On a hot afternoon a town may need its trees most at the school gate, have its s
 
 ## 31 Grow a grove close to the treatment works
 
+Start with a utility audit of a supply already meeting the applicable requirements for its authorized use. New irrigation belongs in a separately approved trial. The class C example assumes an existing treatment plant and covers an additional local distribution and planting programme.
+
 Serapium, near Ismailia in Egypt, provides a rare chance to ask how trees actually grow in desert ground supplied with urban wastewater. A published study describes a 210 ha plantation beside municipal treatment works, established in 1998. Researchers felled eight trees in each of three species across a range of stem sizes to estimate volume and biomass. They also constructed a scenario for stand development from ages five to 35 years. The oldest of the sampled trees was about eleven years old. The later decades are projections. [B30]
 
 That distinction matters in a pitch to finance a forest with timber or carbon sales. A surviving, measured tree has passed several tests that a newly planted hectare still faces. A stand may need thinning and replanting. Irrigation may change, a buyer may require a particular quality, and a dry year may take the best stems. A credible budget pays for maintenance even when neither timber nor carbon finds a buyer. Report energy use and the fate of harvested wood alongside any carbon estimate.
@@ -117,7 +119,7 @@ Find the points where condensate already drains, then meter them before buying a
 
 An air-side calculation is a useful check on a proposed yield. Assume 20,000 kg of dry air per hour passes across cooling coils for 12 hours and loses 5 grams of water per kilogram of dry air. The result is 1,200 kg of condensate, about 1.2 m³ that day. If the moisture drop is only 0.5 gram, the same equipment produces 120 litres. Use measured conditions immediately before and after the coil. Counting the whole recirculating air stream as fresh outdoor air on each pass would overstate the supply.
 
-Imagine a larger complex where the meters read 8 m³ a day for 150 humid days, 2 m³ for 120 shoulder-season days and 0.2 m³ for the remaining 95 days. Annual collection is 1,459 m³. If 80% is usable after outages, rejection and conveyance, the project can deliver at most 1,167 m³ a year before any mismatch with demand.
+Imagine a larger complex where the meters read 8 m³ a day for 150 humid days, 2 m³ for 120 shoulder-season days and 0.2 m³ for the remaining 95 days. Annual collection is 1,459 m³. If 80% is usable after outages, rejection and conveyance, the project can deliver at most 1,167 m³ a year before any mismatch with demand. Both routes below are small class A additions. The class B card includes a facility-wide separate network, safeguards and provision for maintenance access.
 
 | Hypothetical route | Installed cost | Annual operation | Cost per usable m³ |
 | --- | --- | --- | --- |
@@ -142,7 +144,7 @@ Use a removable porous screen on a trial frontage alongside an unchanged stretch
 
 If a planted version looks useful, keep enough porosity near ground level to avoid a solid wall and check whether pruning changes the result. Test locally adapted, non-invasive candidates. Plan access for servicing, fire response, sight lines and the removal of dry material with local specialists. A necessary break can concentrate wind. Place it deliberately and test conditions there. Stop planting if sand piles up on a public route, local air quality declines or the strip blocks safe access.
 
-Consider 400 m of frontage, with 4 m of planting width and an assumed gross allocation of 10,000 m³ per planted hectare each year. That is 0.16 ha and 1,600 m³. At a delivered cost of $0.80 per m³ and another $1,600 a year for annualized establishment and care, the total is $2,880. A maintained screen costing $2,400 a year wins at equal protection. To justify the trees on cost alone they must deliver another $480 a year of useful benefit. At $1.50 per m³ that hurdle rises to $1,600.
+A class C budget could cover multiple strips and the civil works for a dedicated reuse line. Isolate one section first, assuming suitable water can already reach it. Consider 400 m of frontage, with 4 m of planting width and an assumed gross allocation of 10,000 m³ per planted hectare each year. That is 0.16 ha and 1,600 m³. At a delivered cost of $0.80 per m³ and another $1,600 a year for annualized establishment and care, the total is $2,880. A maintained screen costing $2,400 a year wins at equal protection. To justify the trees on cost alone they must deliver another $480 a year of useful benefit. At $1.50 per m³ that hurdle rises to $1,600.
 
 If a wind survey shows that only a quarter of the frontage produces most of the damage, a 100 m trial would need 400 m³ at the same rate. The cost of the meter, pipe connection and compliance checks may barely change. Ask for the short-strip quote separately. The cheapest answer could still be to move a material pile and install a screen at its new location.
 
@@ -169,7 +171,7 @@ Now bring the plant back during hotter stressed weather. The margin for refillin
 
 ### Pay for the priority list
 
-Suppose a covered store, isolated supply and controls cost $300,000 installed and $9,000 a year to maintain. Over twenty years at a 5% real cost of capital the annual equivalent is about $33,100. That is roughly $11,000 per permanent hectare per year before water, routine tree care or the distribution network. A smaller project or a smaller protected fraction of the existing grove deserves a bid. So does a more reliable treatment train if records show process failures dominate. Compare them on days of service sustained, including simultaneous power and quality failures.
+Class C covers district separation, control and delivery. Price the smaller class B storage package on its own. Suppose a covered store, isolated supply and controls cost $300,000 installed and $9,000 a year to maintain. Over twenty years at a 5% real cost of capital the annual equivalent is about $33,100. That is roughly $11,000 per permanent hectare per year before water, routine tree care or the distribution network. A smaller project or a smaller protected fraction of the existing grove deserves a bid. So does a more reliable treatment train if records show process failures dominate. Compare them on days of service sustained, including simultaneous power and quality failures.
 
 The seasonal planting has owners, workers and sometimes livestock depending on it. Specify before sowing how much notice is possible, when payment for lost income is due and which use is approved for the crop. If shutting the valve would destroy a family’s livelihood without compensation, the apparent flexibility is fictitious. A reserve for permanent trees should never justify an emergency raid on drinking water or another user’s well.
 

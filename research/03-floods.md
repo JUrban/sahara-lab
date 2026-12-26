@@ -28,7 +28,7 @@ Suppose 40 ha of pasture receive an extra average of 35 mm of water retained in 
 
 ### Buy useful grazing, with repairs
 
-For a hypothetical comparison allow $90,000 for the works and $15,000 for surveys, agreements and safeguards. Assume annual care of $3,000 and one $15,000 repair in year five, for $150,000 over ten years before discounting. If 50 ha gain an additional 0.6 tonnes of usable dry matter per hectare in six of ten years, the extra 180 tonnes cost about $833 per tonne. With 100 ha gaining one tonne in eight years the same cost falls to about $188. These are deliberately contrasting assumptions for one investment. Expansion to the larger area may itself cost more.
+A valley scheme can require a series of structures, access works, surveys and agreements across a large area. The class C card covers that wider possibility. For a hypothetical comparison at one small installation allow $90,000 for the works and $15,000 for surveys, agreements and safeguards. Assume annual care of $3,000 and one $15,000 repair in year five, for $150,000 over ten years before discounting. If 50 ha gain an additional 0.6 tonnes of usable dry matter per hectare in six of ten years, the extra 180 tonnes cost about $833 per tonne. With 100 ha gaining one tonne in eight years the same cost falls to about $188. These are deliberately contrasting assumptions for one investment. Expansion to the larger area may itself cost more.
 
 Ask a grazing association to specify the seasonal forage that counts. Exclude the cover required to keep soil in place, unpalatable plants and inaccessible areas. Measure the loss on lower pasture and any diversion of use to farms. If the project converts common grazing into privately controlled crops, recalculate who benefits. Suspend further structures if the first one erodes a flank, reduces essential water downstream or needs repairs that nobody can fund.
 
@@ -96,7 +96,7 @@ Suppose a survey predicts a project-induced water-table rise averaging 0.6 m acr
 | 0.10 | 1,200 m³ | 60 mm |
 | 0.20 | 2,400 m³ | 120 mm |
 
-At the middle value, losing half the additional water before the late dry season leaves 600 m³. A hypothetical $60,000 investment plus $2,000 a year for observation and care over fifteen years costs $90,000 before financing. If ten seasons each provide that 600 m³ of genuinely new late-season supply, each cubic metre costs $15. Five such seasons double it. This is a test of dependence on replenishment. No pumping entitlement follows from the estimate. Water consumed by the trees cannot be separately sold to a pump operator.
+At the middle value, losing half the additional water before the late dry season leaves 600 m³. A hypothetical $60,000 investment plus $2,000 a year for observation and care over fifteen years costs $90,000 before financing. If ten seasons each provide that 600 m³ of genuinely new late-season supply, each cubic metre costs $15. Five such seasons double it. This is a test of dependence on replenishment. The assumed $60,000 element is in class B. The class C proposal allows for investigating, constructing and monitoring the full system across a reach. No pumping entitlement follows from the estimate. Water consumed by the trees cannot be separately sold to a pump operator.
 
 ### Find the cost of holding it upstream
 
@@ -179,7 +179,7 @@ Set a sowing decision at the end of each effective flood. Estimate moisture by d
 
 ### Price the right to wait
 
-Suppose a pilot garden costs $25,000 to repair and equip and $1,500 annually to inspect and maintain. Over twenty years at a hypothetical 5% real discount rate the equivalent annual cost of the initial works is about $2,006. Including maintenance gives $3,506 before any extra operating cost of growing and selling fruit. If the garden earns meaningful net crop receipts in only half its years, with those years evenly represented in expected discounted terms, it needs about $7,012 per productive year to pay for itself. Four productive hectares would each need about $1,753. A single productive hectare bears the entire $7,012.
+The class B proposal allows for a catchment survey and specialist support. Consider only the works on one small garden, a class A component. Suppose a pilot garden costs $25,000 to repair and equip and $1,500 annually to inspect and maintain. Over twenty years at a hypothetical 5% real discount rate the equivalent annual cost of the initial works is about $2,006. Including maintenance gives $3,506 before any extra operating cost of growing and selling fruit. If the garden earns meaningful net crop receipts in only half its years, with those years evenly represented in expected discounted terms, it needs about $7,012 per productive year to pay for itself. Four productive hectares would each need about $1,753. A single productive hectare bears the entire $7,012.
 
 There may be a strong public case for preserving a historic terrace or protecting soil even where fruit cannot pay that bill. Budget those benefits separately. At 100,000 gardens the assumed annual care alone reaches $150 million. One entirely dry year leaves the half-hectare cores short of 75 million m³ relative to the supplement, before any provision for conveyance. A smaller core lowers exposure. It cannot remove it.
 
