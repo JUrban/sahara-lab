@@ -218,7 +218,7 @@ nav{flex-wrap:wrap}
 html{scroll-padding-top:101px}
 nav a.brand{white-space:nowrap;display:inline}
 nav a{white-space:nowrap}
-a.extra{display:inline-block;margin-top:8px;font-size:14px;color:#0f5a46;text-decoration:underline;text-underline-offset:3px}
+a.extra{display:inline-block;margin-right:16px;margin-top:8px;font-size:14px;color:#0f5a46;text-decoration:underline;text-underline-offset:3px}
 a.extra:hover,.labTools a:hover{color:#a44422}
 .idea:target{background:#f5e9d5;outline:6px solid #f5e9d5}
 .labTools{display:flex;flex-flow:row wrap;gap:12px 20px;align-items:center;font-size:15px;margin-top:17px}

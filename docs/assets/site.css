@@ -226,3 +226,72 @@ caption{text-align:left;font-size:.9rem;margin-bottom:.6em}
  .stripes>div{grid-template-columns:1fr 6em;gap:.32em;font-size:.92em}
  .stripes i{grid-column:span 2;grid-row:2}
 }
+
+/* Links between the two readings of the same proposal */
+.pair{display:flex;gap:1.2em;flex-wrap:wrap;margin:.8em 0 1.5em;color:var(--rust);font-size:.91rem;font-weight:700}
+.pair a{text-decoration:underline;text-underline-offset:.25em}
+#reading .pair a:hover{color:var(--sea)}
+.ledger{max-width:1150px;padding-block:clamp(3rem,6vw,5rem)}
+.ledger h1{font-size:clamp(2.75rem,5.7vw,5rem)}
+.ledger .sectionhead{align-items:center}
+.ledger .sectionhead .actions{margin-top:.7em;gap:1.5em}
+#studyControls{background:var(--mist);border-left:4px solid var(--sea);padding:clamp(1rem,3vw,2rem);margin-bottom:1.8em}
+#studyControls .note{margin:0;max-width:90ch}
+.studycontrols{display:grid;grid-template-columns:1fr 1.5fr .72fr 1fr;gap:1em}
+.studycontrols label{font-weight:700;font-size:.93rem;min-width:0}
+.studycontrols select,.studycontrols input,.estimate input{
+ background:white;min-width:0;border:1px solid #81978e;border-radius:4px;padding:.65em .64em;
+ width:100%;font-size:1rem;font-weight:400;line-height:1.25}
+.studycontrols input,.studycontrols select{display:block;height:3.1em;margin-top:.4em}
+.studycount{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;margin:.35em 0}
+#matches{font-weight:700}
+#ledger{border-top:1px solid var(--line)}
+.estimate{border-bottom:1px solid var(--line)}
+.estimate summary{display:grid;list-style:none;grid-template-columns:3em minmax(0,1fr) auto 1.5em;align-items:center;gap:1.2em;padding:1.2em .8em}
+.estimate summary::-webkit-details-marker{display:none}
+.estimate summary:hover{background:var(--sand)}
+.estimate[open]{background:white}
+.estimate:target{outline:1.5px solid var(--rust)}
+.estimate .more::before{content:'+'}
+.estimate[open] .more::before{content:'−'}
+.more{font-size:1.5rem;justify-self:center}
+.estimate .proposal-id{font:1.25rem var(--mono);color:var(--rust)}
+.estimate .study-title{display:block}
+.estimate small{font:400 .85rem/1.4 var(--mono);color:var(--muted)}
+.estimate strong{font:400 clamp(1.2rem,2.1vw,1.6rem)/1.2 var(--serif);letter-spacing:-.025em;display:block;margin-top:.2em}
+.subtotal{font:1rem var(--mono);text-align:right}
+.studybody{padding:0 5em 2em}
+.studybody>p{max-width:73ch}
+.studybody caption{text-align:left;color:var(--rust);font:.85rem var(--mono);margin-bottom:.85em}
+.studybody tbody th{min-width:15em;width:46%}
+.studybody tbody td{min-width:8em}
+.studybody td,.studybody input,.studybody th:not(:first-child){text-align:right;font-variant-numeric:tabular-nums}
+.studybody tfoot{background:var(--ink);color:white;font-weight:700}
+.studybody tfoot th{background:var(--ink);color:white;text-align:left}
+.studybody input:invalid{border-color:var(--rust);background:#fff5e7}
+.studybody .actions{margin-top:1em;gap:1.35em}
+.studybody .feedback{font-size:1rem;margin-top:1em}
+.btn:disabled{opacity:.6;cursor:not-allowed}
+@media (max-width:1040px){
+ .studycontrols{grid-template-columns:1fr 1fr}
+ .studybody{padding:0 1.3em 1.4em}
+}
+@media (max-width:640px){
+ .studycontrols{grid-template-columns:1fr}
+ .ledger .sectionhead>div+div{font-size:1rem}
+ .estimate summary{grid-template-columns:2rem minmax(0,1fr) auto;align-items:start;padding:1em .45em;gap:.55em}
+ .estimate .more{grid-column:3;grid-row:1}
+ .estimate small{font-size:.77rem}
+ .estimate .proposal-id{font-size:1rem}
+ .estimate .subtotal{grid-row:2;grid-column:2/4;text-align:left;font-size:.95rem}
+ .studybody{padding:0 .8em 1.2em;font-size:.96rem}
+ .studybody .actions,.studybody .pair{gap:.75em}
+ .studybody tbody th{min-width:10em}
+ .studybody tbody td{min-width:7.3em}
+}
+@media print{
+ #studyControls,.pair,.editor,.more{display:none}
+ .studybody{padding:0}
+ .estimate{break-inside:avoid}
+}
+

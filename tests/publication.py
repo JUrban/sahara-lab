@@ -13,11 +13,12 @@ from fontTools.ttLib import TTFont
 
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]/'tools'))
 from manuscript import ASSETS, Book, CITE, DOCS, PDF, ROOT, ideas
-from figures import FIGURES
+from figures import FIGURES, insert_studies
 from research_pdf import print_text
 
 DRAFT = '--draft' in sys.argv
 book = Book(DRAFT)
+insert_studies(book)
 
 
 def plain(t):
@@ -144,7 +145,7 @@ def validate_pdf():
     top=[x[2]-1 for x in f.get_toc() if x[0]==1]
     sub=[(x[1][:2],x[2]-1) for x in f.get_toc() if x[0]==2]
     assert len(top)==len(book.chapters)+3 and top[:2]==[0,1] and sorted(set(top))==top
-    assert [a[0] for a in sub]==[f"{i:02}" for i in range(1,73)]
+    assert [a[0] for a in sub]==[b.number for c in book.chapters for b in c.blocks if b.number]
     links=[]; pages=[]; citations=[]; keys={}; short=[]
     for i,page in enumerate(f):
         spans=[s for b in page.get_text('dict',flags=0)['blocks'] if b['type']==0
@@ -195,8 +196,8 @@ def validate_pdf():
             assert plain(record[k]) in plain(pages[num]),(num+1,rid,k)
     toc_links=[r["page"] for row in links[1:top[2]] for r in row if r["from"].y0<800]
     assert toc_links==top[2:]
-    for num,i in sub:
-        assert "proposal"+num in plain(pages[i]),(num,i)
+    for j,(num,i) in enumerate(sub):
+        assert ("proposal" if j<72 else "study")+num in plain(pages[i]),(num,i)
     for c,i,end in zip(book.chapters,top[2:-1],top[3:]):
         s=plain(" ".join(pages[i:end]))
         assert plain(c.title) in s

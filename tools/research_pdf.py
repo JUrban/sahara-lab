@@ -296,6 +296,10 @@ def story(book, pages):
                 if block.number:
                     info = ideas[int(block.number)-1]
                     intro = f"PROPOSAL {block.number}   /   {info['stage'].upper()}   /   COST {info['cost']}"
+                    if ch.is_study:
+                        intro = f"STUDY {block.number}   /   " + link("#idea-" + block.number, "RETURN TO PROPOSAL " + block.number)
+                    elif block.number in book.studies:
+                        intro += "   /   " + link("#study-" + block.number, "STUDY BUDGET >")
                     yield anchor(Paragraph(intro, tag), block.anchor, block.number + "  " + block.text, depth=1)
                     yield Paragraph(t, heading)
                 else:
@@ -329,6 +333,7 @@ def story(book, pages):
 
 
 def build(book, target=PDF):
+    figures.insert_studies(book)
     pages = {}
     for trial in range(3):
         data = io.BytesIO()

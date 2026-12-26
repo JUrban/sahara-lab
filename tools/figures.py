@@ -30,3 +30,15 @@ def markup(num, inline):
             f'<div class="unit">{escape(f["unit"])}</div>'
             '<div class="stripes">'+ "".join(bars) + '</div>'
             f'<figcaption>{inline(f["note"])}</figcaption></figure>')
+
+def insert_studies(book):
+    """Plot recalculated totals directly from the six study bills."""
+    for ch in book.chapters:
+        if not ch.is_study:
+            continue
+        rows=[["Study " + s.num, s.total] for s in book.studies.values() if s.chapter==ch.num]
+        if rows:
+            FIGURES[ch.num]=dict(type="Illustrative budgets",title="What would the first investigation cost?",
+                                 unit="US dollars for the proposed work",
+                                 series=rows,
+                                 note="These studies answer different questions. Prices are assumptions. Each amount covers only the study described below.")

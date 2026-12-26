@@ -406,7 +406,7 @@ nav="""<nav><a class="brand" href="index.html">Sahara Lab</a><a href="#p2">Guide
 def idea_page(page):
  def chapter_link(match):
   i=int(match[2])
-  return match[1]+f'<a class="extra" href="research.html#idea-{i:02d}" aria-label="Read the research for proposal {i:02d}">Research ↗</a></div></article>'
+  return match[1]+f'<a class="extra" href="research.html#idea-{i:02d}" aria-label="Read the research for proposal {i:02d}">Research ↗</a><a class="extra" href="studies.html#cost-{i:02d}" aria-label="Study budget for proposal {i:02d}">Study budget ↗</a></div></article>'
  return re.sub(r'(<article[^>]+ id="i(\d+)">.*?</p>)</div></article>',chapter_link,page,flags=re.S)
 
 def webpage(n,page):

@@ -1,0 +1,26 @@
+<main id="main" class="ledger wrap">
+<section class="sectionhead">
+  <div><p class="eyebrow">72 study budgets &nbsp;/&nbsp; Ch. 37–48</p>
+    <h1>What would it cost to find out?</h1>
+  </div>
+  <div>
+    <p>Every proposal has a first investigation. Open one to see who would do the work, how much time or material it would take and the assumptions behind the price.</p>
+    <p>All figures are illustrative. They cover the study described in the research book. Construction, lifelong operation and local approvals need separate estimates.</p>
+    <div class="actions"><a class="under" href="data/studies.csv" download>Study index ↓</a><a class="under" href="data/study-items.csv" download>All line items ↓</a></div>
+  </div>
+</section>
+<div id="studyControls" hidden>
+ <div class="studycontrols">
+  <label>Find a study<input id="studyTerm" type="search" placeholder="Try 37, shade or erosion"></label>
+  <label>Proposal group<select id="studyGroup"><option value="">All twelve groups</option>@FILTERS@</select></label>
+  <label>Guide verdict<select id="studyStage"><option value="">All verdicts</option>
+   <option>Start</option><option>Trial</option><option>Model</option><option>Reject</option></select></label>
+  <label>Order<select id="studySort"><option value="number">Proposal number</option><option value="low">Lowest original cost</option><option value="high">Highest original cost</option></select></label>
+ </div>
+ <div class="studycount"><p id="matches" role="status"></p><button type="button" class="linkbutton" id="clearStudy">Clear filters</button></div>
+ <p class="note">Edit the quantities and rates to try your own prices. Each budget stays in this tab until you reload or leave. Download your changes before following a link. The original study totals determine the sort order. The verdict applies to the full proposal.</p>
+</div>
+<noscript><p>All bills are readable below. Enable JavaScript for filters, cost editing and individual exports.</p></noscript>
+<div id="ledger">@STUDIES@</div>
+<div class="actions"><a href="#main" class="under">Back to the filters ↑</a><a href="explorer.html#p5" class="under">How to read the verdicts ↗</a></div>
+</main>

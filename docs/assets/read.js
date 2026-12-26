@@ -28,6 +28,7 @@
     const results=[];
     for(const item of index){
       if(key && item.id==='idea-'+key){results.push({item,score:100});continue;}
+      if(key && item.id==='study-'+key){results.push({item,score:99});continue;}
       if(!groups.every(g=>g.some(v=>item.tokens.has(v))))continue;
       let score=groups.filter(g=>g.some(v=>item.name.has(v))).length*4;
       if(item.id.startsWith('ref-'))score-=1;
@@ -46,9 +47,9 @@
     for(const e of ch.children){
       if(e.tagName==='H3'){
         save();id=e.id;title=e.querySelector('a').lastChild.textContent;
-        label=id.startsWith('idea-')?'Idea '+id.slice(-2):'Ch. '+ch.id.slice(-2);
+        label=id.startsWith('idea-')?'Idea '+id.slice(-2):id.startsWith('study-')?'Study '+id.slice(-2):'Ch. '+ch.id.slice(-2);
         sections=[];
-      }else if(!e.matches('.sectionnav,.chfoot,.eyebrow,.actions')){
+      }else if(!e.matches('.sectionnav,.chfoot,.eyebrow,.actions,.pair')){
         sections.push(e.textContent);
       }
     }

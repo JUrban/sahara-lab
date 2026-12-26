@@ -8,6 +8,7 @@ from html import escape as esc
 from pypdf import PdfReader
 
 import figures
+import studies
 
 from manuscript import BOLD, CITE, DOCS, PDF, TEMPLATES, YEAR, Book, groups, ideas
 
@@ -32,7 +33,7 @@ def page(title, description, body, scripts, kind):
 <header><div class="wrap mast">
 <a class="brand" href="index.html"><img width="39" height="39" src="assets/mark.svg" alt="">Sahara Lab</a>
 <nav aria-label="Main"><a href="explorer.html#browse">72 ideas</a><a href="explorer.html#lab">Calculators</a>
-<a href="research.html#contents">Research</a><a href="index.html#drought">Drought lab</a>
+<a href="research.html#contents">Research</a><a href="studies.html">Study budgets</a><a href="index.html#drought">Drought lab</a>
 <a href="index.html#downloads">Downloads</a></nav>
 </div></header>
 {body}
@@ -120,7 +121,14 @@ def chapter_html(ch, following, book):
             if b.number:
                 d = ideas[int(b.number)-1]
                 tag = f'<span>Proposal {b.number} &nbsp; / &nbsp; {d["stage"]} &nbsp; / &nbsp; Cost {d["cost"]}</span>'
+            if ch.is_study and b.number:
+                tag=f'<span>Study {b.number} &nbsp; / &nbsp; {esc(d["t"])}</span>'
             content.append(f'<h3 id="{b.anchor}"><a href="#{b.anchor}">{tag}{text}</a></h3>')
+            if b.number in book.studies:
+                row=book.studies[b.number]
+                other=(f'<a href="#idea-{b.number}">Read the proposal</a>' if ch.is_study
+                       else f'<a href="#study-{b.number}">Read the study design</a>')
+                content.append(f'<div class="pair">{other}<a href="studies.html#cost-{b.number}">Edit the study budget ↗</a></div>')
         elif kind == "h3":
             content.append(f"<h4>{text}</h4>")
         elif kind == "table":
@@ -179,9 +187,14 @@ def research(book):
 
 
 def build(book):
+    figures.insert_studies(book)
     book.export()
     (DOCS / "index.html").write_text(home(book), encoding="utf-8")
     (DOCS / "research.html").write_text(research(book), encoding="utf-8")
+    ledger=page("Sahara Lab | Study budgets",
+                "Price and compare 72 early investigations of proposals for the Sahara and Sahel.",
+                studies.render(book),["studies"],"studies")
+    (DOCS / "studies.html").write_text(ledger, encoding="utf-8")
     print(book.summary())
 
 
