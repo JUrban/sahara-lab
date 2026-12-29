@@ -7,6 +7,7 @@ from manuscript import Book, ROOT
 import experiments
 import economics
 import reliability
+import desal
 import roof
 import niger
 import rainpanel
@@ -24,6 +25,7 @@ def run():
     subprocess.run([sys.executable,str(ROOT/'guide'/'print.py')],check=True,cwd=ROOT,env=env)
     economics.build()
     reliability.build()
+    desal.build()
     roof.build()
     niger.build()
     rainpanel.build()

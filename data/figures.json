@@ -1506,5 +1506,33 @@
       ]
     ],
     "note": "The same annual water buys different landscapes. A 7 m grid is inferred for samr. No pipe losses are included. [Z22] [E36] [E37]"
+  },
+  "81": {
+    "type": "Model",
+    "title": "Idle machinery costs more than sunshine",
+    "unit": "US cents per m³ at 6% interest, seawater",
+    "series": [
+      [
+        "Sun only",
+        63
+      ],
+      [
+        "Sun only, panels free",
+        52
+      ],
+      [
+        "Wind only",
+        47
+      ],
+      [
+        "Sun and batteries",
+        46
+      ],
+      [
+        "Sun, wind and batteries",
+        44
+      ]
+    ],
+    "note": "Synthetic weather and assumed equipment prices. Batteries at the 2026 world average plus installation. [Z31]"
   }
 }

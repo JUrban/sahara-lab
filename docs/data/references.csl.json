@@ -19244,5 +19244,320 @@
         ]
       ]
     }
+  },
+  {
+    "id": "Z26",
+    "type": "document",
+    "title": "ACWA Power is preferred bidder for Dubai’s Hassyan IWP project",
+    "author": [
+      {
+        "literal": "Zawya"
+      }
+    ],
+    "URL": "https://www.zawya.com/en/projects/utilities/acwa-power-is-preferred-bidder-for-dubais-hassyan-iwp-project-cvek6942",
+    "note": "Tariff, capacity of 180 million imperial gallons a day and investment as announced by the Dubai utility.",
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    }
+  },
+  {
+    "id": "Z27",
+    "type": "document",
+    "title": "Desalination at 2.9 kilowatt-hours per cubic metre: inside Dubai’s Hassyan reverse osmosis megaproject",
+    "author": [
+      {
+        "literal": "MCC Economics"
+      }
+    ],
+    "URL": "https://www.mcceconomics.co.uk/publication/desalination-at-2-9-kwh-m3-inside-dubais-hassyan-ro-megaproject",
+    "note": "Secondary report of the electricity use, from developer and trade press statements. No electricity price given.",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    }
+  },
+  {
+    "id": "Z28",
+    "type": "document",
+    "title": "The Role of Desalination in an Increasingly Water-Scarce World",
+    "author": [
+      {
+        "literal": "World Bank"
+      }
+    ],
+    "URL": "https://documents1.worldbank.org/curated/en/476041552622967264/pdf/135312-WP-PUBLIC-14-3-2019-12-3-35-W.pdf",
+    "note": "Table ES.5, p. xix, for one and two passes and boron targets. Table ES.2 for a typical cost breakdown.",
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    }
+  },
+  {
+    "id": "Z29",
+    "type": "document",
+    "title": "MENA Energy Outlook 2026",
+    "author": [
+      {
+        "literal": "Dii Desert Energy"
+      }
+    ],
+    "URL": "https://dii-desertenergy.org/wp-content/uploads/2026/01/MENA-Energy-Outlook-2026-v9-%E2%80%93-2.9MB-1.pdf",
+    "note": "Page 5, lowest Saudi solar and wind awards. Generation prices, without storage.",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    }
+  },
+  {
+    "id": "Z30",
+    "type": "document",
+    "title": "Saudi renewables and battery storage: complete guide",
+    "author": [
+      {
+        "literal": "Renewable Vision"
+      }
+    ],
+    "URL": "https://renewablevision.com.sa/en/reports/RV-SAU-RENEWABLES-GUIDE-20260912",
+    "note": "Capacity-weighted averages over projects with published prices. Read as a search extract only.",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    }
+  },
+  {
+    "id": "Z31",
+    "type": "document",
+    "title": "Energy Storage System Cost Survey 2026",
+    "author": [
+      {
+        "literal": "BloombergNEF"
+      }
+    ],
+    "URL": "https://about.bnef.com/insights/commodities/energy-storage-costs-2026/",
+    "note": "Published 9 December. Turnkey averages for the world and China. The public page does not define what turnkey includes.",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    }
+  },
+  {
+    "id": "Z32",
+    "type": "document",
+    "title": "Comparison of Pilot-Scale Capacitive Deionization (MCDI) and Low-Pressure Reverse Osmosis (LPRO) for PV-Powered Brackish Water Desalination in Morocco for Irrigation of Argan Trees",
+    "author": [
+      {
+        "literal": "E. E. Cañas Kurz et al."
+      }
+    ],
+    "URL": "https://doi.org/10.3390/membranes13070668",
+    "note": "Table 5 for costs. The abstract gives a slightly different lower bound of €0.82.",
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    }
+  },
+  {
+    "id": "Z33",
+    "type": "document",
+    "title": "Direct-drive photovoltaic electrodialysis via flow-commanded current control",
+    "author": [
+      {
+        "literal": "J. Bessette et al."
+      }
+    ],
+    "URL": "https://static1.squarespace.com/static/5e869ab707c63e7618a2a4b4/t/6709462d85cb2153713bef20/1728661037461/Bessette+et+al_2024_Nature_Direct+drive+PVED+via+flow-commanded+current+control.pdf",
+    "note": "Six-month trial in New Mexico, energy use, battery size and cost at two wells.",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    }
+  },
+  {
+    "id": "Z34",
+    "type": "document",
+    "title": "The economics of desalination for various uses",
+    "author": [
+      {
+        "literal": "Xavier Bernat et al."
+      }
+    ],
+    "URL": "https://www.fundacionbotin.org/89dguuytdfr276ed_uploads/Observatorio%20Tendencias/PUBLICACIONES/LIBROS%20SEM%20INTERN/Rethinking%20water/18-capitulo18.pdf",
+    "note": "Tables 6 and 7, p. 339, after Karagiannis and Soldatos, 2008. Price year not stated.",
+    "issued": {
+      "literal": "n.d."
+    }
+  },
+  {
+    "id": "Z35",
+    "type": "document",
+    "title": "ICBA marks over 20 years of date palm research",
+    "author": [
+      {
+        "literal": "International Center for Biosaline Agriculture"
+      }
+    ],
+    "URL": "https://www.biosaline.org/news/2023-03-26-14382",
+    "note": "Salinity levels, fruit quality and yield loss. Institutional summary without sample sizes.",
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    }
+  },
+  {
+    "id": "Z36",
+    "type": "document",
+    "title": "Dakhla desalination plant reaches 97% completion",
+    "author": [
+      {
+        "literal": "Le360"
+      }
+    ],
+    "URL": "https://en.le360.ma/economy/dakhla-desalination-plant-reaches-97-completion_IL4Z447LFVHO5PAZVV7KYVC6ZA/",
+    "note": "31 October. Reported progress, capacity, irrigated area and investment.",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    }
+  },
+  {
+    "id": "Z37",
+    "type": "document",
+    "title": "Experience with desalination plants for irrigation in Morocco: Example of Dakhla Public-Private Partnership project",
+    "author": [
+      {
+        "literal": "M. Elhabnouny et al."
+      }
+    ],
+    "URL": "https://doi.org/10.1051/e3sconf/202669903007",
+    "note": "Page 4 for investment and public contribution. Its component figures do not reconcile exactly.",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    }
+  },
+  {
+    "id": "Z38",
+    "type": "document",
+    "title": "Optimizing the water-energy nexus in arid coastal regions: techno-economic analysis of wind-driven desalination in Dakhla, Morocco",
+    "author": [
+      {
+        "literal": "A. Saad and colleagues"
+      }
+    ],
+    "URL": "https://www.sciencedirect.com/science/article/pii/S2588912526000135",
+    "note": "Highlights and abstract only. Highest and lowest modelled cost of water.",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    }
+  },
+  {
+    "id": "Z39",
+    "type": "document",
+    "title": "Tout savoir sur le futur périmètre agricole de Dakhla",
+    "author": [
+      {
+        "literal": "Médias24, interview with Mohammed Sadiki"
+      }
+    ],
+    "URL": "https://medias24.com/2023/05/18/tout-savoir-sur-le-futur-perimetre-agricole-de-dakhla-un-entretien-avec-mohammed-sadiki-ministre-de-lagriculture/",
+    "note": "Water price of 2.50 dirhams. The article does not say who pays it or whether tax is included.",
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    }
+  },
+  {
+    "id": "Z40",
+    "type": "document",
+    "title": "Rethinking desalinated water quality and agriculture",
+    "author": [
+      {
+        "literal": "U. Yermiyahu et al."
+      }
+    ],
+    "URL": "https://npn.rngr.net/publications/fnn/2008-winter/new-nursery-literature/rethinking-desalinated-water-quality-and-agriculture/at_download/file",
+    "note": "Science 318, 920–921, read in a reprinted extract. Boron, magnesium and calcium after reverse osmosis.",
+    "issued": {
+      "date-parts": [
+        [
+          2007
+        ]
+      ]
+    }
+  },
+  {
+    "id": "Z41",
+    "type": "document",
+    "title": "Passive, high-efficiency thermally-localized solar desalination",
+    "author": [
+      {
+        "literal": "L. Zhang et al."
+      }
+    ],
+    "URL": "https://pubs.rsc.org/ee/article/14/4/1771-1793/685612",
+    "note": "Energy and Environmental Science 14, 1771–1793. Extracts from the economic analysis only.",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    }
+  },
+  {
+    "id": "Z42",
+    "type": "document",
+    "title": "Western Sahara",
+    "author": [
+      {
+        "literal": "United Nations"
+      }
+    ],
+    "URL": "https://www.un.org/dppa/decolonization/en/node/703",
+    "note": "Listing as a Non-Self-Governing Territory.",
+    "issued": {
+      "literal": "n.d."
+    }
   }
 ]

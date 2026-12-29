@@ -64,7 +64,7 @@ def portable(name,folder,target):
         assert u.startswith(("data:","https:")) or (u.startswith('#') and u[1:] in ids),u[:100]
     for script in result.xpath('//script'):
         subprocess.run(['node','--check'],input=script.text,text=True,check=True)
-    for cls,num in [('chapter',81 if name=='research.html' else 0),('idea',72 if name=='explorer.html' else 0)]:
+    for cls,num in [('chapter',82 if name=='research.html' else 0),('idea',72 if name=='explorer.html' else 0)]:
         assert len(result.xpath(f'//article[@class="{cls}"]'))==num
     assert len(result.xpath('//script'))==1
     print('Validated portable assets, script syntax and navigation for',filename.name)

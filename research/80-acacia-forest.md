@@ -8,7 +8,7 @@ Chapter 35 leans on two species measured near Madinat Zayed in Abu Dhabi. The sa
 
 The researchers turned those readings into an allocation by taking a constant 10 litres a day and adding margins. For salty groundwater they recommend 15 litres. For the lower-salt supply they drop the flushing allowance and recommend **12.5 litres per tree per day, all year**. A schedule with no summer peak matters a great deal to a desalination plant, which prefers to run at one speed. The ghaf and sidr schedules in Chapter 35 rise and fall by month and would need storage to match. [Z22] [E36] [E37]
 
-Turning litres per tree into water per hectare requires a spacing, and here the evidence has a gap. The parts of the thesis we could read call the samr widely spaced without giving a distance. The thesis describes 7 m by 7 m as a spacing still used in Abu Dhabi, and the other two species stood on that grid. There is an indirect check. The samr crop coefficient of 0.019, an annual use of 1.8 m³ and a reference evaporation near 1,900 mm together imply about 50 m² of ground per tree. A 7 m grid gives 49. We use 49 and treat it as an inference. At 8 m every area below would be about 31% larger. [Z22] [E36]
+Turning litres per tree into water per hectare requires a spacing, and here the evidence conflicts. The parts of the thesis we could read call the samr widely spaced without giving a distance. Its ghaf chapter uses a grid of 7 m by 7 m, as does the 2018 paper behind Chapter 35. The abstract of the 2019 paper on ghaf and sidr in the same district says 8 m by 8 m. There is an indirect check for samr. A crop coefficient of 0.019, an annual use of 1.8 m³ and a reference evaporation near 1,900 mm together imply about 50 m² of ground per tree. A 7 m grid gives 49. We use 49 and treat it as an inference. On an 8 m grid the rate falls to 713 m³ and every samr area below grows by about 31%, which would stretch the main square to 42.9 km a side. [Z22] [E36] [E37]
 
 On that grid there are 204 positions per hectare. Multiplying by 12.5 litres and 365 days gives **931 m³ per hectare per year**. The lowest rate in Chapter 35 was 2,187. The guide's sparse case uses 3,750.
 
@@ -30,7 +30,7 @@ Public documents describe an eventual target of 400,000 m³ a day for the Agadir
 
 With no lost days at all, the samr square grows to 39.6 km. The sidr and ghaf rows assume the winter surplus can be stored for the peak months. None of the areas allows for leaks between the plant and the last dripper.
 
-Could it be forty by fifty? That is 200,000 ha, or 8.8 litres a day for each position. It lies below the 10 litres on which the recommendation is built and above the measured annual mean of about 6. Forty by fifty is therefore reachable only by spending the entire safety margin and some of the assumed demand. It belongs in a trial before it belongs on a map.
+Could it be forty by fifty? That is 200,000 ha, or 8.8 litres a day for each position. It lies below the 10 litres on which the recommendation is built and above the measured annual mean of about 6. On a 7 m grid, forty by fifty is reachable only by spending the entire safety margin and some of the assumed demand. On an 8 m grid the same square would give each tree 11.5 litres, close to the recommendation. The unresolved spacing decides the question, and a trial should settle it before a map does.
 
 ## Abu Dhabi planted it first
 
@@ -58,20 +58,20 @@ A desalination plant would replace the falling aquifer with a sea that does not 
 
 ## What the bill buys
 
-Use the same prices as Chapter 35. Water costs $1/m³ at the plant including its own electricity. A lift of 300 m adds about 1.02 kWh and six cents. The total is $1.06 and 4.52 kWh per cubic metre. [D26]
+Two prices bracket the answer. The first repeats Chapter 35. Water costs $1/m³ at the plant including its own electricity, and a lift of 300 m adds about 1.02 kWh and six cents, for $1.06 and 4.52 kWh per cubic metre. The second puts the trees on the coast beside the plant and uses the $0.45 and 3 kWh that Chapter 81 finds for a large plant on its own sun and batteries at 6% interest. It contains no lift and no long pipe. [D26]
 
-| Item for 141,120 ha | Per year |
-|---|---:|
-| Water and lift | $139 million |
-| The same, per hectare | $988 |
-| Electricity | 594 GWh |
-| Concentrate returned to the sea at 45% recovery | 161 million m³ |
+| Item for 141,120 ha, per year | Chapter 35 price, 300 m lift | Beside the plant, Chapter 81 |
+|---|---:|---:|
+| Water and any lift | $139 million | $59 million |
+| The same, per hectare | $988 | $419 |
+| Electricity | 594 GWh | 394 GWh |
+| Concentrate returned to the sea at 45% recovery | 161 million m³ | 161 million m³ |
 
 The grid needs about 200,000 km of drip line, enough to go round the Earth five times. Its purchase, burial, flushing and replacement are outside the table. So are the main pipes, the planting and the people.
 
 What arrives in return is open savanna. The samr crowns intercepted only about 17–18% of the light falling within their shadows. A tree that uses little water also grows slowly and cools little air. Anyone who wants shade at a bus stop should go back to Chapter 35 and count crowns, not hectares. [Z22]
 
-As a climate project it starts in debt. Each hectare uses about 4,210 kWh a year. If that electricity could otherwise displace generation at 0.6 kg of CO₂ per kWh, the trees must store an extra 2.5 tonnes of CO₂ per hectare every year to break even. At 0.2 kg the hurdle is 0.8 tonnes. We found no measured uptake for samr on this allocation. The loss of reflected sunlight discussed in Chapter 31 would come on top. The number to enter for extra rain remains zero.
+As a climate project it starts in debt. Inland, with the lift, each hectare uses about 4,210 kWh a year. If that electricity could otherwise displace generation at 0.6 kg of CO₂ per kWh, the trees must store an extra 2.5 tonnes of CO₂ per hectare every year to break even. At 0.2 kg the hurdle is 0.8 tonnes. Beside the plant the first figure falls to 1.7. We found no measured uptake for samr on this allocation. The loss of reflected sunlight discussed in Chapter 31 would come on top. The number to enter for extra rain remains zero.
 
 There is a competing use for every litre. At 100 litres per person per day the available output would supply 3.6 million people. A coastal state with thirsty cities will make that comparison whether or not the forest's supporters do.
 
@@ -99,7 +99,7 @@ The survival figure from Abu Dhabi suggests a better question. What if the plant
 
 **The break-even is one tree in four.** Above that, moving on beats staying, and the survivors carry no further water bill. Below it, the programme is an expensive way of killing seedlings. The Abu Dhabi figure is a hopeful sign from old trees in a place with about 50 mm of rain a year. It cannot be borrowed as a forecast for young ones. [Z23] [E36]
 
-Location decides the matter. On deep sand with no reachable groundwater, withdrawal is likely to fail. On a dry margin, along a wadi or above shallow usable water, it might work. Yet those are also the places where Chapter 1 asks whether living roots are already present. The water for one five-year block costs about $4,900 per hectare before a pipe is laid. A nursery programme has to beat protected regrowth on the same ground, where the irrigation bill is nothing.
+Location decides the matter. On deep sand with no reachable groundwater, withdrawal is likely to fail. On a dry margin, along a wadi or above shallow usable water, it might work. Yet those are also the places where Chapter 1 asks whether living roots are already present. The water for one five-year block costs about $4,900 per hectare with the lift, or $2,100 beside the plant. A nursery programme has to beat protected regrowth on the same ground, where the irrigation bill is nothing.
 
 Transport works against it as well. The coast has the plant, and the best margins may be hundreds of kilometres away. Drip line that moves every five years needs crews, storage and spare parts. Local people need a say over each new block, including the right to refuse it. A forest that arrives with a pipe can still close a herding route.
 

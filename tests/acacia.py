@@ -31,6 +31,9 @@ assert round(rate(F(25, 2), 7)/rate(F(25, 2), 8)*100-100) == 31
 dose = water/200000/F(10000, 49)/365*1000
 assert round(float(dose), 1) == 8.8 and 2200/365 < dose < 10
 assert round(1800/(.019*1900)) == 50
+wide = rate(F(25, 2), 8)
+assert round(wide) == 713 and round(sqrt(water/wide/100), 1) == 42.9
+assert round(float(water/200000/F(10000, 64)/365*1000), 1) == 11.5
 
 # Published Abu Dhabi extents and volumes.
 assert [round(214e6/227800), round(155e6/189600), round(214e6/102852)] == [939, 818, 2081]
@@ -47,6 +50,9 @@ assert round(float(water)*power/1e6) == 594 and round(float(samr)*power, -1) == 
 assert round(float(water)*55/45/1e6) == 161
 assert round(float(samr)*power*.6/1000, 1) == 2.5 and round(float(samr)*power*.2/1000, 1) == .8
 assert round(float(samr)*5*unit, -2) == 4900
+assert round(float(water)*.45/1e6) == 59 and round(float(samr)*.45) == 419
+assert round(float(water)*3/1e6) == 394 and round(float(samr)*3*.6/1000, 1) == 1.7
+assert round(float(samr)*5*.45, -2) == 2100
 assert isclose(float(water/samr)*10000/7/1000, 201600)
 assert 360000/.1 == 3_600_000
 total = 9_000_000*float(samr)
